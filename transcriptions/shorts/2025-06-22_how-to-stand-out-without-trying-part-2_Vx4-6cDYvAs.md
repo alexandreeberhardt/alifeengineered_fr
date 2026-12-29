@@ -1,0 +1,11 @@
+# How To Stand Out Without Trying - Part 2
+
+- Lien : https://www.youtube.com/shorts/Vx4-6cDYvAs
+- Date : 2025-06-22
+- Durée : 1:50
+
+[0:00] Here's how to stand out at work without doing more work. When I was 12, I had a paper out in the Seattle area. 40 newspapers would get dropped off at my house at 4:00 a.m. and I had to deliver them by 7:00 a.m. If it was wet outside, I needed to put them inside of a plastic sleeve. If you've ever been to Seattle, you know, I had to bag those papers most days. I only had the job for a year because I found out I could make way more money making web pages. 2 weeks after I quit, I had to collect final payments from about five customers. They all asked, "What happened to you? The papers been soaked from the rain for the past 2 weeks." The new delivery person was rushing papers, throwing them into bushes, no bags. They were scattered everywhere by the wind. I took ownership
+
+[0:40] in my work. I bag papers on days that it might rain. I made sure that the paper was always on the doormat with the top facing up. It took like five extra minutes to make my customers happy. People who take ownership at work are always labeled as high performers. This doesn't mean doing more work. It just means demonstrating that you care about your work, not just doing it. Imagine you're in a meeting and someone asks a question about a project that you're working on. One person says, "I don't know. That's not my department." And then leaves it at that. But someone who takes ownership says, "I don't know off the top of my head, but let me find out who can answer that and then I'll follow up by end of day over email." They're not really doing a ton of extra work.
+
+[1:19] They're asking a question and sending an email, but they're taking responsibility for making sure that the question gets answered. The second person is the one that gets remembered as helpful and reliable. If you take the work you already have and do it like you give a damn with craft, care, and attention to detail, that also helps with burnout. People burn out when they resent that they have to do their work, and they resent the people that make them do that work. Life's just more pleasant for everybody when you take the time to bag the newspapers and put them on their doormat just in case. Subscribe for more.

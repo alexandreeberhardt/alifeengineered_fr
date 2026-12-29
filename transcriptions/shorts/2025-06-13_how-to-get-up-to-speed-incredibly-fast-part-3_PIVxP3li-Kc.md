@@ -1,0 +1,11 @@
+# How To Get Up To Speed Incredibly Fast - Part 3
+
+- Lien : https://www.youtube.com/shorts/PIVxP3li-Kc
+- Date : 2025-06-13
+- Durée : 1:54
+
+[0:00] Want to know my number one trick for getting up to speed on complex topics in hours instead of weeks? It's something I honed over nearly 20 years as a principal engineer at Amazon, where I constantly had to learn new systems and domains incredibly fast. The secret isn't about memorizing every tiny detail or reading all of the code and documentation. It's about rapidly building conceptual understanding. And the most effective way I found to do this is by actively collaborating with experts using a whiteboard or any shared drawing space. When you ask an expert about something, the biggest problem they have is that they don't know what you know. So, your goal is to get your current understanding onto that whiteboard, no matter how incomplete it
+
+[0:39] is. So, before you dive deep into questions with an expert, take some time to sketch out your own boxes. When you get that valuable facetime with an expert, don't just start with a list of questions. Instead, present your diagram. Say something like, "Here's my current highle understanding of how all of these pieces fit together. Can you tell me where I'm off? Then hand them the pen or give them control of the drawing tool. Experts love correcting diagrams and they hate creating them from scratch. They'll immediately spot what's wrong, what's missing, or where your connections are misguided. This direct visual feedback will accelerate your understanding dramatically. They'll grab that pen, start drawing, modifying
+
+[1:19] your diagrams, and that's when you get an explanation that actually makes sense to you. takes courage because you have to be okay with looking ignorant to somebody with more knowledge than you. But that's exactly what the situation is. So I always aim to get to this whiteboarding stage as quickly as possible. While others might be spending a bunch of time trying to memorize things or getting lost in documentation, this active visual approach to building and refining conceptual understanding with expert input is the true shortcut. This is how you get up to speed and start contributing meaningfully in hours or days, not weeks or months.
