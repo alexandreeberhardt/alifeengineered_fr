@@ -1,0 +1,5 @@
+.DS_Store
+
+# Brouillons des agents et listes de lots, régénérables avec lots.py
+connaissances/_travail/tri/tmp_*/
+connaissances/_travail/lots/
