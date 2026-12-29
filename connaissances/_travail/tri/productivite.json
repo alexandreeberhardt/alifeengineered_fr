@@ -1,0 +1,261 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Savoir ce qui compte : priorités et travail à impact",
+   "fiches": [
+    1598,
+    {
+     "ids": [
+      988,
+      991,
+      1275
+     ],
+     "titre": "Ne faire que le travail qui figurera dans l'évaluation de performance",
+     "detail": "En 2022, principal chez Amazon avec YouTube qui décollait, Steve manquait d'heures. Règle unique : ne faire que ce qui figurera dans son évaluation de fin d'année ; cela s'est révélé une petite part, mais critique, du travail, et la quantité d'heures n'intéresse personne à l'évaluation. Méthode : passer en revue tout ce qu'on a à faire (la plupart n'y figurera pas), choisir l'unique projet qui y sera et qu'on peut faire avancer nettement ce mois-ci, et travailler dessus en premier, pas en plus du reste ; personne ne se souvient des petites choses de l'année. Résultat raconté : en visant le minimum pour une évaluation correcte, en s'appuyant sur la loi de Parkinson (le travail s'étale sur le temps disponible), il a refusé les réunions inutiles, en quittait quand il n'y servait à rien, se concentrait sur une ou deux choses et disait souvent non. Il a obtenu la meilleure note trois ans de suite, et son chef comme ses collègues en ont été plus satisfaits."
+    },
+    1276,
+    280,
+    2750,
+    2019,
+    1754,
+    1025,
+    {
+     "ids": [
+      418,
+      2056
+     ],
+     "titre": "Faire le minimum suffisant sur les tâches qui n'exigent pas de précision",
+     "detail": "Pour les propositions de projets à estimer (OP1), Dave Anderson soumettait des estimations rapides en 45 minutes, quand son collègue de bureau passait deux jours, à six heures par jour, à rédiger des estimations détaillées pour chacune. Les deux versions se contredisent sur le nombre : 62 propositions dans l'interview, 52 tâches dans l'extrait court. Méthode : juger qu'on n'a pas besoin de précision, livrer vite, puis affiner seulement si on le demande. Faire le minimum requis est, dans bien des cas, essentiel à l'efficacité."
+    },
+    281,
+    2047,
+    1086,
+    543
+   ]
+  },
+  {
+   "titre": "Dire non et protéger sa capacité",
+   "fiches": [
+    2764,
+    2765,
+    2767,
+    1026,
+    992,
+    644,
+    643,
+    299,
+    953,
+    1605,
+    647,
+    283,
+    989,
+    1604,
+    1211
+   ]
+  },
+  {
+   "titre": "Une chose à la fois : limiter les chantiers en parallèle",
+   "fiches": [
+    1602,
+    990,
+    1024,
+    {
+     "ids": [
+      1167,
+      1369
+     ],
+     "titre": "Quand on est bloqué, accepter le temps mort plutôt que prendre un deuxième projet",
+     "detail": "Si le projet 1 attend une réponse ou une dépendance (jusqu'à mardi par exemple), résister à l'envie de démarrer le projet 2 : mardi arrive et on est responsable des deux. La concentration suit une loi de puissance : deux projets rendent peut-être 15 % efficace sur chacun, et c'est pire à trois. Anticiper plutôt le travail du projet principal, même flou ou jetable, et garder une marge personnelle pour ne pas se surcharger."
+    },
+    1168,
+    1603,
+    {
+     "ids": [
+      378,
+      978
+     ],
+     "titre": "Faire peu de choses, mais très bien, avec ou sans IA",
+     "detail": "Les bons résultats viennent de quelques choses bien faites, avec ou sans IA. Même quand l'IA libère du temps, Peter Yang se force à se concentrer sur peu : sa chaîne YouTube et sa lettre. L'IA accélère la création de vidéos, mais il n'a rien pu lui déléguer entièrement : il faut rester dans la boucle pour obtenir de la qualité et retirer le contenu bâclé."
+    },
+    1023
+   ]
+  },
+  {
+   "titre": "La concentration quotidienne : blocs protégés et meilleures heures",
+   "fiches": [
+    {
+     "ids": [
+      15,
+      577,
+      993,
+      1452,
+      1599,
+      2067
+     ],
+     "titre": "Un bloc de concentration ininterrompue chaque jour sur sa priorité numéro un",
+     "detail": "Chaque jour de bureau, se concentrer sans interruption sur une seule tâche, la plus prioritaire, le plus tôt possible. Durées selon les vidéos : 60 à 90 minutes ; une heure minimum, deux de préférence, quatre si possible ; deux heures ; deux à quatre heures. Conditions : téléphone dans une autre pièce ou à l'autre bout, notifications coupées, ni e-mail ni Slack, minuteur (un minuteur à retourner sur son bureau). Deux options seulement : faire le travail ou rester à regarder le mur ; l'ennui rend vite attirante la tâche évitée. La plupart des gens n'ont même pas un bloc : leur journée part en messages et réunions et la tâche difficile glisse au lendemain. Effet annoncé, avec des chiffres qui ne concordent pas d'une vidéo à l'autre : deux heures par jour placent dans le top 1 %, ou devant 95 % des travailleurs, ou bien un bloc de 60 à 90 minutes suffit pour le top 10 % et une note « exceeds expectations » et il en faut deux pour le top 1 %, car tout le monde est distrait. Les réalisations remarquables viennent d'un effort quotidien, de gros chantiers grignotés longtemps (un mijotage lent), pas de nuits blanches le week-end ni d'un effort de dernière minute avant l'échéance, qui abîment les relations et mènent au burnout ; les choses qui distinguent ne se font pas en une fois. Le reste (e-mails, Slack, obligations non différenciantes) vient en plus."
+    },
+    600,
+    1600,
+    19,
+    2069,
+    315,
+    1544,
+    1543,
+    2420,
+    2388,
+    2386
+   ]
+  },
+  {
+   "titre": "Attention et distractions : notifications, téléphone, changements de contexte",
+   "fiches": [
+    2066,
+    1601,
+    {
+     "ids": [
+      1287,
+      2065
+     ],
+     "titre": "Relever e-mails, Slack et SMS à heures fixes et couper les notifications entre-temps",
+     "detail": "Les notifications arrivent au hasard, brisent l'attention, gênent la mémoire, augmentent le stress et entraînent à vérifier sans cesse. Avant un bloc de travail, fixer quand on consultera e-mail, Slack et téléphone, par exemple couper les notifications de 8 h 15 à 9 h 45. Trois ou quatre créneaux par jour (par exemple 8 h, midi, 16 h) : très peu de choses sont urgentes, la plupart supportent 2 à 4 heures de délai ; même un rythme horaire régulier vaut mieux que des consultations au hasard. Ce qui passe par la tête s'écrit sur un bloc-notes, pour ne pas s'exposer au téléphone ou à la messagerie."
+    },
+    2061,
+    2062,
+    2057,
+    589,
+    404,
+    403,
+    1511
+   ]
+  },
+  {
+   "titre": "Démarrer, tenir dans la durée et se débloquer",
+   "fiches": [
+    782,
+    582,
+    599,
+    1855,
+    1857,
+    1860,
+    1854,
+    1853,
+    1868,
+    1929
+   ]
+  },
+  {
+   "titre": "Cadrer le travail flou et estimer",
+   "fiches": [
+    742,
+    744,
+    745,
+    746,
+    158,
+    2245,
+    546,
+    743,
+    747,
+    741
+   ]
+  },
+  {
+   "titre": "Objectifs, plans et systèmes personnels",
+   "fiches": [
+    2025,
+    1027,
+    1028,
+    2026,
+    2027,
+    2028,
+    {
+     "ids": [
+      1285,
+      2029
+     ],
+     "titre": "Objectifs annuels et trimestriels, et plan hebdomadaire dans un même modèle",
+     "detail": "Suivre les objectifs de l'année et du trimestre et la planification hebdomadaire avec un seul modèle : portée, statut, dates de début et de fin. Chaque semaine : réfléchir à la période passée, poser une intention, lister toutes les tâches, prendre un engagement, et noter les objectifs avec leur avancement ; le plan contient aussi des plans liés. La page est épinglée pour y revenir vite. Les anciens plans servent à alimenter le brag document. Pour une première semaine de chaîne, les tâches étaient : nom, bannière, chaîne vide publiée."
+    },
+    {
+     "ids": [
+      1284,
+      2031
+     ],
+     "titre": "Le cerveau sert à avoir des idées, pas à les stocker",
+     "detail": "L'esprit sert à avoir des idées, pas à les retenir (formule de David Allen). Créer, relier, décider de la suite demande une tête désencombrée. Mettre l'information critique dans un endroit où la retrouver et laisser partir ce qui se réapprend vite : alterner apprendre et oublier. Steve enregistre les articles avec l'extension Notion dans une boîte de réception, ce qui permet de fermer les onglets, puis les classe par domaine (system design, golf, productivité) ; l'IA les résume pour décider lesquels lire en entier."
+    },
+    2020,
+    1631,
+    2756,
+    955,
+    840,
+    2091
+   ]
+  },
+  {
+   "titre": "Déléguer à l'IA et aux agents, sans courir après les outils",
+   "fiches": [
+    {
+     "ids": [
+      977,
+      1289
+     ],
+     "titre": "Choisir un outil d'IA, s'y tenir et bâtir un système transportable",
+     "detail": "Grok bot, Claude, ChatGPT et Gemini sont tous assez bons, et le meilleur modèle change d'une semaine à l'autre. Pour simplement faire le travail, inutile d'être toujours à la pointe : changer sans cesse coûte beaucoup de temps et d'efforts. Construire plutôt son propre système de compétences (skills), de prompts et de documents de contexte et de mémoire, transportable d'un outil à l'autre."
+    },
+    941,
+    942,
+    949,
+    970,
+    1423,
+    960,
+    961,
+    1928,
+    541,
+    540,
+    {
+     "ids": [
+      392,
+      2283
+     ],
+     "titre": "L'énergie compte plus que le process ou l'outil pour livrer vite",
+     "detail": "Idée reprise de Steve McConnell, auteur de Code Complete : quand on a l'énergie de faire aboutir quelque chose, on y arrive avec ou sans outils d'IA, qui ne font qu'accélérer ; sans énergie, aucune méthode (Scrum, Kanban, Pomodoro) n'aide. Des gens d'OpenAI expliquent leur vitesse par les personnes et une électricité palpable dans l'air ; les entreprises finissent par la perdre, comme Google un temps."
+    }
+   ]
+  },
+  {
+   "titre": "Projets à côté du travail, temps acheté et vie personnelle",
+   "fiches": [
+    1270,
+    1271,
+    1274,
+    1269,
+    10,
+    {
+     "ids": [
+      585,
+      2096
+     ],
+     "titre": "Racheter son temps en payant les corvées",
+     "detail": "À 30 ans on a plus d'argent et moins de temps. Les corvées qu'on ne paie pas mangent les seules heures libres. Payer ménage, linge au poids, repas en kit, assistant virtuel ou nounou fait gagner du temps, surtout réduit la charge mentale, libère du temps pour se reposer ou faire avancer sa carrière et met une saine pression pour bien l'employer. Commencer ce mois-ci par le plus gros bloc de corvées."
+    },
+    {
+     "ids": [
+      1406,
+      2339
+     ],
+     "titre": "Mener des activités à côté d'un emploi : systèmes, sous-traitance et entourage",
+     "detail": "Trois leviers de Sundas Khalid : un conjoint qui la soutient entièrement et cuisine ; la sous-traitance du ménage, du jardin et de tout ce qui peut l'être pour acheter du temps avec de l'argent ; des systèmes comme cuisiner une fois par semaine pour toute la semaine. Venant d'un milieu modeste axé sur l'épargne, comprendre qu'on peut payer pour gagner du temps a été un déclic qui permet d'en faire beaucoup plus."
+    },
+    2340,
+    2345,
+    2351,
+    2367,
+    339,
+    1669,
+    1034,
+    2018
+   ]
+  }
+ ]
+}

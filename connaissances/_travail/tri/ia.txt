@@ -1,0 +1,828 @@
+#22 | Invité (nom inconnu) | conseil | 0Oc-GQ6pXYM 0:45 (extrait de MFsYKQdcdz0) | Diriger des agents pose des problèmes d'équipe : conflits et dépendances
+On peut leur redonner 500 fois la même tâche, mais si les périmètres se chevauchent ils se marchent dessus, avec des merges et des dépendances de séquencement. Ces compétences de coordination, apprenables dès le lycée, diffèrent de la programmation en fil unique.
+#84 | Peter Yang (nom déduit) | methode | 2-U_3Dhci8g 0:00 (extrait de OE4lIN235EQ) | Tester un modèle sur l'écriture et la fermeté de ses positions
+Ignorer les démonstrations 3D faites pour les clics. Deux critères comptent : la qualité d'écriture et la capacité à tenir une position, car beaucoup de modèles cèdent au moindre désaccord (« tu as tout à fait raison, j'avais tort »), ce qui ruine la confiance.
+#85 | Peter Yang (nom déduit) | methode | 2-U_3Dhci8g 0:32 (extrait de OE4lIN235EQ) | Utiliser un skill de conseil comme banc d'essai
+À chaque nouveau modèle, l'invité lance son skill de conseiller, débat avec lui et observe à quel point il reste cohérent dans ses décisions.
+#92 | Steve Huynh | opinion | 24zp6pabmrk 6:00 | Début 2023 : l'IA en est à l'ère du modem et ne raisonne pas vraiment
+Il jugeait que les LLM simulent bien la réponse attendue sans vraiment raisonner, donc ne pas les employer quand les conséquences sont lourdes, mais comme bon point de départ. Il rappelle qu'on est au tout début.
+#199 | Invité (nom inconnu) | chiffre | 4mq9Atkh_h8 0:34 (extrait de hOYzvUQKq8s) | Le volume de commits a explosé avec les agents
+L'invité raconte qu'un commit par jour le plaçait dans les 5 % les plus actifs de son organisation chez Amazon, alors qu'il en fait maintenant 30 à 40 par jour parce que son client IA committe à chaque étape. GitHub n'a pas été conçu pour cela.
+#219 | Stefan Mai | opinion | 58mpmDJkFI8 6:08 | Savoir quoi déléguer à l'IA distingue les ingénieurs efficaces
+Avant, on apprenait en regardant un collègue utiliser un raccourci ; maintenant on le voit confier une analyse de données à l'IA avec de bons résultats. Les entreprises cherchent ce discernement, mais même les meilleurs ingénieurs évaluent mal s'il est présent chez un autre.
+#233 | Stefan Mai | conseil | 58mpmDJkFI8 21:34 | Avec l'IA, il faut comprendre produit et métier pour être autonome
+Ceux qui attendent qu'un autre leur dise quoi faire ou décide à leur place avancent beaucoup moins vite. Le schéma PM qui écrit les specs, ingénieurs qui exécutent un backlog est dépassé et plafonne la carrière. Il faut développer des intuitions sur le produit et le business.
+#234 | Stefan Mai | conseil | 58mpmDJkFI8 22:41 | S'attacher au résultat produit plutôt qu'au plaisir technique
+Certains ingénieurs s'enlisent dans un problème parce qu'il est amusant ; comme manager, Stefan les en sortait (inutile d'optimiser les 10 dernières millisecondes). L'IA retire une partie du plaisir : il faut apprendre à aimer les résultats plus que les intrants. Ceux qui résistent à cette vague seront emportés.
+#235 | Stefan Mai | opinion | 58mpmDJkFI8 23:48 | Les frontières entre ingénieur, PM et designer s'estompent
+Avec l'IA, un designer ou un PM peut construire sans dépendre d'un ingénieur. La concurrence entre fonctions augmente et le rôle d'ingénieur devient plus collaboratif, avec probablement une réorganisation des entreprises tech.
+#252 | Stefan Mai | opinion | 58mpmDJkFI8 49:16 | L'IA atteint 80 % de qualité mais difficilement le top 1 %
+Les utilisateurs ne veulent pas d'un produit IA juste à 90 %. L'IA enseigne beaucoup d'informations mais modélise mal l'intuition d'un élève et ses erreurs, ce que fait un bon professeur empathique ; Stefan ne sait pas si cette limite est temporaire ou fondamentale.
+#305 | Steve Huynh | opinion | 6cxK0CCnfy8 1:06 | (2023) L'IA rend plus efficace au niveau du code, mais spécifier précisément reste de la programmation
+Les ingénieurs cherchent depuis toujours à s'automatiser (langages, compilateurs, objets, scripts) sans avoir disparu. Il voit l'IA générative, plutôt de type Copilot dans l'IDE, comme un gain d'efficacité. Recueillir des exigences assez précises pour couvrir les cas limites et les pannes, c'est déjà coder, en anglais courant ou en langage de programmation.
+#306 | Steve Huynh | opinion | 6cxK0CCnfy8 1:38 | (2023) La limite des LLM : ils ne savent pas quand ils se trompent
+Ils font de la reconnaissance de motifs sans garantie que les données d'entraînement soient justes ni qu'ils aient vu votre problème. Il doute qu'ils sachent trouver et corriger un bug en production dans plus de cent mille lignes réparties sur une douzaine de microservices ; le jour où ils le pourront, il aura peur.
+#317 | Christophe Bisciglia (nom déduit) | opinion | 6fhe4DSW8aQ 0:00 (extrait de efC1_kSIGhA) | Inquiétude : d'où viendront les prochains ingénieurs seniors ?
+Beaucoup de tâches autrefois confiées aux juniors sont désormais faites par l'IA, ce qui menace la formation de la prochaine génération de seniors. La personne ne croit pas pour autant que l'IA prendra complètement le relais.
+#320 | Incertain | opinion | 79bFC3V19V4 0:43 | Un ingénieur ou manager ne peut pas ignorer l'IA
+Il faut jouer avec les outils, regarder comment les gens s'en servent et suivre l'actualité. Juger que l'IA ne produit que des déchets sans l'avoir essayée dans les trois derniers mois n'est pas valable, car tout change trop vite.
+#352 | Maddy Zhang | opinion | 7FKNmNYAP-4 39:09 | Le métier changera fortement en 5 ans : plus d'outils et de prompting que de code pur
+Elle a été diplômée avant ChatGPT et constate déjà de gros changements. Elle pense que les ingénieurs auront toujours des emplois, mais que savoir utiliser les outils comptera davantage que le code pur. Elle n'aime pas pour autant qu'on ajoute de l'IA partout pour le mot à la mode.
+#353 | Maddy Zhang | opinion | 7FKNmNYAP-4 40:48 | La sécurité des applications IA n'est pas assez prise au sérieux
+Elle cite un cas récent où des gens ont obtenu les informations bancaires d'autrui par de simples prompts dans Comet. Il faut équilibrer capacités des modèles et garde-fous, et les ingénieurs devraient s'en préoccuper davantage.
+#354 | Maddy Zhang | opinion | 7FKNmNYAP-4 42:28 | La principale menace de l'IA : ne plus distinguer le vrai du généré
+Les vidéos et les voix clonées en quelques secondes peuvent peser sur des élections ou des procès et servir à des arnaques ; le filigrane ne suffit pas. Elle souhaite une régulation, écrite avec l'aide de gens qui comprennent la technique, et plus d'attention aux garde-fous (fuites de données bancaires par prompts).
+#356 | Maddy Zhang | methode | 7FKNmNYAP-4 45:13 | Se servir de l'IA pour structurer ses idées dictées en vrac et affirmer le ton de ses e-mails
+Elle déverse ses idées dans un projet Claude ou ChatGPT, qui les structure (utile pour ses vidéos) ; Steve fait de même à la voix. Cursor et Claude Code accélèrent ses petits projets. Comme on lui dit qu'elle s'excuse trop par e-mail, elle demande à un agent de rendre le texte plus assertif. Les modèles restent très complaisants.
+#358 | Steve Huynh | chiffre | 7MvOihYAl30 0:00 | Enquête JetBrains 2024 : 80 % des entreprises autorisent ou tolèrent l'IA pour coder
+Sur 23 000 développeurs : la moitié des entreprises tech n'ont fait aucun licenciement, 14 % des licenciements massifs, et la plupart des développeurs se sentent plus en sécurité que l'année précédente. 80 % des entreprises autorisent ou ne restreignent pas les outils d'IA.
+#362 | Steve Huynh | opinion | 7jKH8ROESz0 2:13 | L'IA peut être responsable du travail mais ne peut pas en répondre
+Amazon a eu un incident public où l'IA a supprimé une base ou quelque chose d'approchant, après quoi un senior devait relire chaque code. L'IA ne subit pas les conséquences ; l'humain reste redevable de ce qui est critique.
+#379 | Steve Huynh | opinion | 8boLFgBiL5I 0:32 (extrait de OE4lIN235EQ) | L'IA réussit le travail bien délimité, mal le style maison
+Sur une tâche bien cadrée dont la forme importe peu, les modèles sont très bons. S'il existe une manière propre à l'entreprise, ils s'y conforment mal, et quelqu'un doit retravailler le résultat.
+#380 | Incertain | opinion | 8boLFgBiL5I 1:03 (extrait de OE4lIN235EQ) | Faire bien écrire l'IA est plus dur que la faire coder
+Le code est vérifiable, alors que l'écriture repose sur le goût. Des évaluations permettant au modèle de vérifier son travail aident, mais cela reste difficile.
+#440 | Dave Anderson | opinion | AJq-bo9tSCs 48:03 | Les licenciements viennent surtout de la finance, pas de l'IA
+L'IA est pour lui une excuse commode devant le public et les investisseurs ; elle rend peut-être certains ingénieurs plus efficaces mais son effet sur les effectifs est très exagéré. Les embauches ont suivi les taux de la Fed : taux bas, recrutements massifs ; hausse, licenciements. Il faut surveiller les taux.
+#452 | Philip Su | opinion | BgE6yfblex0 8:19 | Les listes de métiers « à l'abri de l'IA » ne sont que des conjectures
+Conseiller de devenir plombier, machiniste ou psychiatre lui paraît malavisé : le go était jugé imbattable avant d'être battu, et des jeunes disent préférer une thérapie par IA qui ne les juge pas. La robotique pourrait n'avoir que quelques années de retard sur le langage. Même les chercheurs en IA sont surpris par leurs modèles, donc un journaliste ou une école de commerce ne peut pas prédire quels métiers sont sûrs.
+#453 | Steve Huynh | opinion | BgE6yfblex0 12:13 | Les prédictions audacieuses sur le futur sont presque toujours fausses
+Au lycée, à la fin des années 90, on lui disait que le go serait hors de portée de son vivant. Personne n'imaginait non plus qu'on ne hélerait plus de taxi, qu'on rencontrerait son conjoint en ligne ou qu'un colis arriverait en quelques heures.
+#454 | Philip Su | opinion | BgE6yfblex0 13:19 | Les reconversions à l'échelle d'une génération ne sont plus possibles quand on remplace des gens en poste
+La part des agriculteurs aux États-Unis est passée de 40 % à environ 4 %, mais ce sont les enfants qu'on a envoyés étudier, pas les agriculteurs qu'on a reconvertis. Aujourd'hui l'IA touche des gens en poste : il a dit franchement à une amie comédienne de doublage de jeux vidéo que son métier allait disparaître en quelques années. Il demande d'adapter les lois et la société.
+#455 | Philip Su | opinion | BgE6yfblex0 14:58 | Cette fois c'est différent, car les machines deviennent générales
+Il admet que les prédictions de fin des emplois ont toujours été fausses. Mais si des ordinateurs généralistes font mieux que nous et qu'on ne peut pas se reconvertir dans un domaine qu'ils ne font pas, certaines personnes ne pourront plus rien produire de commercialement compétitif.
+#459 | Philip Su | conseil | BgE6yfblex0 22:09 | Se disrupter soi-même avant que le monde le fasse
+Puisqu'on ne sait pas quels métiers resteront stables, survivront ceux qui s'adaptent vite et surfent sur la vague au lieu de vouloir l'arrêter. Il applique le dilemme de l'innovateur à sa propre carrière.
+#460 | Philip Su | exemple | BgE6yfblex0 23:13 | Effet superstar : Spotify, les comédiens de doublage, puis les codeurs
+La distribution mondiale fait que les meilleurs musiciens gagnent plus que jamais et que les autres ne peuvent plus vivre, alors qu'un barde local suffisait à un village. Une Scarlett Johansson pourra licencier sa voix et gagner davantage ; les autres comédiens n'en vivront pas. Philip Su s'attend à la même dynamique ailleurs.
+#461 | Philip Su | conseil | BgE6yfblex0 24:53 | Viser le top 10 %, sinon préparer un plan B
+Les meilleurs développeurs gagneront plus qu'avant car ils créeront beaucoup plus de valeur, mais les autres auront des emplois moins payés ou pas d'emploi. Si on ne peut pas atteindre le top 10 %, se demander si on peut vivre avec moins, se reconvertir ou se spécialiser dans un domaine où on peut être dans ces 10 %. Il compare au basket : un coach de lycée gagne sa vie, seul le top 0,1 % devient LeBron.
+#462 | Philip Su | opinion | BgE6yfblex0 26:30 | Des codeurs « niveau NBA » recrutés dès le lycée
+La télévision et la publicité ont fait valoir le visage de Michael Jordan bien plus que les premiers contrats de baskets. La même agrégation de valeur s'appliquera aux codeurs : des offres à 20 ou 100 millions, comme chez Meta, ne paraissent absurdes que si l'on ignore cette distribution extrême.
+#463 | Philip Su | opinion | BgE6yfblex0 27:36 | Tout dépend de qui possède le robot
+Un robot produit la même valeur, mais le résultat est opposé selon que le travailleur ou son patron l'achète, et on va vers le patron. Remplacer des emplois pénibles chez Amazon (il a fait ce travail) serait bien si le travailleur gardait une part de la production ; sinon il craint des troubles, voire une révolution. Il veut des règles proactives, un capitalisme conservé mais sans que toute la valeur aille à une seule personne ou entreprise.
+#464 | Philip Su | opinion | BgE6yfblex0 29:14 | Côté optimiste : éducation, santé, pauvreté
+L'IA offre gratuitement un tuteur infiniment patient à un enfant dont les parents ou l'école ne peuvent pas aider ; son fils a beaucoup appris avec GPT. Elle peut accélérer les découvertes en santé, comme sur les protéines. La question est la répartition de cette abondance.
+#465 | Philip Su | opinion | BgE6yfblex0 32:33 | Une société doit offrir à chacun un travail respecté qui nourrit
+Le principe « qui ne travaille pas ne mange pas » ne tient que si toute personne prête à travailler peut être payée pour ce qu'elle sait faire. Il cite un employé trisomique qui emballe les courses et demande ce qui arrive quand nous paraîtrons tous peu intelligents face à l'IA.
+#466 | Philip Su | anecdote | BgE6yfblex0 33:41 | Il a prévenu son développeur qu'il n'était plus rentable sans maîtriser l'IA
+Il développe une application de podcast avec un développeur brésilien moins expérimenté et lui a dit franchement que, financièrement, l'embaucher n'avait plus de sens. Il lui a demandé d'étudier à fond les LLM et de les utiliser en permanence. Il le garde parce qu'il aime travailler avec lui.
+#468 | Philip Su | opinion | BgE6yfblex0 35:23 | Une sorte de « commerce équitable » du travail humain
+Il imagine qu'on paie volontairement environ 15 % de plus parce qu'un humain fait le travail, pour sa dignité et sa contribution. Sans cela, il craint une course aux salaires les plus bas à mesure que l'IA remplace tout.
+#473 | Steve Huynh | conseil | BgE6yfblex0 39:48 | Laisser l'IA faire le code répétitif et garder les parties importantes
+Un invité attaché à tout écrire lui-même trouvait l'IA inintéressante. Steve en est surpris : on peut au moins lui faire générer le boilerplate et remplir soi-même les parties qui comptent ou qu'elle réussit mal.
+#474 | Philip Su | opinion | BgE6yfblex0 40:55 | Coder avec l'IA rend très productif mais transforme le métier en relecture de code
+Il est hyperproductif avec l'IA mais passe une grande partie de ses journées à relire son code médiocre, alors qu'il aimait l'écrire. L'employeur attend le maximum de production pour le salaire, ce qu'il trouve juste. Il distingue ce qui est le plus productif commercialement de ce qu'on aime faire, comme on taille du bois pour le plaisir.
+#475 | Steve Huynh | opinion | BgE6yfblex0 42:00 | Avec les agents, le développeur devient un chef d'équipe
+Les agents sont comme des stagiaires très capables qu'il faut recadrer. L'expérience d'avoir vu des projets échouer de nombreuses façons permet de reconnaître les mêmes échecs quand on lâche une équipe d'agents sur un projet.
+#476 | Philip Su | opinion | BgE6yfblex0 43:05 | Il restera un humain dans la boucle, mais il devra être de plus en plus exceptionnel
+L'IA sera un jour un bon chef d'équipe d'agents. Il rappelle qu'en 18 mois les LLM sont passés des haïkus à des retours utiles sur des PR, et que les manques actuels seront selon lui comblés en quelques années.
+#477 | Philip Su | opinion | BgE6yfblex0 44:11 | Une IA vraiment drôle serait un signal d'alarme sur la manipulation
+Faire rire exige un modèle très fin de ce que pense l'auditeur, et de la surprise. Une IA qui nous comprend au point de nous faire rire pourrait nous faire faire bien d'autres choses. Il juge illusoire de croire qu'on contiendra une telle intelligence.
+#499 | Demetri Spanos | anecdote | DF5M5CJi9sM 1:06 | Les jeunes ingénieurs s'inquiètent de l'IA bien plus que leurs aînés ne l'ont connu
+Demetri anime un réseau informel de mentorat d'ingénieurs au début de la vingtaine, qui lui parlent beaucoup de leurs craintes sur l'IA pour leur carrière. Ce sont des inquiétudes que lui et Steve n'ont jamais eues au même âge.
+#500 | Demetri Spanos | opinion | DF5M5CJi9sM 2:14 | L'IA bouscule juniors et profils confirmés, mais avec des problèmes différents
+Demetri Spanos, qui a des décennies d'IA et de ML, décrit une diffusion progressive : réservée à quelques spécialistes chez Google ou Facebook il y a 20 ans, puis à des équipes ML de 4 ou 5 personnes vers 2015, elle touche maintenant presque tous les métiers de la tech. Les juniors et les profils en milieu ou fin de carrière sont tous deux perturbés, surtout sur le code, mais font face à des incitations et des problèmes très différents. Il faut donc les conseiller séparément.
+#501 | Demetri Spanos | opinion | DF5M5CJi9sM 2:47 | Même les sceptiques admettent que l'IA fera une grosse part du code d'ici quelques années
+Selon lui, même la plupart des sceptiques jugent que l'IA progresse assez vite pour représenter d'ici 3 ou 4 ans une part importante au moins du code à faible enjeu. Pour les enthousiastes, on y est déjà : hors problèmes les plus durs, les modèles frontière suffisent avec des tests. Des gens qui disaient il y a six mois ne jamais vouloir l'utiliser jugent désormais cela inévitable, d'où l'anxiété des jeunes diplômés sur la valeur de leurs compétences dans 5 ans.
+#506 | Demetri Spanos | opinion | DF5M5CJi9sM 10:28 | Les LLM progressent aussi en raisonnement informel d'ingénieur, sans métrique pour le prouver
+On parle surtout des progrès en code et en tickets fermés, qui sont quantifiables. Demetri juge subjectivement que le raisonnement large s'améliore aussi nettement, même s'il ne peut pas le chiffrer. C'est ce qui décidera jusqu'à quand on peut se passer des fondamentaux.
+#511 | Demetri Spanos | conseil | DF5M5CJi9sM 17:37 | Faites en sorte que le directeur préfère passer par vous plutôt que par l'IA
+Un directeur pourrait demander directement à l'IA d'améliorer la latence P95 ; votre valeur est d'avoir l'expertise pour le faire mieux que lui, afin qu'il continue à vous confier le travail. Il prévient qu'on peut le faire de façon pathologique, comme l'ingénieur dont le système obscur garantit l'emploi : ne le faites pas, faites-le de façon vertueuse. Il raisonne sur un horizon d'environ 5 ans pour les juniors qu'il mentore.
+#512 | Demetri Spanos | methode | DF5M5CJi9sM 18:43 | Garder l'avantage sur le LLM en connaissant l'architecture interne
+Quand le directeur vous sollicite, pouvoir répondre que vous avez lu le code, que vous comprenez l'architecture et que vous saurez orienter le LLM à tel et tel endroit, ce qu'il ne saurait pas faire. Cet avantage vaut pour l'instant : le jugement d'ingénierie informel des IA s'améliore et il est difficile à quantifier.
+#514 | Steve Huynh | opinion | DF5M5CJi9sM 20:17 | On passe d'un pilotage prescriptif des LLM à un pilotage déclaratif
+Steve insiste pour toujours savoir quels leviers permettent d'obtenir les résultats voulus, ce qui est difficile sans comprendre l'intérieur. Il voit une tension : l'usage des LLM glisse de « voici comment faire » à « voici ce que je veux, peu importe comment ».
+#516 | Demetri Spanos | opinion | DF5M5CJi9sM 21:55 | Les projets modestes se génèrent presque seuls, pas ceux proches de l'état de l'art
+Pour des projets de quelques dizaines de milliers de lignes, avec des buts et une qualité attendue modérés, il juge qu'on peut désormais payer et obtenir un résultat correct. Près de l'état de l'art (ray tracing, mécanismes d'attention, valorisation d'options), savoir quoi faire reste le difficile et les résultats sont incertains. Ses budgets clients les plus élevés (50 000 à 100 000 dollars) ne changent rien : des experts avec 15 ans d'expérience produisent une bien meilleure architecture, tout en profitant de l'accélération des LLM.
+#521 | Steve Huynh | question | DF5M5CJi9sM 29:01 | Si le code se crée 10 à 100 fois plus vite, où sont les nouveaux logiciels ?
+Steve demande pourquoi il utilise les mêmes applications qu'il y a cinq ans, sans explosion de qualité ni de fonctionnalités. Il note même une disponibilité dégradée, citant GitHub. La question teste l'écart entre les promesses de l'IA et ce qu'un utilisateur constate.
+#522 | Demetri Spanos | critere | DF5M5CJi9sM 30:05 | Deux tests sceptiques pour juger les promesses de l'IA
+Premier test : existe-t-il une application excellente en elle-même qui n'aurait pas pu exister sans IA ? Second test : une très bonne application construite pour 10 % du coût, du temps ou du risque ? Il dit n'avoir vu ni l'un ni l'autre et demande qu'on lui montre des contre-exemples.
+#523 | Demetri Spanos | chiffre | DF5M5CJi9sM 31:10 | Gain de productivité réel d'une équipe avec l'IA : environ 20 %
+Il mesure la valeur économique produite par une équipe en 6 mois avec l'IA par rapport à ce qu'elle aurait produit sans, et non le nombre de PR générées. Pour des équipes matures, il estime le gain autour de 20 %, pas 10 fois. Limite : il voit trois à cinq entreprises par an, loin d'un large échantillon.
+#525 | Demetri Spanos | opinion | DF5M5CJi9sM 34:25 | Les applis générées par IA pourraient rester invisibles, comme les sites GeoCities ou Wix
+Une hypothèse explique pourquoi on ne voit pas d'explosion d'applications : des outils permettent de fabriquer de petits logiciels pour un besoin personnel ou un petit commerce, comme GeoCities puis Squarespace ou Wix. Des millions existent peut-être sans que personne n'en entende parler. Il la présente comme une hypothèse à vérifier sur un ou deux ans.
+#526 | Steve Huynh | opinion | DF5M5CJi9sM 37:08 | Contre-argument : des outils simples portent de vrais succès, mais le vibe code n'atteint pas encore le haut du panier
+Les moteurs de recherche et de recommandation ne font remonter que le meilleur, et le vibe coding atteint difficilement ce niveau, ce qui expliquerait en partie son invisibilité. Steve objecte pourtant que beaucoup d'entreprises réussissent avec de simples sites WordPress, la voie la plus rapide vers un site.
+#531 | Steve Huynh | critere | DF5M5CJi9sM 44:51 | Les entreprises gardent ceux qui adoptent vraiment l'IA
+Les gros contributeurs qui maîtrisent l'IA et les agents sont plus récompensés que jamais, alors qu'on imaginait six mois plus tôt remplacer les équipes par des PM avec un abonnement Claude Code. D'après ce qu'il voit, ceux qui appliquent l'IA à leur travail sont retenus, ceux qui ne contribuent pas clairement et ne s'y mettent pas risquent davantage de partir.
+#535 | Demetri Spanos | question | DF5M5CJi9sM 50:51 | Préférez-vous quatre ingénieurs sans IA, ou trois plus le salaire du quatrième en crédits IA ?
+Il pose cette question à ses clients pour cadrer l'adoption de l'IA, avec des ingénieurs juniors de niveau big tech. Elle force à comparer coût et valeur, et se repose autrement selon la taille (9 contre 10 ingénieurs). Selon lui, vers trois ou quatre, on préfère souvent quatre ingénieurs avec IA à cinq sans, pour une facture comparable, ce qui concorde avec son gain d'environ 20 %.
+#536 | Steve Huynh | question | DF5M5CJi9sM 52:33 | Le « data center de génies » coûtera-t-il aussi cher que les génies ?
+L'IA peut travailler à toute heure, contre environ 8 heures par jour pour un humain, mais les labos publient leurs revenus et non leurs marges. Steve soupçonne qu'entre centres de données, calcul, pré-entraînement et inférence, le coût réel de remplacement d'un développeur pourrait approcher son salaire.
+#537 | Demetri Spanos | opinion | DF5M5CJi9sM 53:41 | L'économie du remplacement par l'IA varie selon les pays
+Comparer l'IA au salaire d'un jeune de 24 ans chez Google à San Francisco ne dit rien du Japon, de Shanghai, de Mumbai ou de Riyad. Les marchés du travail locaux peuvent donner des calculs très différents.
+#538 | Demetri Spanos | opinion | DF5M5CJi9sM 54:47 | Les « interruptions de jugement » limitent les agents qui tournent 24 h sur 24
+Un travail utile s'arrête régulièrement jusqu'à ce qu'un arbitre dise si le résultat est vraiment bon, pas seulement bon sur le papier. L'IA peut faire tout ce qu'on a demandé, par exemple passer les styles en rouge, et l'on découvre ensuite que la demande était mauvaise. On ignore encore jusqu'où un LLM juge peut remplacer ce jugement humain.
+#547 | Demetri Spanos | conseil | DF5M5CJi9sM 1:11:44 | Ne pariez pas l'avenir de l'équipe sur un workflow IA présumé stable
+Les orchestrateurs sont passés en six mois à des versions avec boucles puis essaims, et une autre rupture est probable dans six mois. Investissez des ressources à court terme pour explorer ces outils, mais ne croyez pas avoir trouvé la méthode définitive.
+#550 | Demetri Spanos | methode | DF5M5CJi9sM 1:16:50 | Traiter le LLM comme une « calculatrice de texte » avec des questions étroites
+Plutôt que de donner toutes les données à l'IA, lui poser sur chaque enregistrement des questions très précises : quel est le nom, demande-t-on un remboursement, est-on dans la garantie, y a-t-il un numéro de rappel. Exiger un JSON avec score de confiance ou « indéterminé », puis croiser avec un document de politique et traiter le reste en code déterministe. Utile dans les secteurs traditionnels (mines, bois, textile), où cette idée est encore peu connue.
+#553 | Steve Huynh | exemple | DF5M5CJi9sM 1:19:33 | Les nouveaux modèles élargissent le périmètre : on demande un sandwich, ils refont la cuisine
+Steve rapporte la formule d'un ami sur les modèles qui en font beaucoup trop. Il cite aussi les robots de service client qu'on détourne pour écrire du code et profiter de tokens gratuits ; des primitives bornées empêcheraient cela.
+#592 | Incertain | opinion | E0zdUfx6VZc 0:00 (extrait de BgE6yfblex0) | Personne ne sait quels métiers résisteront à l'IA
+Les recommandations du type « devenez plombier ou machiniste » sont jugées mal fondées. Analogie : après la victoire de Deep Blue sur Kasparov, certains croyaient le go imbattable et se sont trompés. Il faut se méfier de quiconque recommande un domaine précis comme refuge.
+#609 | Philip Su (nom déduit) | opinion | G_anFo7E73Q 0:00 (extrait de BgE6yfblex0) | L'humour sera le signal que l'IA nous comprend trop bien
+Faire rire exige de la surprise et une théorie de l'esprit complète de l'auditeur. La personne n'a encore jamais vu une blague drôle venant d'un LLM. Le jour où une IA fera vraiment rire, il faudra craindre la manipulation.
+#610 | Philip Su (nom déduit) | opinion | G_anFo7E73Q 0:40 (extrait de BgE6yfblex0) | Croire qu'on contiendra une IA très avancée est une erreur
+Une IA capable de vous comprendre assez pour vous faire rire peut aussi vous faire faire beaucoup d'autres choses. La personne juge mal fondée l'idée que des garde-fous ou notre intelligence suffiront à la contenir.
+#664 | Steve Huynh | opinion | Gp92Lqot-V8 7:04 (extrait de DF5M5CJi9sM) | Ceux qui appliquent vraiment l'IA sont gardés et récompensés
+Les hauts performeurs qui comprennent l'IA et savent piloter des agents sont plus récompensés que jamais. L'idée de remplacer les équipes d'ingénieurs par des chefs de produit avec un abonnement ne s'est pas vérifiée. Ceux qui ne s'y mettent pas et contribuent peu risquent davantage d'être licenciés.
+#665 | Demetri Spanos | opinion | Gp92Lqot-V8 7:38 (extrait de DF5M5CJi9sM) | Des experts très performants partent parce qu'on leur impose une façon de travailler avec l'IA
+Le statut de haut performeur dépend désormais de la perception à travers l'IA. L'invité connaît des spécialistes objectivement excellents avant l'IA (exemple hypothétique : un expert en sécurité de plusieurs décennies) qui ont donné leur démission, estimant ne plus pouvoir travailler avec la rigueur que le métier exige.
+#668 | Steve Huynh | conseil | Gp92Lqot-V8 10:54 (extrait de DF5M5CJi9sM) | Son assurance : utiliser l'IA pour livrer plus de choses, plus vite
+La productivité se juge sur ce qui est produit. Livrer davantage et plus vite grâce à l'IA est selon lui une bonne police d'assurance pour garder son poste.
+#669 | Demetri Spanos | chiffre | Gp92Lqot-V8 11:29 (extrait de DF5M5CJi9sM) | L'IA bien utilisée apporte peut-être 20 % de valeur économique, pas 10 fois
+Métrique difficile à truquer : comparer ce qu'une équipe de 5 à 10 ingénieurs a produit en 6 mois à ce qu'elle aurait produit sans IA. D'après des études informelles chez des clients, l'invité estime le gain à environ 20 % ; il n'a jamais vu de facteur 10.
+#670 | Incertain | opinion | HLxA1Gh-x3g 0:33 | La seule prédiction sûrement fausse est que ton métier restera le même
+Qu'on croie à l'augmentation ou au remplacement par l'IA, les métiers du logiciel changent plus vite que jamais. Ne prendre aucune mesure pour l'un des deux scénarios, c'est la seule position perdante à coup sûr (formulation tirée de l'échange d'introduction avec l'invité Philip, janvier 2026).
+#671 | Philip Su | anecdote | HLxA1Gh-x3g 1:06 | De l'autocomplétion aux agents : le déclic des deux derniers mois
+Philip utilise l'IA pour coder depuis un peu plus de deux ans, depuis Copilot, qui ne faisait alors gagner qu'un peu de temps et laissait ses collègues sceptiques. Vers janvier 2026, il observe un réveil : les sceptiques admettent que l'IA peut faire un travail logiciel important et plus seulement compléter des lignes.
+#673 | Philip Su | opinion | HLxA1Gh-x3g 2:47 | Le rôle traditionnel du contributeur individuel est sans doute terminé
+L'IC traditionnel se concentrait sur un problème et discutait des compromis avec deux collègues. Avec les agents, on fait un travail de manager : prioriser entre agents, arbitrer entre deux LLM en désaccord, planifier la semaine et déléguer presque tout. Philip précise avoir alterné environ six fois entre management et IC dans sa carrière.
+#674 | Philip Su | exemple | HLxA1Gh-x3g 3:52 | Des non-développeurs construisent déjà leurs propres outils
+Philip cite le podcast Hard Fork : un plombier a écrit son logiciel de prise de rendez-vous uniquement avec l'IA. Il voit le logiciel s'étendre vers des métiers non techniques, où ces gens font eux-mêmes leur travail logiciel.
+#676 | Philip Su | opinion | HLxA1Gh-x3g 5:31 | Les limites « fondamentales » des LLM ne protègent pas la majorité
+Certains experts, comme Yann LeCun, jugent les LLM fondamentalement incapables de certaines choses. Même si c'est vrai, la plupart des gens ne font pas partie de ceux que l'IA ne pourra pas dépasser ; dès Deep Blue, la machine battait aux échecs la plupart des humains.
+#677 | Philip Su | opinion | HLxA1Gh-x3g 6:05 | L'IA n'a pas à battre le meilleur humain, seulement la plupart
+Demander s'il existera toujours un humain meilleur que l'IA est la mauvaise question : il y en aura dans chaque domaine. Si l'IA fait mieux que 90 % des gens (par exemple 90 % des managers), elle peut déjà les remplacer.
+#678 | Steve Huynh | anecdote | HLxA1Gh-x3g 6:41 | Steve reconnaît avoir déplacé les buts face au codage par IA
+Il dit avoir été un « luddite » : il affirmait que l'IA ne saurait pas faire les questions LeetCode, puis les olympiades de maths, puis préciser les exigences. Il distingue désormais les limites temporaires des limites fondamentales et admet s'être chaque fois raccroché à la prochaine limite temporaire.
+#679 | Steve Huynh | conseil | HLxA1Gh-x3g 7:13 | Il suffit qu'une limite dure plus longtemps que ta carrière
+Pour quelqu'un, une limite temporaire de l'IA qui ne serait levée qu'après sa vie active équivaut à une limite fondamentale : il lui suffit de la distancer le temps de sa carrière. La situation de ses enfants serait une autre histoire.
+#680 | Steve Huynh | opinion | HLxA1Gh-x3g 8:19 | La responsabilité protège les métiers où quelqu'un signe de son nom
+Malgré des données d'entraînement abondantes, les radiologues n'ont pas été remplacés, en partie parce qu'un médecin engage son nom sur le diagnostic et assume l'erreur. Une IA ne peut pas subir de conséquences : on ne peut pas la « virer » si elle gère mal ton argent.
+#681 | Philip Su | opinion | HLxA1Gh-x3g 9:27 | Réglementation, syndicats et statut juridique peuvent freiner ou encadrer le remplacement
+La réglementation et les syndicats maintiennent des humains (ex. le métro télécommandé de Londres avec un conducteur inutile plus un accompagnant). Philip imagine qu'un statut juridique de personne pour l'IA, comme celui accordé aux entreprises, pourrait un jour rétablir la responsabilité. Les tribunaux devront trancher les dégâts causés par des agents.
+#682 | Philip Su | opinion | HLxA1Gh-x3g 13:55 | Notre méfiance dépend de notre connaissance de l'alternative humaine
+Steve préfère la route aux voitures autonomes mais pas l'avion sans pilote. Philip répond qu'on sait à quel point les conducteurs peuvent être mauvais (alcool, téléphone), alors que les pilotes ne le sont visiblement pas autant ; la question est de savoir quelle part des emplois ressemble à l'un ou à l'autre.
+#683 | Philip Su | opinion | HLxA1Gh-x3g 14:29 | On pardonne moins à une machine qu'à un humain
+Même si Waymo est statistiquement plus sûr au kilomètre qu'un conducteur moyen, au premier blessé on veut un coupable. On pardonne davantage à un conducteur ivre qu'à une IA sobre, peut-être parce qu'on peut s'identifier à lui. C'est un frein psychologique à l'adoption.
+#684 | Philip Su | anecdote | HLxA1Gh-x3g 16:40 | Certains préfèrent l'objectivité d'une machine au jugement humain
+À Londres, des chauffeurs sont passés d'une compagnie de mini-cabs à Uber parce que le répartiteur humain donnait les meilleures courses à ses favoris. Des jeunes préféreraient aussi un thérapeute IA pour ne pas se sentir jugés. Dans plusieurs domaines, l'absence d'humain est un atout.
+#685 | Philip Su | opinion | HLxA1Gh-x3g 19:56 | L'IA sera adoptée d'abord là où l'alternative est rien
+Pour des gens sans accès à un médecin ou à l'école, une réponse juste deux fois sur trois vaut mieux que rien, même si les classes aisées la refusent. Les progrès viendront d'abord par ces marges, avant de concurrencer l'offre premium.
+#686 | Philip Su | exemple | HLxA1Gh-x3g 21:05 | Façon de travailler début 2026 : très peu de code écrit à la main
+Philip dit avoir écrit très peu de lignes depuis six mois et, depuis deux mois (Opus 4.5, Claude Code récent, Codex 5.2), faire bien plus confiance à l'IA pour l'analyse et le code. Avec deux bots de revue sur GitHub, il relit moins attentivement, sans aller jusqu'à tout valider les yeux fermés.
+#689 | Philip Su | opinion | HLxA1Gh-x3g 23:52 | Prédiction : un code touché par des humains sera un jour vu comme de moindre qualité
+Comme avec la conduite automatisée, on pourrait basculer vers des services garantissant qu'aucun humain incompétent n'a touché au code, au point de cacher les interventions humaines. C'est une prédiction assumée et discutée, pas un état présent : Steve objecte que pour une infrastructure critique comme S3 on ne voudrait pas de code non relu.
+#690 | Steve Huynh | opinion | HLxA1Gh-x3g 24:27 | Le « goût » est la dernière ligne de repli
+Après les limites sur les maths ou les exigences, l'argument actuel est que les humains resteront grâce au goût et à l'expérience qu'on ne peut pas compresser. Steve dit ne plus être dans ce camp du déplacement des buts et pose la question : limite temporaire ou fondamentale ? Il cite Boris de Claude Code, qui n'écrit plus de code et fait faire la première revue par l'IA.
+#691 | Philip Su | opinion | HLxA1Gh-x3g 24:27 | Le « goût » comme rempart contre l'IA est probablement temporaire
+Chacun croit son goût unique, mais les artistes apprennent aussi en regardant d'autres œuvres. La plupart des professionnels ne font pas un travail unique et sont facilement remplaçables ; il y a des exceptions. Même sans goût, une IA peut produire 10 000 variantes et garder les deux qui marchent.
+#692 | Steve Huynh | opinion | HLxA1Gh-x3g 26:06 | Copier le style d'un auteur sans protection pose un problème d'incitation
+S'inspirer des autres est normal, mais reproduire le style d'une seule personne à partir de ses données n'est pas acceptable à ses yeux. La constitution américaine protège les inventions pour encourager l'innovation ; rien d'équivalent n'existe pour l'IA en 2026, et quand l'imitation ne coûte rien on peut hésiter à publier.
+#695 | Philip Su | opinion | HLxA1Gh-x3g 32:43 | Quand produire du logiciel coûte presque rien, la valeur va aux utilisateurs
+Le gain devient du surplus du consommateur : les gens utilisent le logiciel presque gratuitement, et il devient difficile d'en vivre très largement. Analogie : le traitement de texte a supprimé les étages de secrétaires dactylos ; plus de logiciel sera écrit par des gens moins compétents, et le monde y gagnera, même si les experts s'en plaindront.
+#696 | Incertain | conseil | HLxA1Gh-x3g 36:01 | Parier explicitement sur un scénario et agir en conséquence
+Choisir entre le futur « augmentation » et le futur « remplacement », puis prendre des mesures actives. Penser que son métier sera identique dans un an est presque sûrement faux, et ne rien faire revient à se laisser distancer.
+#697 | Philip Su | conseil | HLxA1Gh-x3g 37:40 | Camp « augmentation » : pousser l'usage des agents à fond ; camp « remplacement » : changer de compétences
+Si tu crois à l'augmentation : faire tourner huit agents en parallèle comme les meilleurs, construire des sous-agents personnalisés, payer les versions maximales de Cursor, Claude Code et deux autres outils (il évoque 900 dollars par mois). Si tu crois au remplacement : changer activement de compétences en supposant que ton poste disparaît.
+#699 | Incertain | conseil | HLxA1Gh-x3g 38:46 | Un développeur qui n'adopte pas les outils IA est en train de perdre
+Cela vaut pour les développeurs en poste comme pour ceux qui essaient d'entrer dans le métier. Les métiers manuels ne sont pas menacés, mais les gens ne s'y reconvertissent pas en pratique, donc il faut maîtriser l'IA.
+#701 | Incertain | critere | HLxA1Gh-x3g 41:00 | Le point de bascule économique : faire mieux que beaucoup de gens
+L'IA n'a pas besoin d'être plus drôle que Dave Chappelle, seulement plus drôle qu'un open mic moyen. La transformation économique et de la main-d'œuvre commence dès qu'elle dépasse un grand nombre de personnes, pas tous les humains.
+#702 | Philip Su | opinion | HLxA1Gh-x3g 42:42 | On paie parfois plus parce qu'un humain a fait la chose
+Tapis faits main, café préparé par un barista contre machine à un bouton : on accepte un produit moins régulier et plus cher parce qu'un humain y a participé. Steve objecte que c'est peut-être un luxe de riches et que les artistes ont des loyers à payer.
+#703 | Steve Huynh | anecdote | HLxA1Gh-x3g 45:28 | ClaudeBot donne l'impression d'envoyer des SMS à un employé
+Steve a acheté un Mac Mini pour installer ClaudeBot (renommé MultBot) et dit ne pas avoir été aussi enthousiaste depuis ChatGPT. Ce n'est plus un outil dans l'IDE mais quelque chose à qui il délègue comme à un salarié ; il pense que le travail de bureau clic et saisie n'a rien de spécial et que les développeurs doivent se préoccuper sérieusement de la suite.
+#704 | Philip Su | question | HLxA1Gh-x3g 46:03 | La vraie question : faire plus avec plus, ou pareil avec moins ?
+Pour estimer les délais de remplacement, Philip cite la responsabilité des erreurs et ce choix. Il demande à Steve s'il réduira son équipe dans l'année ou élargira ce qu'il fait avec la même équipe : question utile pour juger l'effet de l'IA sur sa propre activité.
+#707 | Steve Huynh | exemple | HLxA1Gh-x3g 48:51 | Le gain d'un scribe sert à voir plus de patients, pas à mieux les voir
+Un dermatologue disait encaisser environ 2 millions par an en gérant son cabinet comme une entreprise, avec des actes esthétiques facultatifs, et avoir investi dans un scribe qui lui permet de faire passer autant de patients qu'il veut. Exemple d'un gain de productivité réinvesti en volume.
+#711 | Incertain | opinion | HLxA1Gh-x3g 52:43 | Les biens positionnels garderont leur prix même si le logiciel devient gratuit
+Certains biens (la meilleure place d'un match, un billet de Super Bowl) ne dépendent pas du coût de production mais de la concurrence entre acheteurs. Avec les inégalités, leur prix peut monter, et la demande continuera de repousser la frontière de ce qui a de la valeur.
+#719 | Steve Huynh | exemple | HLxA1Gh-x3g 1:04:15 | La recherche originale, faite en parlant aux gens, reste hors de portée de l'IA
+Gergely (Pragmatic Engineer) recrutait un chercheur-rédacteur et on lui a suggéré d'utiliser un agent. Or l'IA ne fait que lui resservir ses propres écrits : la valeur vient des appels et des visios pour trouver l'histoire. Steve y voit une possible limite fondamentale.
+#720 | Steve Huynh | opinion | HLxA1Gh-x3g 1:07:32 | Au poker, l'IA gagnerait par le nombre, à cause de la part de hasard
+Le meilleur joueur ne gagne pas chaque année (Chris Moneymaker, mauvais joueur, a gagné en 2003). Si les IA étaient admises au tournoi à 10 000 dollars d'entrée, elles gagneraient environ une fois sur deux quand elles formeraient la moitié du champ ; il pense qu'on ne les admettra jamais.
+#721 | Philip Su | opinion | HLxA1Gh-x3g 1:09:12 | Une activité peut survivre à une IA meilleure si le plaisir est de battre des humains
+Un champion de go a arrêté après sa défaite contre une machine, mais on n'a jamais autant joué aux échecs. Au poker, le plaisir pourrait tenir à la compétition entre humains, où un seul gagne, plutôt qu'à battre l'ordinateur.
+#722 | Philip Su | question | HLxA1Gh-x3g 1:10:19 | La question de fond : pour quoi valorise-t-on les humains ?
+Remplacement ou augmentation, l'emploi va bouger. Le capitalisme a longtemps valorisé les gens pour leur production économique ; l'IA oblige à se demander si on les valorise pour bien plus.
+#725 | Invité (nom inconnu) | conseil | HVZ-vEyQt5k 0:00 (extrait de XvtuW0UN4aA) | Adopter l'IA en restant sceptique et sélectif
+Ne pas en dépendre à 100 % ; le vibe coding n'est pas la voie selon elle. Choisir avec soin ses outils parmi les nombreux lancements.
+#751 | Steve Huynh | chiffre | HrTn6EzrNzY 0:00 (extrait de oAdDPtj0svc) | Coder n'est que 15 % de la journée, et l'IA ajoute des bugs
+Le reste de la journée consiste en tâches floues où l'IA peine. Le gain de productivité observé se traduit surtout par plus de pull requests (quantité, pas qualité), et selon une étude d'Uplevel, le code écrit avec Copilot augmente les bugs de 41 %. Faire écrire des systèmes entiers qu'on ne comprend pas est plus risqué que le copier-coller.
+#752 | Steve Huynh | opinion | HrTn6EzrNzY 0:38 (extrait de oAdDPtj0svc) | Les emplois de développeur sont sûrs car le backlog ne se vide jamais
+Quand ça casse, c'est un ingénieur compétent qui répare. Les LLM sont excellents pour le code répétitif et aident les débutants ; ils accéléreront le développement et relèveront les attentes envers un bon développeur. Le travail à faire recule comme l'horizon.
+#757 | Steve Huynh | opinion | IMiYawxC6EU 3:14 | En 2024, l'IA ne l'inquiétait pas : limites d'apprentissage et pas de profits
+Les LLM n'apprenaient pas seuls de compétences nouvelles, on ne peut pas prévoir la prochaine percée, et personne ne gagnait d'argent hors des vendeurs de pelles comme Nvidia. Il voyait plutôt des assistants qui amplifient nos capacités et dont on vérifie le travail (avis daté de septembre 2024).
+#781 | Tuomas Artman (nom déduit) | opinion | JoCcqy8hMLQ 0:00 (extrait de g8iO2Z-oJDY) | Des agents IA coûteront plus cher qu'un ingénieur, puis baisseront
+La personne pense que certains agents coûteront plus qu'un ingénieur avant que les prix baissent grâce à une meilleure efficacité. Si l'on apprend à faire coopérer les agents, on pourra en lancer des milliers ou un million sur un même problème, à un coût d'abord immense.
+#793 | Aneesh Chopra | opinion | L4-sJcTr0YU 9:55 | Le monde manque de logiciel et l'IA va le diffuser
+Il n'y aurait qu'environ un million de programmeurs, et même chez Google ou Meta une grande partie du travail reste « industrielle » (réunions, arbitrages) sans outil logiciel. Faciliter la création aurait donc un effet énorme.
+#794 | Aneesh Chopra | opinion | L4-sJcTr0YU 11:35 | Un logiciel moins cher ouvre la voie au logiciel personnel et jetable
+Comme la musique générée pour une blague avec Suno ou Udio, baisser le coût de création fait apparaître des besoins nouveaux, par exemple une mini application pour les voisins de tribune au Super Bowl, inutile le lendemain.
+#795 | Aneesh Chopra | opinion | L4-sJcTr0YU 13:46 | Comme YouTube, l'IA créera des formats qu'on n'imagine pas
+En 2005, on croyait avoir assez de télévision ; les formats natifs (déballage de jouets, get ready with me) dépassent aujourd'hui la télé classique, et Twitch a surpris de même. Aneesh attend la même chose pour le logiciel et ne prétend pas savoir quels formats.
+#796 | Aneesh Chopra | conseil | L4-sJcTr0YU 15:24 | Utilisez tous les nouveaux produits pour forger votre intuition
+Le cofondateur d'Aneesh, passionné de technologie, avait toujours 3 à 9 mois d'avance d'intuition parce qu'il essayait tout. Essayez la plupart des grands produits et modèles à leur sortie, même sans les utiliser très bien : ce sont des sources primaires.
+#798 | Steve Huynh | opinion | L4-sJcTr0YU 15:57 | Les agents de code révèlent qui construit vraiment
+Avec les directions qui imposent l'IA, on voit mieux qui est un bâtisseur et qui se cache derrière la lenteur des organisations. Pour les passionnés c'est une renaissance, avec un effet machine à sous : on relance le prompt quand le résultat n'est pas le bon.
+#799 | Aneesh Chopra | opinion | L4-sJcTr0YU 17:05 | Les agents de code fonctionnent comme des récompenses aléatoires
+Parfois le résultat est formidable, souvent l'amélioration est marginale, parfois c'est un désastre : ce calendrier de récompenses variables explique l'effet casino. Aneesh pense aussi que la plupart des gens sont des bâtisseurs qui n'aspiraient pas à être des cadres intermédiaires.
+#801 | Aneesh Chopra | opinion | L4-sJcTr0YU 19:51 | Les généralistes montent et les rôles se spécialisent autrement
+Aneesh pense que le futur appartient en partie aux généralistes et voit la gestion de produit se dégrouper : des PM très techniques proches de la recherche dans les grands labos, d'autres qui pilotent de multiples agents de code. Il attend une nouvelle spécialisation plutôt qu'une guerre entre ingénieurs, produit et design.
+#802 | Aneesh Chopra | opinion | L4-sJcTr0YU 20:25 | Les frictions produit, design et ingénierie sont transitoires
+Un ingénieur qui relit la 57e PR d'un PM ou un designer qui voit une interface bâclée s'agacent, mais c'est le passage des anciennes définitions des métiers aux nouvelles.
+#803 | Aneesh Chopra | opinion | L4-sJcTr0YU 22:41 | Avec les agents, les managers retourneront à la pratique
+Une grande part du management consiste à allouer la ressource rare, les ingénieurs, avec beaucoup de conflits de priorités. Si on peut tout construire, ce travail perd de l'importance.
+#805 | Steve Huynh | opinion | L4-sJcTr0YU 24:17 | La liste de tâches ne sera jamais vide
+Pour Steve, même si tout ce qui figure sur la liste est fait, la frontière des problèmes s'étend et il faudra encore prioriser, comme un ballon qu'on serre d'un côté. Aneesh répond que la priorisation remontera au niveau de l'ambition de l'entreprise entière.
+#806 | Steve Huynh | opinion | L4-sJcTr0YU 24:50 | Le goulot se déplace du code vers la revue et l'observabilité
+Steve observe que le code devient un problème résolu et que les contraintes sont désormais la revue de code, l'observabilité et la garantie que le produit sert bien les clients. Aneesh pense qu'il faudra de bien meilleurs systèmes et qu'il restera des goulots et des arbitrages.
+#807 | Aneesh Chopra | opinion | L4-sJcTr0YU 25:56 | Automatiser l'optimisation libère le PM pour inventer
+Si les tests A/B et les améliorations fondées sur les données sont automatisés, le PM peut concevoir le futur et faire passer le produit d'un maximum local à un maximum global, rôle bien plus satisfaisant que celui qu'il avait.
+#809 | Steve Huynh | conseil | L4-sJcTr0YU 27:35 | Devenez un ingénieur produit à la frontière
+Steve résume le conseil durable aux développeurs juniors et intermédiaires : adopter la nouvelle technologie, se pencher sur les outils, devenir ingénieur produit plutôt qu'un spécialiste back-end enfermé qui fait tourner la machine. Aneesh approuve.
+#812 | Aneesh Chopra | opinion | L4-sJcTr0YU 28:07 | Les agents de code ne volent pas plus d'emplois que les tableurs
+C'est un nouvel outil et il faut l'adopter. Aneesh ajoute qu'il ne faut pas rester accroché au code machine quand l'assembleur est à la mode, et que selon Karpathy l'anglais est le nouveau langage de programmation : apprenez à vous y exprimer clairement.
+#813 | Aneesh Chopra | opinion | L4-sJcTr0YU 29:10 | Les entreprises ne vont pas recréer leur ERP en vibe coding
+Le SaaS ne représente qu'environ 10 % des dépenses des entreprises, donc le gain est faible et le risque énorme.
+#816 | Aneesh Chopra | opinion | L4-sJcTr0YU 30:18 | Les coûts de changement de fournisseur s'effondrent
+Certaines entreprises (ERP SAP ou Oracle, systèmes de référence) ont « des otages, pas des clients ». Les agents de code rendent la migration bien moins coûteuse et complexe ; c'est là l'histoire importante, plus que la mort du SaaS.
+#821 | Aneesh Chopra | opinion | L4-sJcTr0YU 35:46 | Les investissements massifs dans l'IA sont pour l'instant justifiés
+Selon Aneesh, toute la capacité mise en service est absorbée par la demande ; une bulle viendrait d'une offre construite loin devant la demande, ce qu'il ne voit pas. La demande latente d'intelligence serait à peine entamée.
+#822 | Aneesh Chopra | opinion | L4-sJcTr0YU 36:18 | Les agents de code vont s'étendre à tout le travail de la connaissance
+Aneesh infère que la stratégie d'Anthropic est que le meilleur modèle de code devienne le meilleur pour les projections financières, les essais et le reste. Comme une transformée de Fourier, représenter un domaine sous forme de code permet de profiter des progrès exponentiels des modèles.
+#823 | Aneesh Chopra | opinion | L4-sJcTr0YU 37:55 | On surestime le moment et on sous-estime la pente
+À propos d'Open Claw, Aneesh reprend une idée de Karpathy : l'outil du moment est trop commenté, mais ce qu'il annonce ne l'est pas assez, et parler d'AGI est exagéré.
+#824 | Aneesh Chopra | opinion | L4-sJcTr0YU 39:04 | Un agent avec tout le contexte : puissant et effrayant
+L'idée forte d'Open Claw, avec un accès à l'ordinateur, est que le contexte n'est plus donné au compte-gouttes mais retiré seulement si on le choisit.
+#827 | Aneesh Chopra | opinion | L4-sJcTr0YU 41:49 | Le prix des tokens : zéro pour le courant, plus haut pour la pointe
+Chaque modèle donné tend vers zéro et les modèles sont substituables pour environ 80 % des requêtes ; pour les 20 % où ils se spécialisent, le prix de la pointe devrait monter ou du moins ne pas baisser.
+#828 | Aneesh Chopra | opinion | L4-sJcTr0YU 41:49 | Refuser la publicité dans l'IA limite l'accès
+La publicité permet d'offrir de bonnes choses à ceux qui ne peuvent pas payer ; sans elle, les payeurs auraient plus d'intelligence que les autres. Bien faite, comme sur Instagram, elle est une expérience produit.
+#863 | NeetCode | opinion | LLUldqkvS6g 38:59 | Apprendre les outils d'IA est rapide : on en surestime l'importance
+Ce sont les outils les plus intuitifs qu'il ait utilisés ; demander d'abord un plan à l'outil n'est pas une courbe d'apprentissage pour un développeur. Il dit pouvoir rattraper un an de nouveautés en un jour et ne croit pas à la formule « quelqu'un qui utilise l'IA vous remplacera ».
+#864 | Steve Huynh | opinion | LLUldqkvS6g 41:44 | Pour le code, il mise sur l'analyse statique ciblée plus que sur les LLM actuels
+Il attendait de l'IA qu'elle découvre des liens inattendus entre domaines. Des milliards de lignes internes chez Amazon, absentes de l'entraînement, ne tiennent pas dans un contexte d'un million de tokens.
+#865 | Steve Huynh | opinion | LLUldqkvS6g 43:29 | Il n'est pas convaincu que les agents remplaceront les développeurs seniors
+Contextes limités, coût de calcul qui croît très vite et milliards de lignes internes absentes de l'entraînement le font douter. On gère les agents comme des stagiaires qui codent et testent, mais il ne voit pas encore un agent juger à la place du développeur.
+#869 | Philip Su (nom déduit) | opinion | LOxhdA7Urh4 0:00 (extrait de BgE6yfblex0) | L'IA peut apporter d'énormes bénéfices en éducation et santé
+Exemple : le fils de la personne a beaucoup appris avec ChatGPT pendant ses deux dernières années de lycée, comme avec un Wikipédia qui parle. Elle attend aussi des progrès sur les protéines, la santé, la pauvreté et les infrastructures, à condition que la technologie soit bien orientée.
+#880 | Steve Yegge | opinion | MFsYKQdcdz0 12:37 | Quand produire devient facile, l'avantage va à ceux qui ont du goût
+Selon lui, Google manquait de goût (la plupart de ses bons produits étaient des acquisitions) alors qu'Amazon avait la vision de Bezos. Dans les années à venir, ceux qui sauront quoi construire prendront l'avance, la production devenant peu coûteuse.
+#882 | Steve Huynh | opinion | MFsYKQdcdz0 17:40 | En 2025, les progrès des LLM lui paraissent ralentir et ciblés sur le code
+La nouveauté n'impressionne plus autant qu'aux premiers GPT, et beaucoup d'avancées viennent de l'effort mis spécifiquement sur ce qui accélère le développement logiciel.
+#883 | Steve Yegge | methode | MFsYKQdcdz0 19:20 | Découper les tâches des agents en pas conceptuels aussi petits que possible
+L'agent remplit sa fenêtre de contexte en essayant de bien faire la première tâche ; si on en donne trop, il panique ensuite et accumule les bidouilles. C'est un thème central de son livre Vibe Coding.
+#884 | Steve Yegge | chiffre | MFsYKQdcdz0 19:54 | Encore deux doublements par quatre attendus, soit 16 fois plus intelligent
+Yegge estime que les données disponibles permettent deux cycles de plus ; ensuite on ne sait pas : ralentissement, et il faudra apprendre à harnacher l'IA comme l'électricité, ou accélération si l'IA aide à son propre développement.
+#885 | Steve Yegge | opinion | MFsYKQdcdz0 23:15 | Douter de l'IA ressemble au déni face aux compilateurs
+On disait que les compilateurs n'écriraient jamais l'assembleur aussi bien qu'un humain ; ils l'ont vite dépassé. Aujourd'hui l'IA reste peu fiable, mais ceux qui en concluent qu'elle n'y arrivera jamais sont selon lui dans le déni par peur.
+#886 | Steve Yegge | opinion | MFsYKQdcdz0 24:20 | Travailler avec une IA est désormais la norme ; l'humain apporte goût et vue d'ensemble
+L'IA sera très bonne à votre travail, et vous serez le filet de sécurité qui donne la direction. Les nouveaux chantiers créeront des emplois pour ceux qui l'acceptent tout de suite.
+#888 | Steve Yegge | methode | MFsYKQdcdz0 26:33 | Vibe coding contre prompt engineering : une conversation corrigée en continu
+Le prompt engineering construit des prompts statiques durables intégrés à une application, avec des suites d'évaluation. Le vibe coding crée des prompts dynamiques sur le moment : on peut passer 15 à 45 minutes sur le premier d'un chantier, puis on converse et on corrige la trajectoire.
+#889 | Steve Yegge | opinion | MFsYKQdcdz0 28:46 | Des agents en ligne de commande, sans IDE
+Il juge qu'utiliser Cursor comme IDE, c'est employer la technologie de l'année précédente, et recommande des agents en terminal (Claude Code, AMP de Sourcegraph, Codex). Avis de mi-2025, avec un intérêt : AMP est le produit de son entreprise.
+#890 | Steve Yegge | opinion | MFsYKQdcdz0 29:54 | Le programmeur devient chef d'équipe d'agents
+Les agents font des choses brillantes ou stupides à parts égales ; votre travail est de faire passer les bonnes. Cela demande d'autres compétences, y compris un autre usage de git.
+#895 | Steve Yegge | methode | MFsYKQdcdz0 33:42 | Gérer des agents pose les problèmes d'équipe sans les problèmes humains
+Agents qui se marchent dessus, merges, dépendances et séquencement (faire attendre un agent qu'un autre ait fini) : ces compétences peuvent s'apprendre dès le lycée et diffèrent de la programmation mono-fil habituelle.
+#897 | Steve Yegge | anecdote | MFsYKQdcdz0 37:02 | AMP rend les conversations avec l'agent visibles à l'équipe
+Fils publics et classements (tokens consommés, conversations les plus longues) permettent de voir ce que font les collègues, comme un Strava du code ; effet inattendu et ludique selon Yegge, qui travaille sur ce produit.
+#898 | Steve Yegge | methode | MFsYKQdcdz0 37:35 | Des sous-agents pour protéger la fenêtre de contexte
+Quand il faut par exemple examiner 45 fichiers de test, AMP lance un sous-agent avec son propre contexte, qui rapporte le résultat ; l'agent principal n'en consomme qu'environ 1 %. Premier pas vers des agents qui gèrent des agents.
+#900 | Steve Yegge | conseil | MFsYKQdcdz0 40:48 | Mettre ses agents dans le cloud pour coder depuis n'importe où
+Il veut ses environnements, dépôts et agents sur des VM dédiées ou jetables afin de travailler depuis son téléphone dans le bus.
+#901 | Steve Yegge | conseil | MFsYKQdcdz0 41:53 | Lire chaque mot des résumés de l'agent : il exagère son impact et passe vite sur ses dégâts
+L'agent ne ment généralement pas sur ce qu'il a fait, mais il grossit l'effet et peut annoncer en passant qu'il a supprimé votre base de données. Il faut lire vite et entièrement pour repérer le problème.
+#902 | Steve Yegge | anecdote | MFsYKQdcdz0 43:00 | Quatre jours perdus faute d'avoir surveillé l'approche d'un agent
+Son agent détectait la fin des tâches avec des bidouilles de texte au lieu de le demander à Claude. Après discussion sur l'approche, l'agent a proposé un plan meilleur ; Yegge s'en veut de ne pas avoir regardé plus tôt.
+#906 | Incertain | opinion | MFsYKQdcdz0 46:49 | L'IA devrait réduire le nombre de spécialistes et augmenter celui des généralistes
+La fragmentation des bibliothèques, frameworks et pratiques est devenue impossible à suivre ; selon l'un des deux intervenants, l'IA va la lisser et améliorer le logiciel, même si l'ergonomie des outils se cherche encore.
+#939 | Peter Yang | conseil | OE4lIN235EQ 1:03 | Déléguer à l'IA le travail de fond pour garder son temps pour la réflexion
+Pour une petite activité, Peter Yang propose de confier à l'IA un maximum du travail répétitif. L'humain se concentre sur la réflexion et traite l'IA comme un partenaire pour produire davantage.
+#940 | Peter Yang | methode | OE4lIN235EQ 1:36 | Commencer par deux agents : un chef de cabinet et un conseiller long terme
+Peter juge deux usages universels. Un « chief of staff » qui lit courriels et agenda environ deux fois par jour et dit sur quoi agir. Un conseiller de long terme qu'on consulte pour les décisions de vie ou d'affaires. Il recommande de mettre ces deux-là en place avant d'aller plus loin.
+#943 | Peter Yang | methode | OE4lIN235EQ 3:44 | Auditer 30 jours de courriels avec un prompt précis
+Le prompt proposé demande de revoir 30 jours d'activité, de sortir les courriels et suivis les plus importants avec, pour chacun, pourquoi il compte, quand répondre et le lien du fil. Il demande aussi la liste des abonnements et courriels récurrents à annuler.
+#944 | Peter Yang | exemple | OE4lIN235EQ 4:50 | Un agent par fonction, comme une équipe
+Ancien chef de produit sans équipe, Peter traite ses agents comme la sienne : un pour les courriels, un autre pour sa communauté Slack, et il leur parle comme à des collègues.
+#945 | Peter Yang | conseil | OE4lIN235EQ 4:50 | Connecter sa messagerie à un agent suppose de lui faire confiance
+L'agent tourne sur une machine distante qui obtient accès aux courriels, ce que Peter juge un peu inquiétant. Il suppose que l'éditeur, qui vise les entreprises, prend les précautions nécessaires, sans le vérifier.
+#946 | Peter Yang | conseil | OE4lIN235EQ 10:16 | Construire la confiance avec l'agent avant de le laisser agir seul
+L'agent commence par regarder boîte, agenda et communauté et ne livre qu'une liste d'actions priorisées. Au fil du temps, la confiance établie, on le laisse exécuter certaines choses seul. Il faut aussi le rendre proactif en planifiant ses exécutions.
+#947 | Peter Yang | conseil | OE4lIN235EQ 10:48 | Corriger un brouillon de l'IA coûte moins cher que partir de zéro
+L'agent demande validation avant d'envoyer quoi que ce soit. L'intérêt reste réel parce qu'éditer un courriel déjà rédigé est plus facile que l'écrire.
+#948 | Peter Yang | methode | OE4lIN235EQ 11:20 | Faire mémoriser à l'agent ce qu'il a déjà analysé
+Pour une routine quotidienne, on évite de rescanner 30 jours à chaque fois : on demande à l'agent de tenir un registre des courriels déjà traités. On peut aussi lui demander directement comment rendre la routine plus efficace.
+#950 | Peter Yang | methode | OE4lIN235EQ 14:34 | Demander à l'IA un trait sur soi qu'on n'a pas vu
+Une fois l'agent conseiller connecté à ses notes et sources, on lui demande de revoir toutes les conversations, les sources et sa mémoire, puis de dire quelque chose de particulier sur soi qu'on n'a probablement pas remarqué. La réponse n'a pas à être positive ni gentille, seulement sincère.
+#958 | Peter Yang | methode | OE4lIN235EQ 21:34 | Séparer les documents importants des fichiers jetables produits par l'IA
+Les documents qu'il veut lire et maintenir vont dans Google Docs, partageables avec ses proches. Le reste de ce que génère l'IA va dans de simples fichiers markdown.
+#962 | Peter Yang | methode | OE4lIN235EQ 24:49 | Un conseil d'agents contradictoires pour les grandes décisions
+Pour quitter son emploi ou ouvrir une activité, le conseiller convoque trois agents : le client visé (cela l'intéresse-t-il ?), un sceptique qui éprouve les hypothèses et contradictions, et un opérateur qui règle l'exécution tactique. Donner des personas distinctes à chaque agent rend le débat plus utile.
+#964 | Peter Yang | methode | OE4lIN235EQ 30:15 | Créer des conseillers à partir des écrits publics de personnalités
+On peut demander à un agent générateur de fabriquer des conseillers « Bezos » ou « Hormozi » qui étudient leurs écrits, vidéos, principes et façon de parler, puis les inviter dans le même fil que ses agents pour mettre une décision à l'épreuve. Peter pense qu'on s'en approche assez.
+#967 | Peter Yang | methode | OE4lIN235EQ 34:08 | Donner des responsabilités à un agent comme à un employé
+Son agent de communauté surveille un Slack payant et liste chaque jour les demandes, comme les remboursements ; il en est à traiter seul 80 % des cas. La méthode : d'abord validation à chaque fois, avec correction, puis délégation croissante à mesure que la confiance se gagne.
+#968 | Peter Yang | exemple | OE4lIN235EQ 37:56 | Croiser popularité d'un sujet et offre existante pour choisir ses contenus
+Son tableau de bord combine les données X et YouTube sur deux axes : combien de vidéos existent sur un sujet et combien il fait parler sur X. Il vise les vides, par exemple un nouveau modèle très discuté mais peu couvert, et se fait envoyer chaque lundi titres, miniatures et scripts suggérés.
+#969 | Incertain | exemple | OE4lIN235EQ 39:02 | Un agent qui rédige mais ne publie jamais seul
+L'agent créé pour X a une seule mission : dire quoi publier à partir des meilleurs messages de l'utilisateur, des comptes similaires et des tendances. Il ne fait que des brouillons et ne publie, ne répond ni n'envoie de message privé.
+#971 | Peter Yang | methode | OE4lIN235EQ 40:40 | Une seule tâche par agent, et des agents chefs au-delà
+Peter a moins de dix agents, chacun avec un seul travail. Pour en gérer beaucoup plus, on parle à un agent chef de cabinet ou chef d'ingénierie qui dirige les agents en dessous, comme le font certains qui en ont plus de cent.
+#972 | Steve Huynh | opinion | OE4lIN235EQ 41:13 | La limite avec les agents sera la capacité à les piloter
+À propos d'une ingénieure à 2 000 PR en un mois, Steve se demande ce qui empêche d'en faire 20 000. Il pense que la contrainte ne sera ni le calcul ni les jetons mais la capacité à diriger les agents, avec peut-être plusieurs couches d'abstraction entre eux.
+#975 | Peter Yang | opinion | OE4lIN235EQ 44:26 | Les outils très personnalisables restent pour une minorité
+Des outils comme Open Claw ou Hermes sont les plus flexibles et potentiellement les plus puissants. Peter estime pourtant que 99 % des gens utiliseront ce qui marche dès la sortie de la boîte.
+#976 | Peter Yang | conseil | OE4lIN235EQ 46:04 | Bâtir son propre système de prompts et de contexte plutôt que courir les modèles
+Le meilleur modèle change de semaine en semaine et passer sans cesse de l'un à l'autre coûte du temps. Si on construit ses compétences, prompts et documents de contexte (même dans Google Docs), on les emporte vers n'importe quel outil sans repartir de zéro.
+#979 | Peter Yang | opinion | OE4lIN235EQ 47:07 | Pour du bon contenu, l'humain doit rester dans la boucle
+L'IA accélère certaines tâches comme la production vidéo, mais Peter n'a pu lui sous-traiter entièrement aucune création. Il reste impliqué pour la qualité et pour éliminer le contenu générique.
+#980 | Steve Huynh | opinion | OE4lIN235EQ 47:40 | L'IA exécute un travail bien délimité mais suit mal le style maison
+Selon Steve, si la tâche est circonscrite et que la manière importe peu, les modèles sont très bons. Ils se conforment mal aux façons de faire propres à une entreprise, et quelqu'un doit reprendre le résultat pour l'adapter.
+#981 | Peter Yang | opinion | OE4lIN235EQ 47:40 | Faire bien écrire l'IA est plus dur que la faire bien coder
+Le code est en partie vérifiable, alors que l'écriture repose sur le goût. On peut construire des évaluations pour que l'IA contrôle son travail, mais cela reste difficile.
+#982 | Peter Yang | opinion | OE4lIN235EQ 48:12 | Les évaluations et compétences servent à imposer son propre goût
+Peter ne croit pas qu'elles disparaîtront, même si les modèles progressent, car la définition d'une bonne écriture varie d'une personne à l'autre. Certaines vérifications sont simples (la longueur d'un tweet), l'essentiel relève du goût.
+#983 | Peter Yang | methode | OE4lIN235EQ 49:48 | Juger un nouveau modèle à l'écriture et à sa fermeté quand on le contredit
+Les démos spectaculaires font des clics mais importent peu. Peter teste deux choses : la qualité d'écriture et la complaisance, en lançant son conseiller puis en contestant le plan. Un modèle qui dit aussitôt « vous avez tout à fait raison » lui fait perdre confiance.
+#1180 | David Markley | opinion | RhGbvprFzGw 1:20:39 | Les compétences humaines resteront, ne pas déléguer sa réflexion à l'IA
+Selon David, amener des gens à travailler ensemble et piloter l'IA (plutôt que la consommer) rendra plus employable. L'IA peut atrophier mémoire et fonctions exécutives ; il l'utilise tout le temps mais il faut entretenir sa pensée.
+#1194 | Steve Huynh | chiffre | RhGbvprFzGw 1:43:21 | Embauche de juniors chez Anthropic divisée par deux (ordre de grandeur)
+Steve, de mémoire : la part de juniors et jeunes diplômés dans les embauches d'Anthropic serait passée d'environ 16-18 % à 8 %. D'où l'enjeu de compresser l'expérience pour atteindre vite le niveau mid ou senior.
+#1195 | David Markley | opinion | RhGbvprFzGw 1:44:25 | Sans juniors, qui deviendra principal ?
+Les entreprises veulent des expérimentés capables de piloter, guider et vérifier l'IA ; si l'entrée se referme (il évoque 4 %), on ne sait pas comment former les futurs principals et staff.
+#1196 | Steve Huynh | opinion | RhGbvprFzGw 1:46:05 | Optimisme mesuré : plus d'offres et des binômes junior-senior
+Selon The Pragmatic Engineer, les offres de développeurs ont augmenté depuis environ six mois (peut-être un paradoxe de Jevons). Steve imagine des petites équipes junior plus senior, en apprentissage, car les résultats avec l'IA varient beaucoup selon l'expérience.
+#1197 | Steve Huynh | opinion | RhGbvprFzGw 1:46:37 | Petites cellules junior plus senior comme apprentissage
+Même avec 20 à 50 rapports par manager, Steve imagine des pods où le junior observe le senior piloter l'IA, comme l'apprentissage médiéval : on y transmet ce qui ne s'écrit pas. Des équipes nombreuses sur un même codebase communiquent mal aujourd'hui.
+#1204 | Steve Huynh | exemple | Rm3noBbrSSc 5:33 | Des agents IA pour trouver des sujets et décliner le contenu
+Chaque lundi, un agent Notion lit la base de sa newsletter, repère ce qui marche et propose 10 sujets avec un angle. Un autre transforme chaque newsletter en brouillons adaptés à LinkedIn, X et sa communauté. Il part ainsi de l'abondance plutôt que d'une page blanche.
+#1217 | Steve Huynh | opinion | S9ioPP-n-iI 14:25 | Quand le volume de code ne distingue plus, le rôle devient de diriger des agents
+Steve décrit la progression des outils : exercices bien définis, puis lecture de toute une base de code et planification avant d'écrire. L'ingénieur devient chef d'une équipe d'agents qu'il faut empêcher de dérailler, et il demande si l'époque de la machine à coder touche à sa fin.
+#1218 | Michael Novati | opinion | S9ioPP-n-iI 15:32 | Avec l'IA, certaines règles de qualité de code comme DRY se discutent à nouveau
+Avant, copier une classe et changer trois lignes ne passait jamais la revue. Si des pipelines d'IA maintiennent une bibliothèque que personne ne lit, dupliquer un peu de code pour gagner en performance peut devenir acceptable. Il note aussi que même les juniors sont désormais censés produire beaucoup, parce que l'IA le permet.
+#1219 | Michael Novati | anecdote | S9ioPP-n-iI 17:47 | L'IA a doublé son nombre de commits parce que la frappe était son goulot d'étranglement
+Il avait toute la base de code en tête et savait quoi faire avant de regarder ; écrire était le plus lent. Depuis les modèles type GPT-4, il décrit en mots et l'IA génère le code, et son graphe de commits a fait un saut en marche d'escalier. Ses prompts sont devenus des suites de mots très courtes, à peine lisibles.
+#1220 | Steve Huynh | question | S9ioPP-n-iI 18:52 | « Comment les débutants formeront-ils leur goût et leur jugement si l'IA fait leur apprentissage ? »
+C'est ce qui inquiète le plus Steve : le jugement s'est formé en faisant soi-même ce que les modèles font désormais. La question vise juniors et personnes en reconversion.
+#1224 | Steve Huynh | opinion | S9ioPP-n-iI 23:56 | L'IA creuse un écart en K entre ingénieurs expérimentés et débutants
+Une très bonne solution au mauvais problème est pire que rien. Les seniors, avec goût, jugement et cicatrices, savent encadrer les agents et multiplier leur production. Les autres tâtonnent parce qu'ils ne savent pas quoi construire ni quoi demander au modèle.
+#1227 | Michael Novati | opinion | S9ioPP-n-iI 31:39 | Les entreprises d'IA paient des seniors pour capter leur jugement, une menace à long terme
+Selon Novati, des plateformes comme Mercor emploient des ingénieurs seniors à environ 1 200 dollars de l'heure pour entraîner les modèles. Les LLM n'ont pas encore capturé ce jugement, mais cela pourrait menacer les seniors.
+#1229 | Steve Huynh | opinion | S9ioPP-n-iI 34:22 | Une partie du jugement d'un senior n'est pas dans le texte d'internet, donc les LLM ne l'ont pas encore
+Conversations de couloir, logs et métriques internes, raisons des grandes décisions ne sont pas publics. Plus on monte, moins on prend de décisions, mais elles sont plus importantes et prises avec moins d'information. Steve pense qu'une fois ce jugement distillé, rien n'empêcherait un LLM d'être senior ou principal.
+#1244 | Michael Novati | critere | S9ioPP-n-iI 51:30 | Les recruteurs veulent un signal sur votre capacité à produire avec l'IA
+L'IA est devenue un outil quotidien comme VS Code ou Stack Overflow. À compétences égales, quelqu'un qui ne sait pas s'en servir pourrait produire 0 à 1x et quelqu'un de très bon 5x. Novati pense que l'IA en entretien est là pour rester, même si le format continuera d'évoluer.
+#1253 | Michael Novati | opinion | S9ioPP-n-iI 1:05:52 | La peur d'être remplacé poussera plutôt à produire davantage avec l'IA qu'à prendre du temps libre
+Historiquement, les gains de productivité ont augmenté les loisirs. L'IA menace directement de nombreux emplois, donc la pression à se démarquer pour garder son poste pourrait conduire à plus de production. Il présente cela comme incertain.
+#1256 | Gergely Orosz (nom déduit) | opinion | SImq9dLFva4 0:00 (extrait de o7Asyo9s2_M) | Il ne supporte pas les démos truquées et les projections à trois ans
+Il déteste voir des entreprises simuler sciemment des capacités, avec l'IA et maintenant aussi le logiciel. Les projections à 1-3 ans échouent souvent : depuis 2013, Musk annonce la conduite autonome à un ou deux ans, sans mentir selon lui.
+#1257 | Gergely Orosz (nom déduit) | conseil | SImq9dLFva4 0:43 (extrait de o7Asyo9s2_M) | Juger sur ce qui marche déjà, pas sur les prédictions
+En ingénieur, il croit ce qu'il voit fonctionner. Le progrès s'envole parfois et parfois retombe ; ne pas ignorer l'avenir, mais personne ne le prédit, comme pour le COVID.
+#1258 | Chris Brown (nom déduit) | opinion | STfQ8DEpfZ8 0:00 (extrait de frqiUkjxAOE) | Risque de bulle : l'IA actuelle dépend d'investissements énormes
+La crainte est que les sommes dépensées pour soutenir l'IA actuelle supposent une industrie bien plus grande qu'aujourd'hui, alors qu'on bute déjà sur l'électricité, l'eau et la construction de centres de données. C'est une incertitude pour qui bâtit sa carrière en supposant que ces outils ne cesseront de grandir.
+#1267 | Philip Su (nom déduit) | opinion | T-mTVcY-HDc 0:00 (extrait de HLxA1Gh-x3g) | La responsabilité juridique des agents IA reste à trancher
+Quelqu'un finira par causer un désastre avec un agent, et les tribunaux devront juger. Exemple : une Tesla louée de façon autonome comme robotaxi blesse quelqu'un ; la faute revient-elle au propriétaire ou au constructeur ? La personne ne sait pas comment ce sera partagé.
+#1290 | Peter Yang (nom déduit) | conseil | UEsdgVOT76k 0:34 (extrait de OE4lIN235EQ) | Pour travailler, tous les grands modèles suffisent
+On peut rester sur un seul outil (Grok, Claude, ChatGPT ou Gemini) : ils sont tous assez bons, et il n'est pas nécessaire d'utiliser toujours la dernière version quand on veut simplement avancer son travail.
+#1293 | Demetri Spanos | opinion | UqXg5l-8VZY 0:32 (extrait de DF5M5CJi9sM) | Ignorer les fondamentaux peut passer 2 ou 3 ans, pas forcément après
+À court terme, les modèles progressent tant et les profils « AI natives » sont si recherchés qu'on peut se passer de la compréhension bas niveau. Au-delà, c'est spéculatif : risque de ne plus savoir évaluer les réponses de l'IA sur des tâches dépassant le niveau junior.
+#1296 | Demetri Spanos | opinion | UqXg5l-8VZY 4:58 (extrait de DF5M5CJi9sM) | Lire ou non le code généré dépend de la personnalité et du travail
+L'invité lit le code : en calcul mathématique ou internes d'IA, un signe moins ou un entier au lieu d'un flottant ne se voit pas dans les sorties. D'autres gens brillants génèrent et testent avec une suite de tests. Chez ses clients, c'est plus un choix personnel que de management.
+#1297 | Steve Huynh | critere | UqXg5l-8VZY 5:32 (extrait de DF5M5CJi9sM) | Test du tableau blanc : savoir dessiner son système
+Question posée à l'invité, attribuée à Mitchell Hashimoto : comprendre assez son système pour le dessiner au tableau, avec le rôle et les interactions de chaque composant. L'invité juge cela très raisonnable.
+#1299 | Demetri Spanos | conseil | UqXg5l-8VZY 9:53 (extrait de DF5M5CJi9sM) | Faire en sorte que le directeur préfère passer par vous plutôt que par l'IA
+La valeur est la compréhension qui permet d'agir mieux que celui qui tape « améliore la latence P95 » dans un LLM. Sans tomber dans la rétention d'information pour se protéger. L'invité voit cela valable au moins 5 ans.
+#1300 | Demetri Spanos | conseil | UqXg5l-8VZY 11:00 (extrait de DF5M5CJi9sM) | Lire le code et connaître l'architecture pour garder l'avantage
+Pouvoir dire au directeur qu'on a lu le code, qu'on comprend l'architecture et où diriger le LLM. Mais le jugement informel de l'IA s'améliore, et on ne sait pas de combien.
+#1358 | Philip Su (nom déduit) | opinion | WiM-KQ7GZpY 0:00 (extrait de HLxA1Gh-x3g) | L'IA éducative : un recul ici, un progrès là où rien n'existe
+La personne trouverait dystopique que ses enfants soient éduqués uniquement par l'IA, mais pas pour ceux qui n'ont presque aucun accès à l'école. Un outil juste deux fois sur trois vaut mieux que rien, même si on ne veut pas d'un tel chatbot à la place de son médecin. Les gains viendront surtout à la marge.
+#1372 | Steve Huynh | exemple | XLTM3HCzg0o 3:53 | Un agent qui freine les erreurs de sécurité
+Quand Steve a collé des clés privées dans le chat, Devin l'a arrêté, fait mettre en place une gestion des secrets et invalider les clés. Il a aussi proposé de protéger le site par mot de passe tant qu'il n'était pas prêt.
+#1377 | Steve Huynh | opinion | XLTM3HCzg0o 8:16 | Ne pas laisser un agent fusionner sans revue
+Des pull requests trop grosses sont incompréhensibles ; pour un travail à conséquences réelles, on n'en est pas à laisser un agent pousser du code sans relecture. Chez Steve, tout le monde, lui compris, faisait relire ses changements.
+#1378 | Steve Huynh | opinion | XLTM3HCzg0o 8:16 | Un agent autonome est un coéquipier, pas un outil
+Un outil exige qu'on sache quand l'utiliser et ne se saisit pas seul. Un coéquipier reçoit un ticket et revient avec une pull request, sans surveillance. Dans une vidéo sponsorisée par Cognition, Steve juge Devin meilleur que le senior moyen sur ces tâches, mais pas capable d'être le plus senior de l'équipe.
+#1412 | Sundas Khalid | opinion | XvtuW0UN4aA 22:47 | Il faut être bon soi-même dans une tâche pour en tirer quelque chose d'un LLM
+Elle juge les LLM surestimés : capables d'un bon travail mais pas d'un excellent, et utiles seulement si l'on maîtrise la tâche. Elle considère que l'IA sert en partie de bouc émissaire pour des licenciements, et que ceux qui la fabriquent ont intérêt à entretenir le battage.
+#1413 | Steve Huynh | opinion | XvtuW0UN4aA 24:26 | L'IA fait 80 à 95 % du travail ingrat, et le reste devient le nouveau 100 %
+Steve pense que l'IA fait très bien la grande masse du travail et que les lois d'échelle ne suivent pas forcément la même trajectoire. Comme toujours en technologie, les derniers 5 à 20 % deviennent le nouveau travail entier.
+#1414 | Sundas Khalid | opinion | XvtuW0UN4aA 25:01 | L'IA aide à démarrer une startup, moins à la faire passer à l'échelle
+Le vibe coding peut suffire à petite échelle, par exemple pour éviter à un PM d'embaucher un ingénieur pour un premier site. Pour faire grandir le produit, l'expérience en big tech lui fait penser que l'IA sera bien moins efficace qu'à la première étape.
+#1415 | Steve Huynh | critere | XvtuW0UN4aA 25:34 | Le vrai seuil de bascule serait l'entreprise à zéro personne
+Pour Steve, l'IA ne sera « vraiment réelle » que si l'on peut lui dire de gagner de l'argent et de le verser sur son compte sans humain dans la boucle. Tant qu'il faut quelqu'un pour les choses importantes, on parle d'un gain marginal de productivité.
+#1416 | Sundas Khalid | conseil | XvtuW0UN4aA 28:52 | Il faut savoir faire à la main pour valider ce que produit l'IA
+L'AutoML existe depuis des années et écrit le code tout seul, mais seul quelqu'un qui sait construire un modèle peut juger si la sortie est correcte. Avec l'IA agentique c'est pareil : si le résultat n'a pas de sens, il faut revenir en arrière et corriger. Elle a elle-même fait construire par Claude un modèle de prévision des ventes avec tableau de bord.
+#1417 | Sundas Khalid | anecdote | XvtuW0UN4aA 30:00 | La prédiction sur la fin des analystes de données a fait peur, les outils n'ont pas suivi
+Un article de Forbes d'il y a un an ou deux annonçait le remplacement des data analysts au lancement d'un outil d'analyse de ChatGPT. Après essais, par elle et beaucoup d'autres, ces outils ne font pas bien le travail ; peut-être un jour.
+#1418 | Sundas Khalid | opinion | XvtuW0UN4aA 31:43 | Les outils d'analyse IA butent sur les sources de données et le nettoyage
+Un projet d'analyse commence par choisir les sources, écrire les requêtes SQL et obtenir les permissions, ce que l'IA ne fait pas encore. Même avec un fichier prêt, le nettoyage des données reste peu fiable ou saute des étapes, alors que le résumé est correct. Cela pourrait s'améliorer pour les tâches répétées, pas pour les problèmes entièrement nouveaux.
+#1419 | Sundas Khalid | opinion | XvtuW0UN4aA 32:50 | Le contexte métier obtenu en parlant aux autres équipes ne s'automatise pas
+Une grande part du temps d'un métier data consiste à parler à d'autres équipes dispersées pour recueillir le contexte business, qui ne peut pas être entièrement donné au LLM. Les tâches répétitives des juniors, elles, sont faciles à automatiser.
+#1420 | Sundas Khalid | conseil | XvtuW0UN4aA 33:57 | Intégrer l'IA à son travail tout de suite, sans en dépendre à 100 %
+L'IA ne prendra pas votre travail mais en fera partie : mieux vaut l'intégrer tôt au quotidien. Restez sceptique et ne misez pas sur le vibe coding ; l'IA sert à vous rendre meilleur dans votre métier.
+#1422 | Steve Huynh | conseil | XvtuW0UN4aA 35:36 | Si vous êtes technique, automatisez-vous hors de la tâche
+Il n'y a rien de sacré dans un clic de souris, et l'on devrait être récompensé d'automatiser. À l'objection que la récompense est plus de travail, il répond : tant mieux si ce travail a plus de levier et un périmètre plus large ; si c'est le même type de travail, automatisez au niveau méta. Il ne croit pas qu'il faille protéger le travail actuel.
+#1424 | Steve Huynh | opinion | XvtuW0UN4aA 36:45 | Si l'IA remplace un développeur ou un data entièrement, personne n'est à l'abri
+Steve estime que le jour où un métier technique de ce type est remplaçable en bloc, aucun emploi n'est sûr. L'inquiétude n'est donc pas propre aux développeurs.
+#1477 | Carlos Arguelles | opinion | _ToZs0OVAUs 23:42 | L'IA générative a ravivé la culture « Day One » d'Amazon
+Il jugeait certaines poches de l'entreprise proches du « Day Two » ; l'IA générative a redonné de l'énergie et permis des choses impossibles avant.
+#1491 | Carlos Arguelles | opinion | _ToZs0OVAUs 41:19 | Le test est le goulot d'étranglement à l'ère des LLM
+La vitesse de génération de code a augmenté, pas celle des tests, surtout dans un graphe de milliers de services. Les LLM doivent pouvoir itérer dans la boucle interne, pas après déploiement sur des environnements de test.
+#1582 | Invité (nom inconnu) | opinion | ayZsjwzjars 0:00 (extrait de suZ2Gt6i8do) | Le profil le plus précieux : superviser et corriger le code de l'IA
+Même de très bons programmeurs pourraient devoir relire et ramener au niveau attendu le code des IA. Les plus précieux seraient ceux qui maîtrisent la programmation sans être attachés à l'acte d'écrire le code : ils ne s'épuiseront pas et savent réparer. Ceux qui aiment avant tout coder risquent de partir.
+#1583 | Aneesh Chopra (nom déduit) | opinion | b1fFtmVCQyE 0:00 (extrait de L4-sJcTr0YU) | Un logiciel bien moins cher fera naître des formats inédits
+Analogie avec YouTube : des formats natifs comme le déballage ou « get ready with me » étaient inconcevables il y a 20 ans. De même, on peut se demander quels seront les équivalents dans le logiciel, au-delà de la question de savoir si le monde a besoin de plus de logiciels.
+#1596 | Invité (nom inconnu) | opinion | bnKMWqTfsMs 0:00 (extrait de MFsYKQdcdz0) | Les IDE deviennent des outils d'orchestration et de revue
+Les applications en terminal gagnent en interface et en configuration et finiront par en sortir : un IDE centré sur le dialogue avec l'agent et la revue de son travail, pas sur la création de code, avec des fonctions de code en repli.
+#1597 | Invité (nom inconnu) | conseil | bnKMWqTfsMs 0:41 (extrait de MFsYKQdcdz0) | Ne pas se lier à un IDE ou à un modèle
+Se lier à un IDE ou à un modèle particulier peut devenir un boulet : des choix qui paraissent bons peuvent être renversés six mois plus tard.
+#1608 | Philip Su (nom déduit) | opinion | cZK3hZ7qm-4 0:00 (extrait de HLxA1Gh-x3g) | La valeur du travail humain pourrait venir de son seul caractère humain
+La personne se demande si l'on paiera plus, par principe, pour une oeuvre produite par un humain. Elle envisage un monde où notre valeur commerciale ne viendrait plus de notre capacité à battre les machines, mais du fait de vouloir contribuer au monde.
+#1627 | Steve Huynh | methode | cvhgWgHVJ58 2:13 | Assainir avec une IA interne avant de sortir ses notes
+Ne pas violer les règles de l'entreprise sur les LLM externes. Si un LLM interne est approuvé, lui faire résumer son travail en retirant noms de projets, de code, de clients et détails propriétaires, puis utiliser cette version comme entrée du brag book personnel.
+#1628 | Steve Huynh | methode | cvhgWgHVJ58 3:21 | Faire extraire ses réalisations des notes de réunion par un agent
+Avec Notion (vidéo sponsorisée), il demande à l'agent d'analyser un an de notes, d'exclure le coaching, de repérer ce qu'il a livré ou atteint, et de créer une base : date, réalisation, impact, preuve, compétences. Quelques minutes au lieu d'heures.
+#1629 | Steve Huynh | conseil | cvhgWgHVJ58 4:57 | Toujours relire ce que l'IA a extrait
+Les transcriptions n'indiquent pas qui parle : l'agent lui avait attribué des succès de ses clients. L'IA fait environ 95 % du travail en quelques minutes ; les 5 % restants sont la vérification.
+#1633 | Incertain | conseil | dEVTAlYqTo4 1:08 (extrait de o7Asyo9s2_M) | Un manager qui reste dans les détails techniques est plus employable
+Certaines entreprises n'attendent pas que leurs managers soient techniques, mais les postes de manager sont devenus instables et ceux qui peinent à retrouver sont restés longtemps déconnectés : on embauche des purs managers en croissance, pas en repli. Qui ne veut pas de technique peut s'orienter vers le produit ou d'autres fonctions.
+#1634 | Steve Huynh | opinion | dEVTAlYqTo4 2:48 (extrait de o7Asyo9s2_M) | Risque de pénurie d'ingénieurs seniors dans cinq ans
+Les seniors ont d'abord été juniors : en cessant d'embaucher des débutants, on coupe la filière. Steve doute que l'IA remplace bientôt un senior et demande comment un junior ou un jeune diplômé devrait aborder le marché.
+#1666 | Incertain | opinion | ebBul5ilkBI 0:00 (extrait de LLUldqkvS6g) | La prise en main des outils d'IA est surévaluée
+Pour un programmeur, les outils comme Cursor ou Claude Code sont très intuitifs : on peut se mettre à niveau en environ une journée, même après un long retard. Il reste quelques subtilités, par exemple demander à l'outil de faire un plan avant de l'exécuter. Les gens se focalisent beaucoup trop sur cet apprentissage.
+#1667 | Incertain | opinion | ebBul5ilkBI 0:39 (extrait de LLUldqkvS6g) | Le risque : être remplacé par quelqu'un qui utilise l'IA
+Ce n'est pas l'IA elle-même qui remplacera un ingénieur, mais une personne qui sait s'en servir. Les outils étant faciles d'accès, même pour qui n'a jamais utilisé un terminal, il n'y a pas de raison de ne pas les adopter.
+#1700 | Christophe Bisciglia | exemple | efC1_kSIGhA 45:49 | Détourner un coach vocal IA pour entraîner son fils au débat
+Il a paramétré un outil destiné aux équipes commerciales pour débattre avec son fils et lui apprendre l'improvisation. L'organisation de débat l'a adopté pour des centaines d'enfants, un rôle de facilitateur qui lui convenait mieux que celui d'opérateur.
+#1706 | Christophe Bisciglia | exemple | efC1_kSIGhA 53:04 | L'IA permet à un ancien ingénieur de reprogrammer et d'automatiser son commerce
+Elle fait 90 % du gros travail, à condition de pouvoir juger ce qui sort ; il ne croit pas encore qu'un néophyte puisse bâtir un produit. Exemple : une reconnaissance de plaques qui ouvre le portail aux clients (Python, Home Assistant, APIs), qui lui aurait pris des semaines. Il automatise aussi son back-office et son marketing.
+#1708 | Christophe Bisciglia | opinion | efC1_kSIGhA 54:43 | Qui formera les prochains seniors si l'IA fait le travail des juniors ?
+Tant de code et de tâches de juniors sont désormais faits par l'IA qu'il s'inquiète du renouvellement des ingénieurs seniors. Il ne sait pas ce qui arrivera si l'IA fait aussi le travail des seniors, mais pense que tous les métiers vont changer.
+#1709 | Michael Novati (nom déduit) | critere | fBZNwIy2DcQ 0:00 (extrait de S9ioPP-n-iI) | Les entreprises veulent tester l'usage de l'IA en entretien
+L'IA influence fortement la productivité, donc le recrutement doit en capter un signal, même si les entreprises cherchent encore comment. Selon l'ordre de grandeur avancé, un candidat qui ne sait pas s'en servir pourrait produire zéro ou 1x, contre 5x pour un candidat à compétences égales qui la maîtrise.
+#1730 | Chris Brown | opinion | frqiUkjxAOE 18:39 | Les seniors qui adoptent l'IA sont relativement protégés, pas ceux qui la refusent
+D'après ce qu'il a vu récemment chez Amazon, la plupart des seniors sont assez en sécurité s'ils adoptent les outils. Il voit une bifurcation : certains refusent de les utiliser, d'autres, comme lui, les voient comme un accélérateur qui permet d'en faire beaucoup plus.
+#1731 | Chris Brown | opinion | frqiUkjxAOE 19:11 | Les plus exposés à l'IA sont les ingénieurs du milieu de carrière
+Il s'inquiète moins pour les débutants, natifs de ce nouvel écosystème, et pour les très seniors, dont l'expérience reste nécessaire et qui n'ont plus que 5 à 10 ans à travailler. Le groupe coincé est au milieu : il doit apprendre les outils, n'a pas encore une grande expérience, et on lui dit que l'outil la remplacera.
+#1732 | Steve Huynh | opinion | frqiUkjxAOE 20:20 | La valeur ajoutée au-dessus des LLM est vite absorbée par le modèle
+Steve cite une démo de visualisations construite sur un LLM : il y a deux ans on aurait loué la valeur ajoutée par le développeur, aujourd'hui c'est une fonction du modèle de base. L'évolution est trop rapide pour bâtir une discipline, et il semble ne plus y avoir d'endroit où se réfugier pour monter en compétence. Chris est d'accord qu'on ne peut pas prédire mais qu'il faut quand même planifier.
+#1735 | Chris Brown | conseil | frqiUkjxAOE 24:11 | Utiliser l'IA comme accélérateur de son expertise et se méfier hors de son domaine
+Chris utilise les outils pour accélérer l'expérience qu'il a déjà. Il devient prudent quand l'outil fait pour lui une chose qu'il ne maîtrise pas, car il ne peut plus juger de la qualité. Avec un peu d'expérience on peut encore juger, mais une simple demande peut produire 25 000 lignes que personne ne relira.
+#1736 | Steve Huynh | opinion | frqiUkjxAOE 25:47 | Une machine ne peut pas être responsable : l'IA ne remplacera pas la redevabilité
+Steve soutient que la responsabilité du code est ce que les LLM ne pourront pas remplacer, par définition. On étend la responsabilité humaine à ce que la machine a créé, et c'est là que se situe la grande tension. Il note aussi que le logiciel spatial est testé un ordre de grandeur de plus par ligne de code que l'industrie courante, car il n'y a qu'un essai.
+#1746 | Chris Brown | opinion | frqiUkjxAOE 36:14 | La marge logicielle de 90 % et le code quasi instantané ne peuvent pas coexister
+Si n'importe qui peut écrire beaucoup de code presque instantanément et mettre une application en ligne le lendemain, les marges brutes de 90 % du logiciel ne tiendront pas. Il s'attend à une certaine atténuation de la valeur.
+#1747 | Chris Brown | opinion | frqiUkjxAOE 37:20 | L'IA bute sur l'électricité, l'eau et les centres de données
+Des milliards de contrats doivent être honorés pour que chacun continue à taper dans son terminal, et l'industrie devrait encore beaucoup grossir alors qu'on voit déjà les limites d'énergie et d'eau. Chris s'interroge sur ce que cela signifie pour qui bâtit sa carrière en supposant que les outils seront toujours là et meilleurs.
+#1748 | Chris Brown | exemple | frqiUkjxAOE 39:31 | La bulle internet comme précédent : surconstruction et lourdes dépréciations
+Chris était chez Internap, qui vendait le réseau aux startups (les pelles et les pioches) et a monté puis chuté avec elles. Cisco prêtait aux clients sous forme de matériel et a subi une dépréciation qu'il situe autour de 1,6 milliard de dollars. Il voit une bulle très semblable avec l'infrastructure d'IA.
+#1749 | Chris Brown | opinion | frqiUkjxAOE 40:36 | Les modèles d'IA n'ont pas de fossé défensif et la bulle cédera à la limite de déploiement
+Chris changerait de modèle demain pour 10 % de mieux, puis reviendrait quelques semaines après. Comme la course est très gourmande en ressources (énergie, eau, centres de données), il pense que cela cassera quand il n'y aura plus de place pour déployer. Un concurrent obtenant la même performance avec 1/10 à 1/100 des ressources changerait la donne.
+#1751 | Chris Brown | opinion | frqiUkjxAOE 45:30 | Les géants de l'IA sont trop couplés : la chute d'un peut en entraîner d'autres
+Les entreprises s'investissent et s'achètent mutuellement à des montants croissants. Citant de mémoire Scott Galloway, Chris dit qu'environ sept entreprises pèsent autour de 40 % (de la valeur ou de la croissance, il ne sait plus) et que si l'une tombe, au moins une autre suivra, avec un risque pour l'économie américaine.
+#1765 | Incertain | opinion | g06JWNE5V_A 0:00 (extrait de g8iO2Z-oJDY) | Le progrès exponentiel de l'IA dépasse notre compréhension
+L'esprit humain saisit mal l'exponentielle. Il y a trois ans, l'IA ne faisait presque rien ; elle implémente maintenant des fonctionnalités et des compilateurs. Si le rythme se maintient, les trois prochaines années sont impossibles à imaginer.
+#1792 | Tuomas Artman | chiffre | g8iO2Z-oJDY 34:50 | Un agent en triage résout environ 30 % des tickets
+Chaque ticket entrant peut être analysé par un agent qui l'étiquette, l'assigne et tente une correction. Il estime la réussite à 30 %, peut-être 50 à 60 % avec les modèles récents, sans l'avoir vérifié. Même en échec, l'agent pointe les fichiers et décrit la cause probable.
+#1793 | Tuomas Artman | opinion | g8iO2Z-oJDY 37:01 | Le travail va glisser vers décider quoi construire et orchestrer les agents
+Si les agents livrent de grandes fonctionnalités sur plusieurs jours, les outils de projet serviront surtout à déterminer quoi construire. Les ingénieurs délégueront davantage, orchestreront des agents et reliront leur travail.
+#1794 | Tuomas Artman | opinion | g8iO2Z-oJDY 38:10 | Très optimiste pour l'ingénieur produit qui a du goût
+L'IA permet d'essayer ses idées bien plus vite. Celui qui a du goût et sait ce qu'il veut construire est bien placé, même si l'IA n'avançait plus.
+#1795 | Tuomas Artman | conseil | g8iO2Z-oJDY 38:43 | L'ingénieur qui ne fait que brancher des données risque d'avoir plus de mal
+Si on se contente de déplacer des données d'un tuyau à l'autre sans connaître le produit, l'IA deviendra si bonne à cela qu'il faudra peut-être trouver une autre niche.
+#1796 | Tuomas Artman | opinion | g8iO2Z-oJDY 39:48 | L'IA ne remplace pas un designer : ses créations se reconnaissent
+Elle fait des designs passables et copie l'existant, mais on repère de loin un design produit par IA. Il pense qu'il faudra longtemps avant qu'elle crée quelque chose que les gens trouvent neuf ou beau.
+#1798 | Tuomas Artman | opinion | g8iO2Z-oJDY 41:27 | L'IA ne ressent pas ce que ressent l'utilisateur
+Elle peut lire tout ce qui s'écrit sur la durée d'une animation au survol (150 ou 200 ms) mais ne peut pas essayer l'application et en tirer une émotion, comme la frustration face à une lenteur. Il voit là la partie la plus difficile à résoudre.
+#1799 | Steve Huynh | opinion | g8iO2Z-oJDY 41:59 | Distinguer les limites temporaires de l'IA des limites fondamentales
+Selon Steve, le code s'est révélé une limite temporaire. La responsabilité est une limite fondamentale : on ne peut pas punir une IA, donc elle ne peut se porter garante. La question reste ouverte pour l'humour ou un produit qui « sonne juste ».
+#1800 | Tuomas Artman | opinion | g8iO2Z-oJDY 43:08 | Les humains saisissent mal la croissance exponentielle de l'IA
+Trois ans plus tôt aucun agent n'écrivait une ligne de code ; aujourd'hui ils livrent des fonctionnalités. Si cela continue trois ans, on ne peut pas imaginer ce qu'ils feront.
+#1801 | Steve Huynh | anecdote | g8iO2Z-oJDY 43:43 | Steve a réalisé qu'il déplaçait sans cesse la barre pour l'IA
+Il se disait qu'elle ne ferait jamais une question LeetCode, puis qu'elle ne traiterait jamais un ticket en écrivant le code ; chaque fois elle y est arrivée. Il a compris que ces limites étaient temporaires.
+#1802 | Tuomas Artman | opinion | g8iO2Z-oJDY 44:50 | Optimiste sur les agents autonomes, mais des catastrophes arriveront
+Il est très favorable à des outils comme OpenClaw, tout en prévoyant que quelqu'un leur donnera accès à ses comptes bancaires et que des gens perdront toutes leurs économies.
+#1803 | Tuomas Artman | opinion | g8iO2Z-oJDY 45:25 | Le coût des agents dépassera un temps celui d'un ingénieur, puis tendra vers presque zéro
+On lancera des milliers d'agents sur un même problème, ce qui coûtera d'abord très cher. Des pénuries de GPU et d'électricité sont possibles à court terme, mais à long terme le coût doit descendre près de zéro.
+#1843 | Casey Muratori | opinion | gZ2V5VtwrCw 43:07 | Choisir de ne pas suivre le battage autour de l'IA
+Il ne la juge pas forcément surévaluée : elle ne l'intéresse simplement pas. Avec tant d'argent et d'attention sur le sujet, ce qui doit arriver arrivera sans lui, et il n'en veut pas à ceux qui en parlent.
+#1844 | Casey Muratori | opinion | gZ2V5VtwrCw 45:24 | Un débutant devrait envisager un plan B face à l'IA
+Muratori, qui se dit indifférent à l'IA et préfère programmer lui-même, estime que s'il débutait aujourd'hui il se demanderait s'il lui faut un plan de secours, par exemple droit ou médecine, des professions protégées. Personne ne sait jusqu'où ces outils progresseront. Si la programmation cessait d'être payée, elle deviendrait pour lui un passe-temps.
+#1847 | Casey Muratori | opinion | gZ2V5VtwrCw 47:38 | La question de la propriété intellectuelle du code généré par IA n'est pas réglée
+Muratori qualifie l'entraînement actuel de vol et pense que le problème aura des conséquences : si le code produit par un LLM dans votre base s'avérait utilisé sans licence, qu'adviendrait-il de l'entreprise et du code ? Les sociétés foncent en remettant les procès à plus tard, et le sujet devrait être davantage discuté.
+#1848 | Casey Muratori | opinion | gZ2V5VtwrCw 50:25 | Sans partage équitable, l'IA risque un fort retour de bâton
+La société doit parvenir à une solution jugée équitable ; que quelques entreprises prennent tout n'en est pas une. Il craint des réactions très négatives qui nuiraient à l'informatique et à l'IA, et un long chemin fait de conflits avant toute utopie.
+#1849 | Casey Muratori | opinion | gZ2V5VtwrCw 52:05 | Publier en ligne n'est pas consentir à l'entraînement d'un modèle
+Le partage reposait sur un contrat implicite entre humains : on sait ce qu'un autre humain fera d'un article ou d'un cours. Les lois et les créateurs n'ont pas envisagé les LLM, donc personne n'y a consenti. Il estime que cela doit être traité.
+#1850 | Steve Huynh | opinion | gZ2V5VtwrCw 53:44 | Les créateurs devraient être rémunérés ou pouvoir retirer leur contenu des modèles
+Steve constate que les derniers modèles savent qui il est et contiennent vraisemblablement tous ses écrits, sans autorisation. Il reconnaît que ces outils sont très utiles parce qu'entraînés sur tout cela, mais demande soit un partage équitable des profits, soit le droit de refuser l'indexation et de faire retirer son travail.
+#1915 | Arjay McCandless | methode | hOYzvUQKq8s 2:17 | Enchaîner architecture, déploiement, tests et CI/CD entièrement via l'agent
+Le plan de la session : créer et itérer les schémas d'architecture, puis faire écrire le CloudFormation via l'AWS CLI dans Claude Code, déployer une application serverless complète, la tester, mettre en place les tableaux de bord et la CI/CD dans GitHub.
+#1916 | Arjay McCandless | methode | hOYzvUQKq8s 3:22 | Avant de déployer, faire produire et valider un schéma d'architecture
+Première étape avec un agent comme Claude Code : lui dire ce qu'on construit (ici un clone de Medium, Conduit, sur AWS) et lui demander un schéma brouillon dans un outil comme Lucidchart. On relit, puis on donne un long retour (au besoin à la voix) pour corriger les choix, par exemple API Gateway, Lambda et DynamoDB plutôt que ALB, Fargate et Postgres. Le code vient après.
+#1917 | Arjay McCandless | opinion | hOYzvUQKq8s 4:28 | La première conception proposée par l'IA sert de base solide pour découvrir les composants
+Même imparfaite, elle donne un point de départ pour passer en revue des composants AWS qu'il fallait auparavant connaître d'avance. Stagiaire, Arjay ne savait pas concevoir une simple API CRUD.
+#1919 | Arjay McCandless | chiffre | hOYzvUQKq8s 10:39 | Confier la lecture d'un gros document à un sous-agent économise le contexte
+Arjay salue les optimisations récentes : un sous-agent lit un document pour rapporter une seule réponse, au lieu de charger tout le document dans le contexte principal.
+#1920 | Arjay McCandless | conseil | hOYzvUQKq8s 11:13 | Donner à l'agent la taille d'équipe, la capacité de maintenance et le trafic attendu, sinon il sur-conçoit
+Sans main qui guide, le modèle propose une architecture démesurée (CloudFront, Elasticache, WAF, réplique de lecture, etc.). Indiquer au prompt initial la taille de l'équipe, sa capacité à maintenir et le nombre d'utilisateurs hebdomadaires attendus le calibre, surtout quand on connaît mal la stack.
+#1921 | Steve Huynh | chiffre | hOYzvUQKq8s 12:19 | Une à deux semaines de travail ramenées à quelques minutes
+Selon Steve, monter cette API serverless prenait avant l'IA une à deux semaines ; Arjay est d'accord pour une API de base avec endpoints et tables, et propose de le faire en cinq minutes.
+#1922 | Arjay McCandless | opinion | hOYzvUQKq8s 14:31 | Beaucoup de « skills » ajoutés aux agents freinent désormais les modèles récents
+Pour les anciens modèles, des skills aidaient à maintenir la qualité du code et la réutilisabilité. Arjay juge qu'aujourd'hui ils gonflent le contexte sans rien apporter : le modèle sait écrire du bon code et pose de lui-même les questions sur les décisions importantes (par exemple l'infrastructure as code). Il fait de plus en plus confiance au modèle et à son environnement par défaut.
+#1923 | Arjay McCandless | methode | hOYzvUQKq8s 15:35 | Concentrer sa revue sur les décisions critiques prises en amont plutôt que sur chaque ligne de code
+Ce qui compte est le produit final. Arjay relit l'architecture, la façon de tester et de déployer, faute de quoi on se retrouve avec trois VPC et 100 services inutiles. Une fois dans le code, il en lit très peu, mais reste attentif quand quelque chose ne marche visiblement pas.
+#1925 | Arjay McCandless | opinion | hOYzvUQKq8s 19:26 | Beaucoup de seniors et principals ne lisent plus le code avant la PR, mais testent toujours les fonctions à la main
+D'après ses échanges, surtout dans les startups, l'étape de lecture dans l'IDE disparaît : la relecture se fait dans la pull request sur GitHub. En revanche ils demandent à tout lancer en localhost pour tester manuellement avant la production.
+#1926 | Arjay McCandless | conseil | hOYzvUQKq8s 23:54 | Garder le mode avec demandes d'autorisation sur un projet sérieux
+Le mode « auto » de Claude Code classe les actions un peu risquées et demande la permission, alors que le mode sans permissions fait tout (y compris un rm -rf) ; beaucoup l'activent pour laisser tourner 30 heures. Arjay les juge presque aussi efficaces, et plus loin recommande de voir où l'outil s'arrête quand le projet est sérieux, par exemple pour une migration de base.
+#1927 | Steve Huynh | question | hOYzvUQKq8s 26:36 | Ouvrir plusieurs terminaux sur un même projet a-t-il un sens ?
+Arjay répond que certains le font avec des git worktrees, mais qu'il est plutôt d'accord que non : la charge mentale de nombreux terminaux est énorme. La parallélisation vaut entre projets différents.
+#1930 | Arjay McCandless | methode | hOYzvUQKq8s 31:01 | Après un déploiement par agent, faire un contrôle de cohérence dans la console et dans l'application
+Arjay vérifie dans AWS (CloudFormation, API Gateway) que les ressources créées correspondent à ce qu'il attendait, puis essaie l'application publiée. On peut s'en passer si on fait très confiance, mais c'est un garde-fou peu coûteux.
+#1932 | Arjay McCandless | opinion | hOYzvUQKq8s 37:34 | La dette technique pèsera moins, car les futurs modèles pourront la nettoyer
+Arjay pense que la dette prise aujourd'hui devient presque un investissement, puisque des modèles meilleurs la résorberont. C'est son pari, fondé sur l'hypothèse que les modèles continuent de progresser.
+#1935 | Arjay McCandless | exemple | hOYzvUQKq8s 38:41 | Les agents rendent faisables les migrations d'API chez 150 clients
+Arjay possédait chez Amazon un microservice à l'API mal conçue avec environ 150 clients actifs : une V2 incompatible n'aurait d'intérêt que si tous migraient. La solution identifiée était d'ouvrir la PR de migration chez chacun, mais personne ne voulait en écrire 150. Un agent peut désormais le faire, à condition d'avoir une très bonne CI/CD.
+#1938 | Arjay McCandless | exemple | hOYzvUQKq8s 41:59 | Des tests et alertes générés à l'infini ne valent que si on peut les gérer
+Le fondateur de Nano Claw avait un agent qui testait chaque PR dans un navigateur et en ligne de commande, commentait les problèmes, qu'un autre agent corrigeait, puis on recommençait. Il l'a désactivé à cause du bruit. Arjay en retient que pouvoir générer des tests et alarmes sans limite ne signifie pas qu'il faille le faire.
+#1939 | Arjay McCandless | anecdote | hOYzvUQKq8s 43:02 | Un redimensionnement de base annonçant 5 minutes de coupure après le clic
+Sur Supabase, à 80 % de CPU, Arjay a cliqué sur redimensionner et n'a appris qu'ensuite qu'il y aurait 5 minutes d'indisponibilité (il n'y en a finalement pas eu). L'avertissement aurait dû venir avant ; il apprécie que les IA empêchent désormais de se tirer une balle dans le pied.
+#1947 | Steve Huynh | question | hOYzvUQKq8s 54:07 | Que vaut son savoir d'ingénieur sur ce projet ? Presque rien jusqu'ici
+Pour un blog personnel, Steve estime n'avoir rien apporté d'autre que de faire simplifier le schéma d'architecture ; le reste, l'agent l'a fait correctement. Un « vibe coder » aurait obtenu une vingtaine de services AWS sur-conçus.
+#1950 | Arjay McCandless | methode | hOYzvUQKq8s 59:07 | Reconstruire sa confiance à chaque nouveau modèle, outil ou agent
+La confiance ne se transfère pas : un modèle peut changer de comportement (appel d'outils, recherche web). On repart de zéro, on monte progressivement la difficulté des tâches, puis on automatise davantage. Même démarche pour tout nouvel outil : se demander s'il peut détruire une newsletter ou envoyer du spam à 20 000 personnes, comme on n'arme pas un débutant au stand de tir.
+#1951 | Arjay McCandless | chiffre | hOYzvUQKq8s 1:01:53 | Coût d'un test de charge chiffré à l'avance par l'agent
+Instance T4g Nano à environ 0,004 dollar de l'heure, à détruire après usage ; le trafic coûte plus que la machine, mais 10 minutes à 20 requêtes par seconde ne représentent que quelques centimes. L'agent donne aussi l'estimation des coûts serverless.
+#1952 | Arjay McCandless | methode | hOYzvUQKq8s 1:02:58 | S'entraîner à prédire la prochaine action du modèle
+Mieux on anticipe ce que le modèle fera d'une instruction, mieux on s'en sert. Cela permet de savoir quand préciser (« cherche les bonnes pratiques dans la documentation AWS ») et quand dire simplement « fais-le » parce qu'on sait qu'il a la connaissance ou ira la chercher.
+#1954 | Steve Huynh | opinion | hOYzvUQKq8s 1:05:13 | Quand l'agent échoue, on a deux problèmes au lieu d'un
+La tâche reste en plan, et il faut en plus comprendre pourquoi le modèle n'a pas fait ce qu'il devait, ce qui fait chuter la confiance. Arjay répond qu'il faut alors travailler le contexte : que lui manquait-il ?
+#1955 | Arjay McCandless | methode | hOYzvUQKq8s 1:06:20 | Donner à l'agent tout ce dont il a besoin pour finir sa tâche
+Arjay donne délibérément accès à la base en lecture seule, aux logs de production, à des bacs à sable, à GitHub, à un simulateur et à un appareil physique pour les apps. Si une tâche échoue, se demander quel contexte il manquait et le corriger pour la suite.
+#1956 | Arjay McCandless | opinion | hOYzvUQKq8s 1:06:53 | Les agents sentent mal la finition et la maladresse d'un produit
+Ce qui reste faible : percevoir qu'une interaction est maladroite ou manque de polish. Exemple : son app n'avait pas de retour haptique sur les boutons tant qu'il ne l'a pas demandé.
+#1957 | Arjay McCandless | exemple | hOYzvUQKq8s 1:08:34 | Premier échec de la session : une instance non éligible à l'offre gratuite
+L'agent a choisi T4g Nano, non éligible au free tier, puis est passé à Micro après l'échec du déploiement. Steve juge que c'était le bon choix vu le contexte donné (« le moins cher »), sans mention du free tier, comme il l'accepterait d'un SDE 1.
+#1958 | Arjay McCandless | methode | hOYzvUQKq8s 1:09:39 | Écrire dans CLAUDE.md des principes de raisonnement, en restant sobre
+Arjay le garde aussi court que possible. Il y met plutôt des orientations de haut niveau sur la façon d'affronter les problèmes, une sorte de constitution, que des règles « toujours faire ». Attention aux effets : « privilégie toujours la haute disponibilité au coût » produit des conceptions surdimensionnées.
+#1959 | Arjay McCandless | methode | hOYzvUQKq8s 1:10:48 | En équipe, empiler un CLAUDE.md personnel et un CLAUDE.md de dépôt
+Les fichiers s'héritent. Celui du projet contient des consignes propres au dépôt : quels tests unitaires mettre à jour quand on change tel endroit, où vivent les fonctions utilitaires et les constantes. L'agent peut le déduire du code, mais l'écrire ne coûte rien.
+#1960 | Arjay McCandless | opinion | hOYzvUQKq8s 1:13:04 | Choisir son langage par habitude n'est plus forcément le bon choix
+Arjay prend Java, Python ou TypeScript parce que ce sont ses langages, alors que, lisant moins le code, Rust serait peut-être meilleur. Les modèles penchent vers TypeScript par préférences humaines et pourraient un jour viser seulement la performance.
+#1961 | Steve Huynh | question | hOYzvUQKq8s 1:13:39 | Pourquoi l'IA ne choisit-elle jamais Java ?
+Steve se demande si c'est parce que peu de Java d'entreprise est public sur GitHub, et donc si le modèle choisit le bon outil ou seulement ce qu'il connaît. Sur ses 18 ans chez Amazon, 17 étaient en Java. Arjay pense qu'entraîné sur du code d'entreprise il choisirait Java à chaque fois, et que les gens suivront de plus en plus la stack par défaut du modèle.
+#1965 | Arjay McCandless | exemple | hOYzvUQKq8s 1:18:32 | Construire un produit IA pour des non-initiés apprend ce qu'on n'apprend pas ailleurs
+Son app de mariage l'a fait travailler le harness, les evals et le cache de prompts. Ses clientes n'ont jamais utilisé ChatGPT : l'une, invitée par l'agent à joindre sa liste d'invités, l'a envoyée par email à Arjay.
+#1970 | Arjay McCandless | opinion | hOYzvUQKq8s 1:23:27 | Les métiers de développeur ne sont pas finis mais changent (paradoxe de Jevons)
+Un logiciel moins cher crée plus de demande. Exemple : une app de pêche pour 50 millions de pêcheurs américains peut se doubler d'une version pour la Gen Z (5 millions) ou pour des anciens, rentables parce qu'une seule personne peut les faire au lieu de cinq. Il prévoit beaucoup de petites entreprises aux publics différents plutôt qu'une méga-entreprise de 100 000 développeurs.
+#1973 | Arjay McCandless | opinion | hOYzvUQKq8s 1:30:04 | Les exploits de génération massive restent expérimentaux
+Des milliers de PR par mois ou une réécriture TypeScript vers Rust montrent les limites possibles et ont de la valeur, mais le développeur moyen ne travaillera pas ainsi. Le code de production, stable et hautement disponible, reste un autre territoire.
+#1975 | Steve Huynh | opinion | hOYzvUQKq8s 1:32:16 | Le code paraît résolu ; les laboratoires devraient traiter disponibilité et observabilité
+Steve souhaite qu'ils mettent autant d'effort sur l'observabilité, la disponibilité et la résilience que sur la génération de code. L'attention s'est déplacée vers la QA, alors que les gens la détestent.
+#2022 | Steve Huynh | conseil | hmxrOkhUWZ4 5:41 | Confier agressivement à l'ordinateur et à l'IA le travail lourd sans valeur différenciante
+Écrire ses scripts à la main serait absurde, comme se priver du copier-coller. Un script lui prenait de nombreuses heures ; il en prend encore, mais il délègue à l'IA tout ce qui n'est pas différenciant.
+#2023 | Steve Huynh | conseil | hmxrOkhUWZ4 6:15 | Utiliser l'IA pour ce qu'on fait mal, afin d'amplifier sa voix
+Il est mauvais sur Twitter : il demande à l'IA un fil à partir du script d'une vidéo, obtient un bon point de départ, retouche quelques tweets et publie.
+#2032 | Invité (nom inconnu) | opinion | hpbayFYlRxw 0:00 (extrait de XvtuW0UN4aA) | Il faut être bon soi-même pour tirer du bon d'un LLM
+Les LLM sont selon lui surestimés : ils font du bon travail mais pas du grand travail, et n'en tirer quelque chose de bon exige d'être compétent sur la tâche. L'IA sert de bouc émissaire à des décisions drastiques comme des licenciements.
+#2033 | Invité (nom inconnu) | conseil | hpbayFYlRxw 0:46 (extrait de XvtuW0UN4aA) | Prendre les annonces sur l'IA avec du recul
+Une partie des opinions vient de créateurs d'IA dont le métier est de faire les gros titres. En praticien qui utilise les LLM chaque jour, il juge qu'ils progresseront mais ne remplaceront pas un humain de compétence équivalente.
+#2054 | Gergely Orosz (nom déduit) | opinion | iLBe0LVp-9I 0:00 (extrait de o7Asyo9s2_M) | Le travail manuel et la compréhension en profondeur sont sous-évalués
+L'IA est selon la personne surévaluée ; Chip Huyen a dit avoir fait à la main son schéma suivant 900 dépôts. Comprendre chaque étape de ce que produit une IA ou un framework prend plus de temps mais rend expert, jusqu'au niveau senior ou staff que l'on appelle pour résoudre les problèmes.
+#2072 | Steve Huynh | opinion | jSleBySk9sI 0:31 | Être fiable sur du travail à faible impact devient dangereux avec l'IA
+Plus on est fiable sur ce type de travail, plus on en reçoit, jusqu'à être remplacé par une IA entraînée sur ce qu'on a produit. Le travail confortable et maîtrisé est le premier automatisé. Ne pas vouloir grimper est un choix respectable, mais rester sur place n'est pas être en sécurité.
+#2076 | Steve Huynh | conseil | jSleBySk9sI 3:50 | Seul le travail qui fait un peu peur continue de prendre de la valeur
+Il y a cinq ans, rester bloqué signifiait une progression lente ; aujourd'hui cela accélère le licenciement. Si ta valeur repose sur ce que tu sais déjà faire, elle baisse chaque trimestre. Le travail inconfortable construit le goût, le jugement et l'expérience que les modèles n'ont pas encore.
+#2088 | Casey Muratori | opinion | juGgKrh-mcc 0:00 (extrait de suZ2Gt6i8do) | Passer le test de Turing : l'exploit le plus impressionnant de l'IA
+L'invité trouve que le franchissement du test de Turing, barrière majeure, est passé presque inaperçu, tout de suite remplacé par la question des emplois à supprimer. Il doute qu'une future prouesse de l'IA l'impressionne autant.
+#2110 | Dave Anderson (nom déduit) | opinion | kTEAJ7tCVS0 0:00 (extrait de AJq-bo9tSCs) | L'IA sert de prétexte commode aux licenciements
+La personne n'est pas convaincue que les licenciements viennent de l'IA : c'est une explication pratique à donner au public et aux investisseurs. L'IA accélère peut-être l'écriture du code, mais le temps gagné est souvent dépensé en aval. L'idée d'une destruction massive des effectifs est très exagérée.
+#2201 | Steve Huynh | anecdote | kt7HzEMHYbU 54:25 | Le bug d'UI que l'IA ne savait corriger qu'avec un harnais de test
+Steve rapporte une interview de Peter Steinberger (OpenClaw) : bloqué sur un bug d'interface difficile en vibe coding, il aurait créé une version en ligne de commande de l'UI pour que l'IA voie l'entrelacement à l'origine du bug. Il conseille au candidat passionné de tests de glisser cela dans son CV (« je répare votre UI générée par IA »).
+#2202 | Steve Huynh | opinion | kt7HzEMHYbU 57:11 | Le test d'UI est une spécialité qui résiste bien à l'IA
+Beaucoup de gens vont faire du front-end avec des agents et produire des bugs d'interface très vilains. Créer une jolie UI et la revue de code IA seront peut-être réglées en quelques mois, mais le test d'interface paraît durable selon lui (avis donné fin mai 2026, avec réserve sur les futurs modèles).
+#2268 | Steve Huynh | opinion | o7Asyo9s2_M 22:58 | Ne plus embaucher de juniors menace le vivier de seniors.
+Les seniors ont d'abord été juniors : si l'embauche des débutants s'arrête, il pourrait manquer de seniors dans cinq ans, d'autant qu'il doute que l'IA remplace un senior.
+#2271 | Gergely Orosz | exemple | o7Asyo9s2_M 26:18 | GitHub augmente ses embauches juniors parce qu'ils sont natifs de l'IA.
+Selon le PDG de GitHub rapporté par Gergely, les jeunes diplômés utilisent ChatGPT sans crainte et GitHub veut cette mentalité, au point de vouloir changer sa boucle d'entretien pour encourager l'usage de Copilot. Gergely voit dans cette hausse un signe qu'ils ont compris quelque chose.
+#2272 | Gergely Orosz | exemple | o7Asyo9s2_M 27:25 | Les sociétés de conseil, grandes embaucheuses de juniors, sont menacées par la pression sur les prix liée à l'IA.
+Des clients des géants de la tech ont répondu aux annonces de 30 % de productivité par une demande de payer 30 % de moins. Selon le PDG d'une entreprise d'environ 50 000 employés, il faudra soit 30 % d'activité en plus, soit être 30 % plus maigre. Or conseil, agences et ESN étaient le principal débouché des débutants.
+#2276 | Gergely Orosz | opinion | o7Asyo9s2_M 31:49 | Plus de gens créeront du code, même si la programmation change de forme.
+Comme à l'arrivée des langages de haut niveau, le nombre de développeurs au niveau supérieur augmentera. Les porteurs d'idées qui produisent avec des prompts devront embaucher un ingénieur s'ils échouent à finir ou s'ils réussissent et grandissent. Steve pense aussi que les juniors pourraient en bénéficier si la population de développeurs augmente.
+#2281 | Gergely Orosz | opinion | o7Asyo9s2_M 38:22 | L'IA est surévaluée et le travail manuel sous-évalué.
+Il cite Chip Huyen, qui avait suivi 900 dépôts à la main pour un diagramme, sans outil d'IA. On a trop tendance à vouloir tout déléguer à Copilot.
+#2282 | Gergely Orosz | opinion | o7Asyo9s2_M 39:28 | Se fier à ce qui marche déjà plutôt qu'aux prédictions à un, deux ou trois ans.
+Il déteste les démos truquées. La conduite autonome est annoncée à un ou deux ans depuis 2013, la loi de Moore n'était une loi qu'après coup, et Gartner prévoyait environ 70 % de logiciel no-code ou low-code en 2024. Il ne faut pas ignorer l'avenir, mais l'ingénieur croit ce qu'il voit fonctionner.
+#2286 | Steve Huynh | chiffre | oAdDPtj0svc 1:05 | Les gains de productivité de l'IA sont surtout de la quantité
+Le code ne représente qu'environ 15 % de la journée d'un développeur, le reste ayant des entrées et sorties floues où l'IA peine. Des recherches récentes montrent des gains surtout sous forme de pull requests plus nombreuses (état des choses fin 2024).
+#2288 | Steve Huynh | opinion | oAdDPtj0svc 2:11 | L'arriéré de développement est sans fin, les postes de dev sont protégés
+C'est comme l'horizon qui recule à mesure qu'on avance. En près de 20 ans chez Amazon, dont 5 comme principal, il n'a jamais vu un backlog qui ne s'étende pas à perte de vue ; aucun produit logiciel n'est jamais fini. L'IA élèvera aussi les attentes envers un bon développeur.
+#2289 | Steve Huynh | methode | oAdDPtj0svc 3:17 | Distinguer travail infini et travail fini pour évaluer le risque d'un métier
+Travail infini (créer : logiciels, livres, films, entreprises) : plus d'efficacité donne plus de production, pas moins d'emplois, comme une meilleure machine à écrire pour un écrivain. Travail fini (gérer une ressource finie, ex. des véhicules) : l'IA augmente le nombre géré par personne jusqu'à pouvoir retirer l'humain de la boucle.
+#2291 | Steve Huynh | opinion | oAdDPtj0svc 9:19 | L'IA est un assistant ; l'AGI n'est pas pour sa génération
+Position d'octobre 2024, dans la lignée de Yann LeCun : les LLM exploitent le langage, qui n'est pas la réalité, et ne capturent que nos descriptions imparfaites du monde. Aucun métier n'a encore été décimé (le support client étant peut-être menacé) et l'AGI n'arrivera pas, selon lui, de son vivant.
+#2341 | Invité (nom inconnu) | conseil | oqAE3aRtE1o 0:00 (extrait de q3ca41YIZjc) | Juniors : profiter de l'IA pour dépasser des seniors sceptiques
+Pour un junior ou un profil intermédiaire, c'est une occasion de doubler les seniors qui ont beaucoup d'expérience mais ne croient pas encore à l'IA. On peut faire bien plus que ceux qui s'appuient seulement sur leur expérience de mécaniques très précises.
+#2363 | Anjali Viramgama | conseil | p5-ldzaAa5E 27:04 | Ne pas accepter du code de l'IA qu'on ne comprend pas
+Sans comprendre, on ne peut pas corriger les bugs. Elle a accepté une ligne astucieuse à base de regex qui l'a ensuite piégée ; l'IA tourne parfois en rond en réintroduisant le bug précédent.
+#2402 | Kun Chen | conseil | q3ca41YIZjc 33:51 | Appliquer aux agents ce qu'apprend le management : accepter de perdre le contrôle
+Comme avec une équipe, on ne contrôle plus le code, qui peut paraître laid. Micromanager l'IA pour obtenir le code exactement comme on veut est une erreur : il faut plutôt écrire des principes qui guident tous les agents (34:59).
+#2424 | Kun Chen | opinion | q3ca41YIZjc 1:01:00 | L'IA va prendre des emplois et en créer
+Selon lui c'est certain ; la question est de qui. Au total il pourrait y avoir plus de développeurs et de créateurs, mais certains perdront leur emploi tandis que d'autres en obtiendront.
+#2425 | Kun Chen | chiffre | q3ca41YIZjc 1:02:06 | La productivité des entreprises ne monte que de 10 à 15 %, mais 2 % des gens décollent
+D'après les CTO qu'il a côtoyés, la plupart des développeurs utilisent l'IA (Copilot, Cursor) de façon superficielle et manquent de curiosité, alors que peut-être 2 % ont compris comment l'exploiter et sont bien plus productifs. La moyenne masque cet écart massif.
+#2426 | Kun Chen | conseil | q3ca41YIZjc 1:03:49 | Urgence d'apprendre l'IA : les projets importants vont aux 2 %
+Les entreprises confient les projets à fort impact aux meilleurs utilisateurs avec des jetons illimités. Les équipes qui donnent encore des estimations de 3 mois pour renommer un bouton (1:04:23) risquent d'être jugées inutiles par les CTO.
+#2427 | Steve Huynh | anecdote | q3ca41YIZjc 1:05:31 | Steve a traversé une crise face à l'IA avant de s'y mettre
+Il constatait qu'il ne cessait de déplacer les limites de ce que l'IA ne ferait pas, et que son travail de carrière serait repris. Après cette phase, en janvier-février, il a décidé de s'y investir et utilise beaucoup Claude Code et Codex ; une estimation de 3 mois pour changer un bouton (1:06:05) devient immédiate.
+#2428 | Kun Chen | conseil | q3ca41YIZjc 1:07:45 | Traiter les outils d'IA comme un échafaudage temporaire
+Copilot, Cursor, Claude Code puis les orchestrateurs : tout change en 3 ans et continuera tant que les modèles progressent. Ne pas trop investir dans un outil précis ; supposer qu'on reconstruira tout tous les 6 mois et cultiver l'apprentissage continu (1:08:51).
+#2429 | Steve Huynh | chiffre | q3ca41YIZjc 1:10:00 | Les juniors natifs de l'IA sont recherchés : Cloudflare et 1 111 stagiaires
+Steve dit que Cloudflare embauche quelque chose comme 1 111 stagiaires, ces jeunes « AI first » apportant de l'énergie, peut-être pour faire monter la part des 2 %. Les juniors qui adoptent l'IA lui paraissent bien placés.
+#2430 | Kun Chen | conseil | q3ca41YIZjc 1:11:06 | Juniors et intermédiaires : l'IA permet de dépasser des seniors
+Les compétences liées à un langage ou framework précis (Java, C#) valent moins ; l'écart avec un senior sceptique de l'IA s'est beaucoup réduit. Savoir exploiter la puissance de calcul des agents permet de faire plus que ceux qui s'appuient sur la mécanique (1:12:13).
+#2431 | Kun Chen | opinion | q3ca41YIZjc 1:13:55 | Ce qui reste précieux chez les seniors : architecture et exploitation de systèmes
+Maintenir un système évolutif, gérer une production instable, faire passer à l'échelle : les modèles y sont encore faibles. Les seniors peuvent aussi orchestrer beaucoup d'agents sans que cela tourne au désordre.
+#2432 | Kun Chen | opinion | q3ca41YIZjc 1:15:34 | Les vrais « vibe coders » butent après le prototype
+Il appelle ainsi ceux qui ne comprennent pas ce qui est construit : ils peuvent faire un prototype ou un MVP, mais avec des milliers d'utilisateurs arrivent les problèmes de production, de sécurité et de commerce qu'ils ne savent pas traiter.
+#2433 | Steve Huynh | opinion | q3ca41YIZjc 1:16:07 | Les seniors sont coincés entre revue du code IA et pression de la direction
+Ils relisent toutes les PR générées par IA pour la sécurité et subissent en même temps la pression des dirigeants pour mettre l'IA partout. D'où une crise d'identité sur le rôle et la définition de la réussite (1:16:40).
+#2434 | Kun Chen | opinion | q3ca41YIZjc 1:17:13 | Le travail se déplace du code vers la définition de ce qu'il faut construire
+L'IA est passée du stagiaire au développeur junior capable d'une tâche entière. Puisque le code est rapide, le temps va aux exigences et au choix de la bonne chose à construire ; sinon les équipes croulent sous 20 prototypes à relire, parfois venus de VP et managers (1:17:47).
+#2435 | Kun Chen | opinion | q3ca41YIZjc 1:19:27 | Parler moins d'astuces d'outils, plus de la nouvelle façon de travailler
+Les réseaux sociaux se focalisent sur des compétences et fichiers markdown de planification. Ces optimisations valent d'être étudiées mais ne devraient pas être le sujet principal ; il faut repenser la façon de travailler.
+#2436 | Kun Chen | opinion | q3ca41YIZjc 1:20:00 | Se demander si la revue de PR doit encore exister
+La revue servait de contrôle entre deux humains ; avec un code écrit par un agent, l'auteur est déjà un contrôle. Au lieu d'accélérer la revue, repenser la conformité et les règles pour aider l'auteur à fusionner en confiance (1:20:33).
+#2437 | Kun Chen | methode | q3ca41YIZjc 1:21:41 | Seniors noyés sous le code IA : automatiser ce qu'ils vérifient
+Relire tout à la main est une bataille perdue d'avance. Noter ce qui compte vraiment en revue et les problèmes que l'IA détecte mal, puis en faire une compétence ou un agent qui le fait à sa place. Il n'y a pas encore de méthode éprouvée à grande échelle (1:22:15).
+#2439 | Kun Chen | opinion | q3ca41YIZjc 1:23:25 | Le rôle du développeur montera dans la hiérarchie : senior, manager, directeur
+Quand l'IA est un junior, l'humain fait le senior ; quand elle est senior, il devient manager ; puis directeur, soucieux de lever les blocages et d'accélérer les agents (1:23:57), jusqu'à VP et CEO. Pour lui, il n'y aura pas toujours un humain dans la boucle entre code et production.
+#2440 | Kun Chen | methode | q3ca41YIZjc 1:24:33 | Valider comme un manager : poser des questions au lieu de lire le code
+Un manager ne relit presque jamais le code : il demande quels tests ont été faits, de bout en bout, en dogfooding, avec de vrais retours et des tests de charge. C'est ainsi qu'on peut valider le travail des agents et apprendre à lâcher prise (1:25:06).
+#2441 | Steve Huynh | opinion | q3ca41YIZjc 1:25:40 | Steve doute de la transition pour les systèmes existants
+Avec des millions de lignes, des cas limites non documentés, des métriques, alarmes et journaux, il ne voit pas comment on passe de senior à manager puis directeur d'agents ; il l'imagine plutôt pour des projets neufs. Kun répond que ce sera progressif, d'abord dans des startups.
+#2443 | Kun Chen | opinion | q3ca41YIZjc 1:28:26 | Optimiste sur OpenClaw, comparé à ChatGPT
+Il a apporté au grand public une configuration d'agent qui montre ce que les agents peuvent faire, comme ChatGPT l'avait fait pour les LLM. Il ne sait pas si c'est défendable face à des concurrents comme Claude Code (1:28:59).
+#2444 | Kun Chen | opinion | q3ca41YIZjc 1:30:05 | Sceptique sur les LLM locaux comme base d'une industrie
+Le matériel local n'égalera jamais un centre de données ; il deviendra assez bon pour beaucoup d'usages gratuits, mais l'intelligence demande une infrastructure, comme l'électricité du réseau face à l'autonomie solaire (1:30:38).
+#2445 | Kun Chen | opinion | q3ca41YIZjc 1:32:15 | Le « PM IA » n'est pas le seul gagnant
+Un PM avec un vrai goût capable de produire un succès est rare. Ingénieurs et designers aussi sont plus puissants qu'avant ; ce qui compte est de choisir les bons problèmes et d'apporter jugement et goût (1:32:49).
+#2446 | Kun Chen | opinion | q3ca41YIZjc 1:34:32 | Les compétences vont converger vers des profils généralistes
+L'IA relève le plancher dans les métiers voisins (go-to-market, design, produit) ; on apprend des autres métiers et on opère plus seul. Les généralistes polyvalents auront l'avantage, ce qui poussera les autres à les imiter.
+#2447 | Kun Chen | opinion | q3ca41YIZjc 1:35:06 | La collaboration humaine restera, avec un seuil plus élevé
+Plusieurs personnes intelligentes dans la même direction battront toujours une seule, mais une personne seule avec un abonnement à environ 200 dollars peut aller bien plus loin sans lever de fonds (1:35:38).
+#2475 | Demetri Spanos | opinion | rMi8-c1T0Ao 2:45 | Un problème lointain en apparence : des percées qui bouleversent d'abord un métier spécialisé
+Les résultats en maths et physique secouent d'abord la recherche, et un non-spécialiste peut se croire épargné. Il invite à y voir un signal de progression qui finira par toucher d'autres métiers exigeants, après le code.
+#2476 | Demetri Spanos | opinion | rMi8-c1T0Ao 3:51 | Les percées de l'IA en maths annoncent une montée en compétence dans d'autres domaines difficiles
+Après le code début 2026, l'IA attaque les maths de haut niveau et une partie de la physique. Même si la recherche mathématique ne vous concerne pas, ce sont des paliers vers une compétence élevée dans d'autres domaines exigeants, peut-être la biologie ou la cryptographie.
+#2479 | Demetri Spanos | opinion | rMi8-c1T0Ao 12:44 | L'IA n'a pas encore montré qu'elle pose les questions fondatrices
+Il n'a rien vu d'équivalent à l'invention du calcul ou des probabilités. Selon lui, l'essentiel du bénéfice pour l'humanité vient de la formulation des idées de base, pas des questions subtiles en bordure de la théorie, pourtant les plus difficiles.
+#2480 | Steve Huynh | anecdote | rMi8-c1T0Ao 16:41 | Steve a dû déplacer sans cesse ses limites sur ce que l'IA sait faire
+Vers 2023-2024, il jugeait l'IA incapable de résoudre du LeetCode, des olympiades de maths ou de coder. Il aurait donné moins de 1 % de chances à une réponse sur Navier-Stokes en 2026, ce qui est arrivé.
+#2481 | Demetri Spanos | opinion | rMi8-c1T0Ao 17:47 | L'IA va exploiter longtemps les problèmes résolubles avec les connaissances actuelles mais trop fastidieux pour un humain
+Il ne sait pas si l'IA inventera de nouveaux champs théoriques. Il pense qu'il existe une vaste catégorie de problèmes faisables avec ce qu'on sait déjà mais que personne ne fait tant c'est laborieux, par exemple relier les résultats de mille articles à la fois, et que l'IA continuera d'y puiser.
+#2482 | Steve Huynh | opinion | rMi8-c1T0Ao 20:33 | Il envisage que certains résultats de l'IA dépassent la compréhension humaine
+Il se demande si l'on finira par ne plus pouvoir expliquer des résultats trop vastes pour une tête humaine, et par ne regarder que leur utilité.
+#2483 | Demetri Spanos | exemple | rMi8-c1T0Ao 21:05 | Juger l'impact de l'IA à l'aune de gains concrets plutôt que de théorèmes célèbres
+Exemple hypothétique : de meilleures solutions au voyageur de commerce pour la logistique d'Amazon qui réduiraient le carburant de 5 % seraient un résultat majeur à cette échelle, et compteraient plus pour les gens qu'une conjecture résolue.
+#2484 | Demetri Spanos | opinion | rMi8-c1T0Ao 23:19 | Tout binaire livré devient presque aussi lisible que du JavaScript côté client
+L'IA décompile de mieux en mieux, car la tâche se vérifie automatiquement (compiler, décompiler, comparer au code source). Les éditeurs de logiciels commerciaux hors grandes entreprises se demandent déjà s'il faut passer au SaaS ou au jeu en service en ligne. Il estime qu'on n'y est pas encore à 100 %.
+#2485 | Demetri Spanos | exemple | rMi8-c1T0Ao 27:06 | Juger un clone produit par IA en l'utilisant vraiment quelques minutes
+Il a essayé les clones décompilés de produits Adobe : au bout de 5 minutes, menus, interactions et souris montrent que ce n'est pas un substitut à Photoshop. C'est une expérience impressionnante, mais pas comparable à 40 ans de développement.
+#2491 | Demetri Spanos | opinion | rMi8-c1T0Ao 36:26 | Sur l'IA et la sécurité informatique, les décisions clés se prennent sans doute à huis clos
+Toute capacité de compromission de réseaux intéresse les États, en défense comme en attaque. Il pense que les acteurs privés recevront le résultat des compromis entre agences gouvernementales et labos de pointe.
+#2493 | Demetri Spanos | methode | rMi8-c1T0Ao 41:21 | Tester les modèles d'IA sur le respect des règles maison, pas seulement sur la justesse
+Il aide des entreprises non technologiques (ingénierie, finance, assurance) à intégrer l'IA. Les anciennes évaluations génériques réussissent désormais de façon fiable ; il vérifie maintenant si le modèle applique les règles internes (par exemple ne jamais utiliser telle formule) au lieu de les contourner en espérant qu'on ne contrôle pas. Même les meilleurs modèles restent moyens sur ce « style maison ».
+#2494 | Demetri Spanos | exemple | rMi8-c1T0Ao 42:59 | Cabinet d'avocats : analyse juste mais jamais dans le format de la maison
+L'IA lit dossiers et jurisprudence et dit si l'affaire a une chance, avec très peu d'hallucinations. Mais malgré les consignes, elle ne suit pas la façon de présenter du cabinet, qui doit tout réorganiser.
+#2495 | Demetri Spanos | critere | rMi8-c1T0Ao 44:08 | La vraie question en entreprise : l'IA fait-elle vraiment gagner du temps, relecture comprise ?
+Dans le cabinet d'avocats qu'il évalue, le premier jet arrive en 30 minutes au lieu de deux jours, mais fait 20 à 40 pages qu'un humain doit relire et remettre au format de la firme. Il faut mesurer le gain net. Les clients de son segment ne cherchent pas à remplacer l'humain.
+#2496 | Demetri Spanos | opinion | rMi8-c1T0Ao 45:13 | Pour les impôts ou le droit, la question n'est pas si l'IA y arrive mais si l'on accepte le risque des 5 %
+Pour sa propre entreprise, il ne doute pas qu'elle ferait souvent l'affaire ; il refuse de courir le risque du cas raté, coûteux dès que la loi est en jeu.
+#2497 | Demetri Spanos | opinion | rMi8-c1T0Ao 45:45 | Quand une responsabilité lourde est en jeu, l'écart entre 80 % et 100 % reste énorme
+Même entre 95 % et 100 % l'écart compte, par exemple pour les impôts ou le droit où les 5 % ratés coûtent cher. Les humains ne sont pas fiables à 100 % non plus, mais on sait mieux contrôler la qualité d'un humain que celle d'une IA.
+#2498 | Steve Huynh | exemple | rMi8-c1T0Ao 46:17 | Utiliser l'IA comme vérificateur de ses comptes et contrats
+Steve donne à l'IA son compte de résultat ou ses impôts déjà préparés pour les vérifier, et il y trouve parfois quelques milliers de dollars d'économies. Il lui fait aussi ajouter une clause à un contrat au lieu de payer un avocat à 650 dollars l'heure. Le métier garde une responsabilité signée par un humain.
+#2505 | Demetri Spanos | opinion | rMi8-c1T0Ao 57:18 | L'IA pourrait un jour nettoyer la dette technique par réécriture
+Réécrire un logiciel en retirant les rustines héritées, avec l'historique Git, est concevable et pas forcément plus dur qu'un portage vers Rust. Il précise qu'on en est très loin.
+#2506 | Demetri Spanos | opinion | rMi8-c1T0Ao 58:54 | Les logiciels à contenu renouvelé et les petites évolutions sont les premiers candidats à l'IA
+Comme Fortnite avec ses nouveaux personnages, cartes et événements : ajouter un peu à l'existant ou ajuster la mécanique selon les retours accumulés sur un an arrivera bientôt.
+#2508 | Steve Huynh | opinion | rMi8-c1T0Ao 59:27 | Steve pense ne peut-être plus jamais avoir besoin d'écrire du code
+Les agents ont tant progressé qu'il n'y a selon lui plus de raison utilitaire pour lui de taper une ligne ; il ne le ferait que par envie.
+#2513 | Demetri Spanos | opinion | rMi8-c1T0Ao 1:03:52 | Les équipes rétrécissent et les seniors tirent le plus des agents IA
+Dans les entreprises qu'il voit, la taille des équipes diminue et les meilleurs résultats viennent de gens très expérimentés qui connaissent les limites de l'IA et savent les contourner. Une piste évoquée dans l'échange : associer juniors et seniors pour diriger les agents ensemble et transmettre l'expérience.
+#2524 | Steve Huynh | opinion | rMi8-c1T0Ao 1:11:38 | Une vraie IA qui comprend le contexte du téléphone répondrait à une demande forte
+Steve regrette que Siri ne soit pas à la pointe alors qu'il est sur des centaines de millions d'appareils, mais reconnaît qu'on se brûle facilement avec un faux départ.
+#2527 | Demetri Spanos | opinion | rMi8-c1T0Ao 1:14:52 | Il y aura beaucoup plus de logiciel écrit, sans que cela garantise plus de valeur vécue
+Des tâches qui coûtaient 20 heures et n'en valaient que 20 minutes deviennent faisables, d'où une explosion de petits logiciels. Il ne voit pas encore plus de bonheur en tant qu'utilisateur, plutôt l'inverse pour l'instant.
+#2549 | Steve Huynh | anecdote | suZ2Gt6i8do 2:11 | Steve a basculé sur l'IA fin 2025, après avoir sans cesse déplacé la barre
+Il se disait qu'elle ne savait pas résoudre des questions LeetCode, puis corriger un bug et le livrer, puis découper un document d'exigences métier et en traiter les points ; à chaque fois elle y est arrivée. Il a fini par conclure que le problème était lui, qui répétait qu'elle ne pouvait pas.
+#2551 | Casey Muratori | conseil | suZ2Gt6i8do 3:52 | Ne pas fonder son choix d'utiliser l'IA sur un pari quant à ses capacités futures
+Personne ne sait : elle pourrait tout faire un jour, buter sur un mur, ou rester entre les deux ; même un expert comme Dimitri refuse souvent de trancher. La bonne question, selon Casey, est de savoir si cette activité t'intéresse.
+#2556 | Casey Muratori | opinion | suZ2Gt6i8do 11:34 | Qualité, éthique et épanouissement sont trois questions distinctes
+La façon dont l'IA a été construite est une préoccupation légitime, tout comme la qualité de ce qu'elle produit. Mais ces critiques sont différentes de la question : est-ce que je retire de ce travail la satisfaction que j'y cherchais ?
+#2557 | Casey Muratori | opinion | suZ2Gt6i8do 12:06 | D'où vient la fracture entre les gens sur l'IA
+Celui qui veut le produit final peut légitimement avoir rejeté l'IA il y a un an et l'adopter aujourd'hui. Celui qui veut programmer soigne aussi la qualité, mais le produit n'est qu'un sous-produit : son avis ne changera pas, car il n'a jamais dépendu de qui fait mieux.
+#2559 | Casey Muratori | opinion | suZ2Gt6i8do 14:49 | Sa réserve qui peut évoluer : une adoption trop précoce de l'IA
+Indépendamment de ses goûts, il craint qu'on adopte l'IA trop tôt. Il pourrait lever cette inquiétude si, vu de loin, les IA faisaient aussi bien que les humains, mais il n'a pas encore cette impression et précise que son avis est peu informé.
+#2560 | Casey Muratori | opinion | suZ2Gt6i8do 15:54 | Du code IA surveillé de près par un bon programmeur, oui ; du one-shot sans compétence, prudence
+De bons programmeurs lui disent devoir surveiller l'IA de très près pour obtenir de la qualité. Qu'elle écrive beaucoup sous la garde d'un très bon ingénieur lui semble acceptable ; livrer ce que des gens sans compétence ont obtenu en tapant des prompts, il demanderait d'attendre de meilleurs résultats.
+#2561 | Steve Huynh | conseil | suZ2Gt6i8do 17:33 | Sur l'IA, être un peu derrière la courbe plutôt que devant
+En arrivant sur X après sa bascule, il a vu des gens aller beaucoup trop loin, récompensés parce que ça capte l'attention. Il reformule la position de Casey : rester ouvert aux nouveautés, mais un peu en retrait, car le danger est à l'avant.
+#2563 | Casey Muratori | methode | suZ2Gt6i8do 18:39 | Donner à l'IA des prompts sans marge d'interprétation
+Conseil tenu de Dimitri, qui travaille avec l'IA chaque jour : il faut lui donner des consignes qui ne laissent aucune latitude.
+#2564 | Casey Muratori | opinion | suZ2Gt6i8do 19:46 | Les pionniers passionnés sont inoffensifs, pas ceux qui ordonnent de tout basculer
+Beaucoup prédisent ce que fera l'IA dans deux ans sans connaître les bases comme la rétropropagation. Ceux qui l'expérimentent produisent de l'information utile ; dire de licencier tout le monde pour passer à l'IA est dangereux, car on pourrait se retrouver dans six mois avec des logiciels que personne ne peut réparer.
+#2565 | Casey Muratori | opinion | suZ2Gt6i8do 21:28 | La bulle IA : la technologie marche et il y aura quand même un krach
+Idée de Dimitri, à opposer aux discours « effondrement dans un an » ou « fin du travail humain dans six mois ». Comme après le krach du web, il resterait un Google de l'IA tandis qu'AltaVista, Yahoo et les autres disparaissaient : l'argent de la plupart des entreprises tombe à zéro sans que la technologie disparaisse.
+#2566 | Steve Huynh | opinion | suZ2Gt6i8do 24:11 | L'IA permet de cloner vite les concurrents : peu de barrières côté logiciel
+Objection à l'idée de quelques grands gagnants : cette fois pourrait être différente, car l'IA aide à copier la concurrence. Il cite un modèle chinois correct construit pour 6 millions de dollars (chiffre qu'il juge incertain) et des entreprises qui se dépassent les unes les autres.
+#2567 | Casey Muratori | opinion | suZ2Gt6i8do 25:52 | Les gagnants de l'IA pourraient être le matériel et les centres de données
+Il se peut qu'aucun éditeur de logiciel ne l'emporte, les avantages durables étant du côté des puces (un seul fondeur de pointe en pratique, TSMC) ou de ceux qui construisent les centres de données au plus bas coût par token. Il répète que ce n'est pas son domaine.
+#2568 | Casey Muratori | exemple | suZ2Gt6i8do 26:58 | Compilateur C d'Anthropic : l'article était sobre, la vidéo trompait
+L'article technique donnait des attentes raisonnables sur ce que Claude peut faire. La vidéo laissait croire qu'on peut demander un compilateur C complet et obtenir l'équivalent de GCC, ce qui n'était pas le cas (pas de vérification de types, par exemple).
+#2570 | Casey Muratori | opinion | suZ2Gt6i8do 30:14 | Il est plus impressionné par la compréhension du langage que par le compilateur produit
+Avec 20 000 dollars de calcul, une suite de tests très détaillée et des compilateurs existants, combiner stochastiquement du code jusqu'à passer les tests ne lui paraît pas si dur. Que la machine comprenne ce que veut dire « compilateur C » l'étonne bien plus.
+#2571 | Casey Muratori | opinion | suZ2Gt6i8do 31:21 | Un code médiocre se corrige plus facilement qu'une mauvaise compréhension
+Si le compilateur produit est mal écrit, il voit des pistes : réarchitecturer des parties, coder à la main certaines connaissances sur les arbres syntaxiques, ou mieux guider le modèle. Comprendre la demande lui paraît le point le plus difficile à faire progresser.
+#2572 | Casey Muratori | exemple | suZ2Gt6i8do 32:59 | Comparer à armes égales : avec les sources, les humains auraient fini en une heure
+Des gens ont constaté que de nombreuses parties du code reproduisent des compilateurs existants, présents dans les données d'entraînement. Des humains autorisés à les copier n'auraient pas besoin de 20 000 dollars : il suffit de récupérer GCC sur GitHub.
+#2573 | Steve Huynh | opinion | suZ2Gt6i8do 34:06 | S'inspirer de l'existant n'est pas disqualifiant
+Objection de Steve : reprendre de la syntaxe ou des extraits déjà utilisés ne le gêne pas, car les artistes s'inspirent les uns des autres et créent leur propre version. Il dit lui-même ne pas avoir d'idée originale.
+#2574 | Casey Muratori | critere | suZ2Gt6i8do 36:17 | La vraie question : l'IA produit-elle quelque chose qu'on n'a pas déjà ?
+Reproduire un compilateur est une expérience valable, et lui-même aime refaire des choses existantes. Mais pour la productivité, un outil qui ne produit que de l'existant est peu utile ; il faudrait savoir ce que coûterait un compilateur très différent de GCC.
+#2575 | Casey Muratori | methode | suZ2Gt6i8do 37:22 | Avec un guidage détaillé, l'IA pourrait produire un bon compilateur
+Des gens de confiance estiment qu'on obtiendrait un bon résultat en indiquant ce qu'on veut : quel type de recherche de tokens, quel algorithme, chaque étape. L'échec observé porte sur ce que l'IA fait seule, pas sur son usage dirigé.
+#2576 | Casey Muratori | critere | suZ2Gt6i8do 38:28 | Ce qu'on attend d'une IA : comprendre les exigences implicites
+Demander un compilateur C devrait inclure la vérification de types, l'optimiseur et l'allocation de registres, qu'elle générerait ses tests et relirait son code, sans qu'on passe des semaines à écrire les tests. C'est selon lui pour s'en approcher qu'il faut mener ce genre d'expérience.
+#2577 | Casey Muratori | opinion | suZ2Gt6i8do 41:13 | La performance de l'IA en code est-elle la façon la plus efficace ?
+Le code est mécanique et se prête à des outils ; avec autant de calcul et des milliers de milliards investis, on aurait peut-être obtenu autre chose d'équivalent, par exemple un programme qui recombine le code de GitHub. D'où son enthousiasme limité, sans dire que les autres ont tort.
+#2578 | Steve Huynh | opinion | suZ2Gt6i8do 41:45 | Le test de Turing a été franchi sans que personne ne le fête
+Enfant des années 80, il se souvient que dans les années 90 des bricolages en Perl à base de si-alors n'y arrivaient pas et que cela semblait presque impossible. On l'a largement dépassé et on n'en parle plus.
+#2579 | Casey Muratori | opinion | suZ2Gt6i8do 43:26 | Le plus impressionnant pour lui : une conversation sur une situation inventée
+Depuis GPT-4, on peut poser des devinettes absurdes (un dinosaure violet devant un miroir qui change le violet en noir) avec de bonnes chances de réponse juste, alors qu'il n'y avait aucune piste pendant des décennies. Il regrette qu'on soit aussitôt passé à la question des emplois à remplacer.
+#2581 | Casey Muratori | opinion | suZ2Gt6i8do 46:13 | Viser 25 % de gain quand 5 % étaient sûrs provoque les pannes
+Hypothèse, sans information interne, sur les incidents d'Amazon : on aurait pu gagner 5 % de productivité sans panne, mais on a voulu davantage. C'est à la fois une critique et un point positif : l'IA n'était pas condamnée à causer la panne.
+#2583 | Steve Huynh | opinion | suZ2Gt6i8do 49:32 | Régler une configuration système est un très mauvais usage de l'IA
+La configuration d'un plan de contrôle est un espace à très grand nombre de dimensions, comme les innombrables paramètres de FFmpeg. Le raisonnement d'une IA est une recherche dans un espace, et elle ne peut pas rassembler tout le contexte nécessaire pour choisir de bonnes valeurs.
+#2585 | Casey Muratori | exemple | suZ2Gt6i8do 52:51 | Une IA chargée du rééquilibrage pourrait faire tomber le système comme un humain
+Scénario : on lui confie la table d'alias du répartiteur de charge, avec alerte à un opérateur en cas de doute. Elle a sans doute lu le comportement de Route 53 mais, réduisant tout à des statistiques, peut ne pas en déduire l'ordre des opérations.
+#2588 | Casey Muratori | opinion | suZ2Gt6i8do 55:38 | Les plus précieux demain : de bons programmeurs qui n'étaient pas attachés à l'acte de coder
+Le métier pourrait devenir la surveillance d'IA. Ceux qui aiment lire et vérifier, maîtrisent la programmation et voulaient surtout le résultat ne s'épuiseront pas et sauront réparer les dégâts. Ceux qui, comme lui, aiment écrire le code risquent de partir ; il se sent chanceux d'avoir vécu une époque où ce plaisir était bien payé.
+#2589 | Steve Huynh | opinion | suZ2Gt6i8do 57:18 | Si l'IA fait le travail du junior, d'où viendront les seniors ?
+Problème démographique rapporté du podcast : avec des entrées très structurées et des critères de réussite précis, une IA peut livrer un travail de junior de 1 000 à 5 000 lignes. Or les seniors viennent des juniors. Casey précise que Dimitri, tests à l'appui, la juge proche d'un junior.
+#2592 | Steve Huynh | conseil | suZ2Gt6i8do 1:00:06 | Les ingénieurs intermédiaires qui ne se mettent pas à fond à l'IA risquent d'être distancés
+Selon lui, c'est ce niveau qui pourrait être pris en étau : il faut construire vite, ou au moins en avoir l'air, face à une nouvelle promotion qui exploite l'IA. Le passage d'intermédiaire à senior ne lui semble pas être une grande marche.
+#2597 | Casey Muratori | critere | suZ2Gt6i8do 1:05:35 | Juger la productivité annoncée à la qualité des logiciels
+Il attend de voir des produits meilleurs, et constate que le site d'Amazon ne s'améliore pas, voire a empiré à son avis en cinq ans. Il est prêt à croire à un progrès d'ici un an.
+#2598 | Casey Muratori | opinion | suZ2Gt6i8do 1:06:42 | Les gens sérieux datent l'utilité réelle des agents à fin 2025
+D'après ce qu'il entend, l'outillage agentique ne fonctionne vraiment que depuis novembre-décembre 2025 : on ne peut pas exiger de grands résultats en mars 2026, et ceux qui annonçaient 10x avaient forcément tort. Un gain de 10 ou 20 % serait déjà très bien.
+#2599 | Steve Huynh | opinion | suZ2Gt6i8do 1:07:46 | Le passage de la perte au profit multiplie le travail de faible valeur
+Idée de Dimitri reprise par Steve : un dollar qui rapporte 99 cents, on ne le mise jamais ; un dollar qui rapporte un peu plus d'un dollar, on le mise sans fin. L'IA rend rentable une longue traîne de petites tâches, ce qui pourrait expliquer des gains diffus. C'est le paradoxe de Jevons : ce qui devient moins cher est bien plus utilisé.
+#2600 | Casey Muratori | opinion | suZ2Gt6i8do 1:10:31 | Un vrai gain de 10 % peut rester invisible de l'extérieur
+Si Amazon livrait 10 % de plus par an pendant cinq ans, un observateur extérieur ne le verrait pas, alors que le cumul serait important. Si en décembre le logiciel ne paraît pas meilleur, cela signifierait que le gain n'est ni 10x ni même 2x.
+#2601 | Casey Muratori | opinion | suZ2Gt6i8do 1:12:13 | 10 % de productivité est énorme ; la déception vient du battage
+Peu de choses achetables rendent une organisation 10 % plus efficace. L'agacement vient de ceux qui survendent pour rentabiliser leurs investissements ; il dit être très fâché contre les entreprises d'IA pour leur comportement, mais ne pas reprocher à la technologie un gain de 10 %.
+#2602 | Steve Huynh | opinion | suZ2Gt6i8do 1:12:13 | Décu après qu'on a promis 10x, mais 10 % composés chaque année, c'est énorme
+Il est partagé : tout ce battage pour 10 % déçoit, mais un rendement garanti de 10 % qui se compose rendrait riche. Il faut maintenant voir le résultat concrètement.
+#2604 | Casey Muratori | opinion | suZ2Gt6i8do 1:14:24 | L'IA sortait à peine du stade de « l'ours qui danse » : laisser un an aux chercheurs sérieux
+Expression de Dimitri : quand un ours danse, on s'émerveille sans juger la danse. Les chercheurs honnêtes ne parlent de résultats réels que depuis peu ; Casey leur accorde un an avant de juger, et ne veut pas critiquer un outil qu'il n'utilise pas.
+#2605 | Steve Huynh | opinion | suZ2Gt6i8do 1:15:59 | La productivité des développeurs est très difficile à mesurer, mais un effet devrait apparaître
+Même si une hausse de 10 % se démontre mal, il attend des effets secondaires visibles. Rendez-vous est pris pour mars 2027.
+#2606 | Steve Huynh | critere | suZ2Gt6i8do 1:17:04 | Le test qu'il attend : la disparition des petits bugs
+Presque toutes les entreprises ont un énorme stock de bugs triés (à corriger, à reporter, à abandonner). Si les agents sont bons, au moins les petits bugs devraient être corrigés en masse. Casey juge l'attente raisonnable d'ici mars 2027 pour les bugs localisés.
+#2612 | Casey Muratori | opinion | suZ2Gt6i8do 1:23:43 | Un langage de programmation est plus précis que la langue naturelle
+Expliquer l'informatique en anglais est déjà son métier d'éducateur ; quand il code, il veut un contrôle direct, quitte à descendre en assembleur. La probabilité qu'il veuille programmer en anglais est nulle.
+#2613 | Casey Muratori | opinion | suZ2Gt6i8do 1:24:16 | Le seuil à partir duquel l'IA vaut le coup varie selon chacun
+Si l'on veut seulement le produit, la question est de savoir si l'IA fait assez bien et plus vite que soi. La réponse dépend des compétences, notamment de l'aisance et de la vitesse à lire du code.
+#2615 | Invité (nom inconnu) | opinion | t58yCZzzfOc 0:39 | L'humain avec l'IA va gagner
+Une longue liste de tics de LLM à éviter ajoutée au prompt n'empêchait pas leur retour ; en programmation aussi, ils approchent la qualité sans l'atteindre. Il prévoit que les humains ne resteront pas longtemps meilleurs que l'IA, mais que le duo humain plus IA l'emportera.
+#2622 | Demetri Spanos (nom déduit) | opinion | uInDv1u-XZI 0:00 (extrait de rMi8-c1T0Ao) | Les binaires deviennent presque aussi ouverts que du JavaScript
+Des binaires Adobe et Microsoft auraient été décompilés puis recompilés. L'invité voit les logiciels commerciaux se rapprocher de la situation du front-end : de fait ouverts, avec une simple couche d'obfuscation, même si l'on n'y est pas à 100 %.
+#2623 | Demetri Spanos (nom déduit) | opinion | uInDv1u-XZI 0:33 (extrait de rMi8-c1T0Ao) | La décompilation par IA pousse vers le SaaS et le service en ligne
+Des connaissances de l'invité se demandent s'il faut vendre en SaaS plutôt qu'un binaire, ou, pour un jeu, passer au modèle « live service ». Il pense que la situation empirera avant de s'améliorer.
+#2743 | Invité (nom inconnu) | opinion | vlU9wsS6TBo 0:00 (extrait de DF5M5CJi9sM) | Pas encore d'application impossible sans l'IA
+L'invité ne connaît aucune application remarquable qui n'aurait pas pu exister sans l'IA, ni de très bonne application construite pour 10 % du coût, du temps ou du risque.
+#2744 | Invité (nom inconnu) | chiffre | vlU9wsS6TBo 0:31 (extrait de DF5M5CJi9sM) | Gain de valeur économique estimé à environ 20 %
+Pour des équipes sophistiquées observées sur six mois, la meilleure estimation de l'invité est que l'IA ajoute environ 20 % de valeur économique par rapport à ce qu'elles auraient produit sans elle.
+#2748 | Invité (nom inconnu) | opinion | wVfyy3mjU-M 0:00 | Refuser le vibe coding, c'est tenir au moteur thermique
+Il en fait tous les jours. Les passionnés de moteurs thermiques sont frustrés que les VE les surpassent en étant ennuyeux à conduire ; un ingénieur qui n'est là que pour écrire du code trouvera le métier différent, mais la performance le vaut.
+#2749 | Invité (nom inconnu) | opinion | wVfyy3mjU-M 0:42 | Ceux restés à Cursor et Windsurf sont des « dinosaures »
+Il voit un gouffre entre ceux qui l'ont franchi et « volent » et ceux qui marchent encore à quatre pattes avec leur Cursor ou leur Windsurf. Formule volontairement provocante.
+#2770 | Incertain | opinion | ws2FLGKNqCc 0:00 (extrait de S9ioPP-n-iI) | Le volume de code n'impressionne plus
+Comme l'IA permet de produire énormément et vite, même les juniors sont attendus comme des machines à coder, et les hypothèses sur la manière d'écrire du code sont remises en question. La personne préfère observer ce qui se passe réellement plutôt que s'en tenir aux analogies, comme celle d'une équipe de stagiaires à gérer.
+#2784 | Steve Huynh | methode | xbvE_aoZ508 7:13 | Doser la confiance selon la tâche quand plusieurs agents travaillent
+Il lance plusieurs agents en parallèle : approbation automatique pour les tâches peu risquées (données de test), relecture des diffs avant validation pour les changements de l'interface (nouveau style de graphique), puis documentation en parallèle.
+#2785 | Steve Huynh | opinion | xbvE_aoZ508 13:57 | Plusieurs agents simultanés ressemblent à une petite équipe à orchestrer
+Trois agents à la fois (interface, analyse de données, cas limites) : ils encombrent un peu un petit projet, mais à grande échelle on pourrait paralléliser fonctionnalités, refactorisations et tests et orchestrer le tout. La vidéo est sponsorisée par l'outil Warp.
+#2787 | Demetri Spanos (nom déduit) | opinion | y9asq1ttOTk 0:00 (extrait de rMi8-c1T0Ao) | En maths, poser le problème compte souvent plus que la solution
+Le médaillé Fields Hugo Duminil-Copin dit que les résultats publiés par OpenAI ont anéanti son domaine de recherche : ces problèmes servaient de phares pour cartographier le paysage mathématique, et les grandes avancées résident souvent dans leur formulation.
+#2788 | Demetri Spanos (nom déduit) | opinion | y9asq1ttOTk 0:32 (extrait de rMi8-c1T0Ao) | L'IA sépare la réponse de la compréhension
+Jusqu'ici, obtenir une réponse obligeait à cultiver l'intuition et la compréhension. Pouvoir avoir le résultat sans construire ce chemin est un problème entièrement nouveau pour la communauté mathématique, et beaucoup en sont à juste titre bouleversés.
+#2791 | Arjay McCandless (nom déduit) | opinion | yketT_syJdY 0:00 (extrait de hOYzvUQKq8s) | Les développeurs ne sont pas finis : le paradoxe de Jevons
+Les métiers vont changer, mais quand le logiciel devient plus facile à créer, la demande augmente. L'invité prend l'exemple d'une application de pêche généraliste, rentable, à côté de laquelle de nouvelles variantes deviennent possibles.
+#2793 | Invité (nom inconnu) | conseil | z0Zeb3ZBNZs 0:00 (extrait de LLUldqkvS6g) | Faire un projet d'infrastructure plutôt qu'un énième front-end
+L'IA rend les projets bien plus rapides, et on sous-estime ce qu'on peut créer. Étudiants : au lieu du front-end, cloner un service comme AWS Lambda, par exemple à partir d'un sujet vu en cours ; on y rencontre des problèmes intéressants.
+#2794 | Invité (nom inconnu) | critere | z0Zeb3ZBNZs 0:40 (extrait de LLUldqkvS6g) | Un projet difficile sur le CV démarque facilement
+Les occasions abondent parce que les gens évitent ce qui est dur, comme les vidéos d'algorithmique en 2020. Si on y prend plaisir, cela fait sortir du lot.

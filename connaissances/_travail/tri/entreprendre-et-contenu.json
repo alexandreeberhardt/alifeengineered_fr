@@ -1,0 +1,169 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Trouver une idée et un marché",
+   "fiches": [
+    915,
+    1703,
+    700,
+    817,
+    2792,
+    820,
+    549,
+    845,
+    1674,
+    485
+   ]
+  },
+  {
+   "titre": "Défendre son produit à l'ère de l'IA",
+   "fiches": [
+    2521,
+    2523,
+    555,
+    2486,
+    819,
+    457,
+    277,
+    278,
+    1971,
+    1250,
+    853,
+    2522,
+    548,
+    715,
+    2503
+   ]
+  },
+  {
+   "titre": "Construire seul ou petit avec l'IA",
+   "fiches": [
+    1752,
+    458,
+    1753,
+    518,
+    520,
+    524,
+    1707,
+    903,
+    694,
+    693
+   ]
+  },
+  {
+   "titre": "Projets personnels : livrer, avoir des utilisateurs, gagner son premier dollar",
+   "fiches": [
+    57,
+    {
+     "ids": [
+      205,
+      1595
+     ],
+     "titre": "Projet perso à fort levier : quatre critères (présentable, borné à un mois, apprentissage, documenté)",
+     "detail": "Le projet doit être présentable, borné dans le temps, faire apprendre une chose importante sans excès d'ambition, et être documenté en construisant en public. Définissez d'abord l'artefact (site ou appli déployés, code sur GitHub, billets) et sa qualité, puis bornez à environ un mois : plus court, c'est peu notable ; plus long, on risque de ne pas finir. Pas besoin que ce soit complet, mais il faut un jalon présentable. Steve cite Feynman : ce qu'on ne sait pas expliquer simplement, on ne le comprend pas. Pas besoin d'être expert : créer ce qui vous aurait aidé avant de commencer suffit."
+    },
+    1911,
+    1223,
+    1983,
+    20,
+    1969,
+    1953
+   ]
+  },
+  {
+   "titre": "Lancer une entreprise : départ, cofondateurs, financement, produit",
+   "fiches": [
+    1254,
+    243,
+    790,
+    1676,
+    1677,
+    1687,
+    1688,
+    1689,
+    251,
+    250,
+    1678,
+    1679,
+    1680,
+    1684,
+    1686,
+    1682,
+    1692,
+    2412
+   ]
+  },
+  {
+   "titre": "Créer du contenu : stratégie et modèle d'affaires",
+   "fiches": [
+    1201,
+    1200,
+    18,
+    17,
+    1205,
+    963,
+    965,
+    1567,
+    1431,
+    1202,
+    1203,
+    773,
+    74
+   ]
+  },
+  {
+   "titre": "Créer du contenu : préparer, produire et se différencier",
+   "fiches": [
+    2021,
+    846,
+    2344,
+    2355,
+    974,
+    717,
+    2359,
+    {
+     "ids": [
+      594,
+      1430
+     ],
+     "titre": "L'apparence compte dans les algorithmes : se préparer avant de filmer",
+     "detail": "Sundas Khalid (nom déduit pour l'extrait) dit que depuis qu'elle a perdu du poids, on la traite différemment. Elle reconnaît utiliser son apparence : elle ne filme jamais sans se préparer (coiffure, maquillage, tenue), ayant vu la différence. Selon elle, l'algorithme favorise les gens beaux ou séduisants parce que les spectateurs, qui le biaisent par leur engagement, les préfèrent et les font monter. Il faut jouer le jeu."
+    },
+    1009,
+    1010,
+    2548
+   ]
+  },
+  {
+   "titre": "Parcours de créateurs et de fondateurs : débuts, algorithme et charge de travail",
+   "fiches": [
+    1031,
+    {
+     "ids": [
+      705,
+      1330
+     ],
+     "titre": "Créateur à plein temps, Steve est plus occupé que chez Amazon et doit choisir sa taille",
+     "detail": "Steve a fait des vidéos pendant 3 ans à côté d'un emploi stressant chez Amazon, avec deux enfants. Après avoir quitté son poste de 18 ans (il a quitté le logiciel environ deux ans avant, pour les vidéos et un podcast), ses journées restent pleines et il travaille plus qu'en entreprise : il a embauché une équipe, accepté d'écrire un livre et construit un studio. C'est la loi de Parkinson : le travail s'étend pour remplir l'espace, mais cette fois ce n'est plus Amazon qui en profite. Il hésite entre rester une petite équipe qui laisse du temps pour la famille et le golf, ou maximiser la croissance (devenir un MrBeast ou un Mark Rober, ou relancer une startup)."
+    },
+    1867,
+    2507,
+    1268,
+    16,
+    179,
+    {
+     "ids": [
+      1404,
+      1446
+     ],
+     "titre": "Sa première vidéo, au sous-sol à la webcam, a percé parce qu'elle racontait une histoire unique",
+     "detail": "Sundas Khalid (nom déduit pour l'extrait) est passée d'Instagram Reels à YouTube parce que 30 secondes ne suffisaient pas pour approfondir la data et la tech. Sa première vidéo, filmée à la webcam dans son sous-sol, est devenue virale : elle pense que c'est parce qu'elle racontait son histoire unique, celle d'une data scientist autodidacte venue d'un milieu non tech, ce qui a inspiré beaucoup de monde. Aujourd'hui son contenu lui rapporte plus que son salaire chez Google."
+    },
+    1405,
+    2343,
+    1963,
+    1566
+   ]
+  }
+ ]
+}

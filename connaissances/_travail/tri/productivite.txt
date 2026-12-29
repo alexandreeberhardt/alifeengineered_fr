@@ -1,0 +1,270 @@
+#10 | Steve Huynh | conseil | -LBUjaNEHcs 6:04 | Faire se recouper le travail et la préparation d'entretien pour faire coup double
+Pendant l'évaluation annuelle, relever ses réalisations fournit les exemples comportementaux et met le CV à jour ; creuser la concurrence si le système s'y prête sert les deux ; se porter volontaire pour mener des entretiens. Faire du LeetCode au bureau reste une zone grise.
+#15 | Steve Huynh | conseil | -btyrTuVi24 0:00 | Deux heures concentrées par jour placent dans le top 1 %
+La plupart des gens n'en ont même pas une : leur journée part en messages et réunions et la tâche difficile glisse au lendemain. Il utilise un minuteur à retourner sur son bureau pour un bloc de concentration, téléphone dans une autre pièce.
+#19 | Steve Huynh | conseil | -btyrTuVi24 9:23 | Commencer le lundi par deux heures sur sa priorité, messagerie fermée
+Beaucoup gâchent leur semaine dans les 15 premières minutes du lundi en ouvrant chat et courriel puis en réagissant aux urgences des autres. Bloquer les deux premières heures pour sa tâche la plus prioritaire et garder le travail des autres pour la fin de journée ou de semaine accélère la carrière.
+#158 | Steve Huynh | methode | 2_HxguGi3Ek 1:01:31 | Quatre mesures contre les estimations trop optimistes.
+Partir de la cause (vouloir faire plaisir avec une estimation courte), puis : ajouter systématiquement une marge, faire relire le découpage et les chiffres par des collègues, publier à toutes les parties prenantes la liste des hypothèses dont la chute annule l'estimation, et réduire l'incertitude. Il ne promet pas la perfection, seulement un progrès.
+#280 | Steve Huynh | methode | 5s5e-CVfKDw 0:33 | Principe 1 : trouver l'effort minimal acceptable
+Beaucoup de projets empirent quand on en rajoute : plus de complexité, fin plus lointaine. Les promus font tout ce qui est exigé, sans les extras. Avant tout gros chantier, définir ce qui est essentiel au résultat visé, faire la chose la plus simple qui franchit la barre de qualité et écarter le reste ; passé le niveau junior, c'est à soi de régler cet effort.
+#281 | Steve Huynh | exemple | 5s5e-CVfKDw 1:40 | Gel de code chez Prime Video : deux règles au lieu de tout relire
+Chargé d'approuver tous les changements d'une organisation de milliers d'ingénieurs, sur au moins six fuseaux, Steve a fixé avec l'accord de son manager : refus par défaut sauf approbation d'un VP, et revue seulement avec un plan de gestion du changement validé par le principal le plus proche. Sa charge est tombée à presque rien, sans panne majeure due au code pendant les fêtes, et il en a eu le crédit.
+#283 | Steve Huynh | conseil | 5s5e-CVfKDw 3:18 | Principe 2 : ne pas automatiser, supprimer
+Automatiser crée souvent du travail : spécifier à l'IA, vérifier, hériter d'une longue traîne de bugs, parfois plus long qu'à la main. Tout code est une dette qu'il faudra maintenir, et ce temps manque au projet sur lequel on est évalué. Si la tâche ne figurera pas dans l'évaluation, l'arrêter, par exemple un rapport hebdomadaire dont personne ne regrettera l'absence.
+#299 | Steve Huynh | conseil | 67SDQQipZJc 8:43 | Finir son assiette avant d'en reprendre
+Se disperser expose à une puce du type « distrait, qualité du code en baisse » ou « travaille sur sa proposition de réécriture mais n'a rien livré depuis des mois ». Les nouveaux projets iront à ceux qui réussissent leur périmètre actuel.
+#315 | Steve Huynh | methode | 6cxK0CCnfy8 9:20 | Se payer d'abord avec son temps : les meilleures heures pour apprendre
+Comme pour l'argent, consacrer la première heure ou les deux premières de la journée à ce qu'on veut faire. Il apprend mieux le matin. Lié au travail, cela se fait sur le temps de travail ; sinon hors du temps de travail. Les heures restantes, encore bonnes, vont à l'employeur.
+#339 | Maddy Zhang | methode | 7FKNmNYAP-4 23:06 | Préparer des entretiens en poste : bloquer du temps et découper
+Elle bloquait après le travail des créneaux précis (LeetCode, étude d'une vidéo de system design) et découpait la grosse tâche en sous-tâches réalisables. Elle a profité de la période calme de fin d'année, et voyait l'effort comme temporaire, ce qui le rendait supportable.
+#378 | Incertain | opinion | 8boLFgBiL5I 0:00 (extrait de OE4lIN235EQ) | Faire peu de choses, mais bien, avec ou sans IA
+Les bons résultats viennent de quelques choses bien faites. L'IA accélère la création de vidéos, mais la personne n'a rien pu lui déléguer entièrement : il faut rester dans la boucle pour obtenir de la qualité et retirer le contenu bâclé.
+#392 | Gergely Orosz (nom déduit) | opinion | 9LPIIrAS3Gw 0:00 (extrait de o7Asyo9s2_M) | L'énergie compte plus que le process pour livrer vite
+Idée reprise de Steve McConnell, auteur de Code Complete : quand on a l'énergie de faire aboutir quelque chose, on y arrive avec ou sans outils d'IA, qui ne font qu'accélérer. Des gens d'OpenAI expliquent leur vitesse par les personnes et une énergie palpable ; les entreprises finissent par la perdre, comme Google un temps.
+#403 | Steve Huynh | anecdote | AIs9mQaerZE 13:47 | La loi de Parkinson : le temps libre ne se remplit pas tout seul de bonnes choses
+Après son départ, avec 40 à 50 heures de plus par semaine, il était aussi occupé sans les résultats : plus de scroll, une newsletter deux fois plus longue à écrire. Le travail s'étend au temps disponible, comme une carte postale qui prend la journée au lieu de 30 minutes.
+#404 | Steve Huynh | conseil | AIs9mQaerZE 14:55 | Garder une journée structurée, même avec du temps libre
+Ranger le téléphone, couper les notifications, structurer ses journées comme lorsqu'il cumulait emploi et projets. Sans intention ni discipline, même deux fois plus de temps libre ne suffirait pas.
+#418 | Dave Anderson | methode | AJq-bo9tSCs 17:42 | Faire le minimum suffisant sur les tâches qui n'exigent pas de précision
+Pour 62 propositions de projets à estimer (OP1), Dave soumettait des estimations rapides en 45 minutes, quand son collègue passait deux jours à six heures par jour. Juger qu'on n'a pas besoin de précision, livrer vite, puis affiner seulement si on le demande : c'est essentiel pour être efficace.
+#540 | Demetri Spanos | opinion | DF5M5CJi9sM 59:41 | Débloquer les agents quelques heures plus tôt ne change peut-être pas grand-chose
+Des décideurs répartis sur tous les fuseaux permettraient de trancher à toute heure. Demetri doute que gagner 4 heures sur une décision compte beaucoup quand la génération de l'artefact est déjà si rapide, même si certains pensent le contraire.
+#541 | Demetri Spanos | opinion | DF5M5CJi9sM 1:01:17 | Faire tourner des agents en permanence ne fait pas livrer plus de choses qui comptent
+Beaucoup d'ingénieurs ressentent de l'anxiété dès que leurs abonnements IA sont inactifs, et certains se lèvent à 3 h pour débloquer leurs agents. Il compare cela à l'état d'esprit du jeu Factorio : maximiser la chaîne de production. Selon son avis subjectif, ces gens ne livrent visiblement rien de meilleur que les autres.
+#543 | Demetri Spanos | opinion | DF5M5CJi9sM 1:04:01 | Si une tâche n'a jamais été faite, c'est en soi une information sur sa valeur
+Vider avec l'IA un backlog de milliers de tickets Jira : ils y sont parce qu'il y avait toujours plus important. Les ambitieux sous-estiment ce signal ; l'IA change le calcul du coût, mais la question devient quelle valeur business on tire de ces tickets. Le principal gain est peut-être la tranquillité d'esprit d'une base propre.
+#546 | Steve Huynh | opinion | DF5M5CJi9sM 1:10:38 | Planifier au-delà de 6 mois a peu de sens
+La liste annuelle de projets est idéalisée : on cadre dans l'ambiguïté, puis les projets 1, 3 et 5 explosent en périmètre et les 7, 8, 9 ne se font jamais, ce qui rend les marchandages inutiles. Avec la vitesse actuelle de l'IA, le monde d'il y a six mois est déjà différent.
+#577 | Steve Huynh | conseil | E0SfGdeVzQE 5:02 | Deux heures de concentration sans interruption par jour
+Tenir une seule tâche deux heures chaque jour de bureau place déjà devant 95 % des travailleurs. Les réalisations remarquables viennent d'un effort quotidien, pas de nuits blanches le week-end.
+#582 | Steve Huynh | conseil | E0SfGdeVzQE 8:55 | Faire tout de suite la petite tâche redoutée
+Ne pas se torturer plus longtemps qu'il ne faudrait pour faire la chose : un appel redouté pendant des semaines prend cinq minutes.
+#585 | Steve Huynh | conseil | E0SfGdeVzQE 10:37 | Échanger de l'argent contre du temps
+À 30 ans on a plus d'argent et moins de temps. Lessive, ménage et repas en kit font gagner du temps et surtout réduisent la charge mentale.
+#589 | Steve Huynh | conseil | E0SfGdeVzQE 12:51 | S'autoriser l'ennui et remplacer le défilement par la lecture
+Il faut décrocher par moments pour pouvoir ensuite se concentrer intensément. Il cherche à remplacer son réflexe de scroller par la lecture (Kindle partout, Audible) et à filtrer sans pitié ce qu'il suit en ligne.
+#599 | Steve Huynh | conseil | FCdFTStzmi8 3:20 | Continuer pendant le creux au lieu de changer d'intérêt
+Chaque obsession traverse un moment où la nouveauté s'use et les gains faciles s'épuisent. Sauter d'un intérêt à l'autre donne de gros gains de débutant puis le même mur quelques mois plus tard, et chaque redémarrage coûte des mois. Une réussite remarquable exige de la constance dans la durée.
+#600 | Steve Huynh | methode | FCdFTStzmi8 3:53 | Faire 90 minutes de travail concentré par jour en s'appuyant sur l'identité plutôt que la motivation
+Quatre-vingt-dix minutes par jour sur une même chose rendent très bon, mais la motivation s'épuise vite. Steve recommande de changer d'identité (idée d'Atomic Habits de James Clear : viser qui l'on veut devenir). Avant de s'asseoir, dire à voix haute : je suis un professionnel, et les professionnels font 90 minutes de travail concentré sur leur priorité la plus difficile, même sans envie. Le creux (The Dip de Seth Godin) est le prix d'entrée de tout ce qui est rare.
+#643 | Ethan Evans | methode | Gf0pR4_bv-o 48:02 | Surcharge : demander à déplacer le travail de faible valeur pour faire place au plus utile
+Dites que vous êtes productif mais à pleine capacité, et proposez quoi sortir de votre assiette : abandonner, automatiser ou confier à plus junior (ce qui est routinier pour l'un est neuf pour l'autre, et certains adorent la maintenance). Présentez-le comme gagnant-gagnant et apportez vos idées : gérer priorités et capacité est le cœur du métier du manager. S'il répond que vous avez encore le dimanche matin, c'est une information sur son caractère.
+#644 | Ethan Evans | opinion | Gf0pR4_bv-o 51:25 | Si vous ne dites jamais non, le manager ne sait pas que vous êtes à bout
+On enseigne aux managers de donner le travail à la personne occupée, car elle est efficace. Le travail possible est infini : tant que vous dites oui, il suppose que vous avez du temps ou de la marge. Il sous-estime aussi la difficulté, n'étant pas dans les détails (« tu peux pas juste ajouter une colonne ? »).
+#647 | Ethan Evans | opinion | Gf0pR4_bv-o 54:44 | Beaucoup de travail est perdu : oser arrêter les choses sans valeur
+Peu de gens se souviennent de ce qu'ils faisaient mardi dernier matin. Des rapports continuent d'être produits pour un directeur parti depuis trois ans, et les grandes entreprises savent très mal tuer un projet : Ethan a essayé d'en arrêter un, un projet zombie que même son équipe ne voulait plus. C'est un levier pour alléger sa charge.
+#741 | Steve Huynh | anecdote | HjJQ3qIGXjI 1:40 | Sa première mission floue : quatre semaines de paralysie par l'analyse
+Chargé sans autre précision d'une stratégie pour réduire les contacts au service client, il a accumulé notes et données pendant des semaines en attendant que la clarté vienne. En semaine 4, il n'avait qu'un « je rassemble les besoins » à dire à son manager, visiblement déçu.
+#742 | Steve Huynh | methode | HjJQ3qIGXjI 2:48 | Face à l'ambiguïté, définir d'abord quel type de chose apporterait la clarté
+Au lieu d'attendre, demandez-vous ce qui trancherait et travaillez à rebours : métrique, question qui cadre le problème, frontières, principes, critères de succès ou définition de fini, contraintes, exemples, décideurs, priorités et compromis. Dans son cas : une métrique cible et des principes directeurs.
+#743 | Steve Huynh | exemple | HjJQ3qIGXjI 3:23 | Transformer une demande floue en question, périmètre ou principes
+« Améliorer la rétention » devient « où perdons-nous les utilisateurs ? », ce qui mène à instrumenter les métriques. « Moderniser le système » devient gérer les devises internationales au paiement sans toucher à l'inventaire. « Rendre le produit plus convivial » devient : mobile d'abord, moins de clics, jamais la sécurité sacrifiée. Les principes peuvent naître d'un document, d'une réunion ou d'un atelier avec les leaders.
+#744 | Steve Huynh | methode | HjJQ3qIGXjI 7:50 | Inverser le problème : lister ce qui garantirait l'échec puis faire l'opposé
+Incapable de choisir parmi des métriques, il a écarté celles qui ne réduiraient pas les contacts (temps de traitement, productivité des agents, satisfaction après contact). Cela a montré qu'il fallait mesurer la prévention : contacts par commande, clients n'ayant jamais contacté, délai avant premier contact, taux de libre-service, causes racines éliminées.
+#745 | Steve Huynh | methode | HjJQ3qIGXjI 10:38 | Inversion récursive jusqu'à obtenir des tâches que l'on sait faire
+Appliquez l'inversion aux sous-problèmes. Pour réduire les contacts par commande, l'échec assuré serait de ne pas analyser les motifs, décider sur des suppositions, viser les cas marginaux et ne rien mesurer ; l'inverse donne la catégorisation, les données, les gros volumes, le parcours client, les causes racines et la mesure. On recommence sur chaque point flou.
+#746 | Steve Huynh | methode | HjJQ3qIGXjI 11:47 | Poser un maximum de questions qui découpent l'espace, comme au jeu des 20 questions
+Cherchez des questions qui éliminent beaucoup d'options quelle que soit la réponse. Celles auxquelles vous pouvez répondre font avancer ; celles restées sans réponse tracent la frontière de vos connaissances (par exemple le taux de contact des concurrents, qu'il fallait remplacer par ses propres références).
+#747 | Steve Huynh | exemple | HjJQ3qIGXjI 13:26 | Vingt questions dans un tableur ont donné quatre principes de stratégie
+Exemples : 65 % des clients ne recontactaient pas après la première résolution ; les articles chers avaient 3 fois plus de contacts ; prévenir un contact donnait 20 % de satisfaction en plus. Présentées en réunion, questions et réponses ont abouti à : prévention avant vitesse, libre-service pour le simple et humain pour le complexe, proactif avant réactif, corriger la cause racine une fois.
+#782 | Steve Huynh | methode | KbwH0bbppeI 0:00 | Trois remèdes selon qu'on est démotivé, bloqué ou débordé
+Démotivé : aller dans un endroit sans distraction, couper les notifications et s'engager sur 5 minutes, qu'on dépasse presque toujours. Bloqué : écrire le problème en détail, trouver trois solutions, les essayer, puis demander de l'aide en montrant ce qu'on a fait. Débordé : lister les grandes étapes et les découper jusqu'à ce que chaque tâche tienne en une séance, puis cocher.
+#840 | Steve Huynh | conseil | LLUldqkvS6g 9:30 | Choisir des outils qui aident à faire le travail plutôt qu'à le gérer
+En quittant Amazon, un gestionnaire de projet traditionnel l'a ralenti en configuration et en explications à l'équipe. Il est passé à Linear, sponsor du podcast, installé en 15 minutes (passage publicitaire).
+#941 | Peter Yang | methode | OE4lIN235EQ 2:07 | Trier courriels et agenda par une liste numérotée générée deux fois par jour
+Chaque matin à 7 h et chaque après-midi à 16 h, l'IA parcourt toutes les boîtes et renvoie une liste numérotée des actions à faire. Pour ce qui demande réponse, il lui fait rédiger un brouillon, le retouche puis demande l'envoi ; les instructions peuvent être dictées à la voix. Il gère ainsi la totalité de sa boîte et de son agenda, sans chercher les courriels ni rédiger à la main.
+#942 | Peter Yang | methode | OE4lIN235EQ 3:44 | Faire relancer automatiquement les courriels restés sans réponse
+En plus des nouveaux messages, l'agent doit relire les courriels envoyés, par exemple quand on cherche à réserver un invité. Si la personne ne répond pas au bout de 5 jours, il rappelle de relancer ou relance lui-même.
+#949 | Peter Yang | exemple | OE4lIN235EQ 12:25 | Des routines planifiées qui livrent leurs résultats par courriel
+Peter a une routine quotidienne de chef de cabinet, une mensuelle de conseiller qui passe en revue ses indicateurs d'affaires, et des hebdomadaires pour la recherche YouTube, le suivi du sport et les activités du week-end avec ses enfants. Il se fait tout envoyer par courriel, car il consulte déjà ses courriels chaque matin et pas tous ses agents.
+#953 | Peter Yang | conseil | OE4lIN235EQ 17:14 | Un document canonique aide à dire non
+Un créateur vit une tension permanente entre gagner plus et protéger son temps. Peter a du mal à refuser et saute sur les nouveautés brillantes ; un document de référence consulté à chaque décision le tient responsable de ses propres priorités.
+#955 | Peter Yang | methode | OE4lIN235EQ 18:52 | Revoir son plan personnel chaque mois
+Son agent lui envoie chaque mois une mise à jour sur son plan à partir de ses courriels et tableurs, avec un journal des changements. Il en discute puis fait mettre le document à jour, ce qui le garde actuel.
+#960 | Incertain | exemple | OE4lIN235EQ 22:06 | Le travail que soi seul peut faire est celui qui glisse
+Diagnostic de l'agent sur Steve : son agenda est plein de réunions, points et coaching avec presque aucun temps pour produire, donc la création passe en soirée et les réponses traînent. Quand il est pris, ses messages se réduisent à un mot, envoyés en lot tard ; l'équipe prend cela pour un feu vert et il approuve parfois des choses plus audacieuses qu'à tête reposée.
+#961 | Incertain | methode | OE4lIN235EQ 23:46 | Six règles pour sortir du rôle de goulot
+Plan lu par Steve : bloquer d'abord le temps de création ; vider chaque jour la file d'attente, 20 minutes chaque matin avant les réunions pour ceux qui attendent ; règle « un qui entre, un qui sort » avant d'accepter du nouveau ; déléguer des décisions avec des garde-fous ; ralentir sur les paris audacieux ; et à chaque « désolé du retard », changer une chose pour que ce retard ne se reproduise pas.
+#970 | Peter Yang | methode | OE4lIN235EQ 39:35 | Faire filtrer les messages privés non lus
+Peter fait lire tous ses messages privés non lus à son agent pour repérer, au milieu du spam, les rares personnes à qui il veut parler.
+#977 | Peter Yang | conseil | OE4lIN235EQ 46:35 | Choisir un outil et s'y tenir
+Grok bot, Claude, ChatGPT et Gemini sont tous assez bons. Pour simplement faire le travail, inutile d'être toujours à la pointe, et changer d'outil demande beaucoup d'efforts.
+#978 | Peter Yang | conseil | OE4lIN235EQ 46:35 | Faire peu de choses, et les faire très bien
+Même quand l'IA libère du temps, Peter se force à se concentrer sur peu : sa chaîne YouTube et sa lettre. Il pense que les bons résultats viennent de là, avec ou sans IA.
+#988 | Steve Huynh | methode | Ocr0bdB1d9M 1:04 | Ne faire que le travail qui apparaîtra dans l'évaluation de performance
+En 2022, principal chez Amazon avec YouTube qui décollait, Steve manquait d'heures. Règle unique : ne faire que ce qui figurera dans son évaluation de fin d'année. Cela s'est révélé une petite part, mais critique, du travail ; la quantité d'heures n'intéresse personne à l'évaluation.
+#989 | Steve Huynh | exemple | Ocr0bdB1d9M 1:37 | Refuser une réunion « obligatoire » en proposant un arbitrage avec le VP
+Quand on lui disait qu'il devait absolument venir, il répondait qu'on pouvait parler de ses priorités avec son VP pour décider si c'était la chose la plus importante. On lui répondait alors qu'il était finalement facultatif. Ancien « people pleaser », il a trouvé ça inconfortable, puis a eu la meilleure note de performance cette année-là et toutes les suivantes.
+#990 | Steve Huynh | chiffre | Ocr0bdB1d9M 2:09 | Se disperser coûte bien plus qu'une part égale d'impact
+Selon son expérience, avec deux projets on obtient environ 20 % de l'impact de chacun (pas 50 %), avec trois environ 8 %, et avec dix l'impact est quasi nul. Deux projets de 2 semaines menés à la suite livrent le premier en 2 semaines ; en parallèle, les deux arrivent au bout d'un mois au mieux, à cause des changements de contexte.
+#991 | Steve Huynh | methode | Ocr0bdB1d9M 3:15 | Pour chaque tâche : « est-ce que ça figurera dans mon évaluation ? »
+Passez en revue tout ce que vous avez à faire : la plupart n'y figurera pas. Choisissez l'unique projet qui y sera et que vous pouvez faire avancer nettement ce mois-ci, et travaillez dessus en premier, pas en plus du reste. Personne ne se souvient des petites choses de l'année.
+#992 | Steve Huynh | methode | Ocr0bdB1d9M 3:48 | Face à une demande urgente, la confronter aux priorités convenues avec le manager
+Refusez d'abord les réunions facultatives. Alignez-vous avec votre manager sur vos principales priorités ; si quelqu'un arrive avec une demande hors plan, demandez-lui de s'asseoir avec vous et le manager pour voir si elle les dépasse, et reprioriser au besoin.
+#993 | Steve Huynh | methode | Ocr0bdB1d9M 4:21 | Bloquer 60 à 90 minutes par jour : travailler ou ne rien faire
+Sans e-mail ni Slack, avec un minuteur. Deux options seulement : faire le travail ou rester à regarder le mur ; l'ennui rend vite attirante la tâche évitée. Selon son expérience, un bloc par jour suffit pour le top 10 % et une note « exceeds expectations », deux blocs pour le top 1 %, car tout le monde est distrait.
+#1023 | Steve Huynh | anecdote | Q9yTbdsL1aI 7:18 | Le piège de la submersion : chaque « oui » paraît raisonnable isolément
+Après Amazon, il travaillait 6 à 7 jours sur 7, plus qu'en tant que Principal Engineer : podcasts, collaborations, consulting, livre, coaching. La peur que les opportunités s'arrêtent empêche de refuser, et l'on touche à tout sans rien finir.
+#1024 | Steve Huynh | methode | Q9yTbdsL1aI 7:52 | Le succès séquentiel : une grande initiative à la fois
+Pour 2025 : une seule initiative majeure à la fois, aucun travail le week-end, et toute opportunité qui n'est pas un « oui évident » aligné sur la mission est refusée d'office.
+#1025 | Steve Huynh | methode | Q9yTbdsL1aI 8:25 | Lister tout ce qu'on jongle et identifier l'élément difficile qu'on repousse
+Écrire tout ce qu'on a en cours, puis distinguer honnêtement l'important de ce qui semble seulement urgent. Ce qui débloque le niveau suivant est probablement la tâche la plus dure, celle qu'on remet faute de temps.
+#1026 | Steve Huynh | question | Q9yTbdsL1aI 8:58 | Pour faire de la place à cette opportunité, qu'allez-vous arrêter ?
+Question à se poser devant toute nouvelle demande, au lieu de « est-ce que je peux le faire ? ». Elle révèle le coût réel : dire oui à tout revient à ne faire que « à peu près » le reste.
+#1027 | Steve Huynh | methode | Q9yTbdsL1aI 10:05 | Les mécanismes plutôt que les bonnes intentions : construire des systèmes
+Principe d'Amazon qu'il répétait à ses équipes et avait oublié : on ne compense pas un mauvais système par plus d'heures. Choisir un processus pénible, le cartographier, trouver ce qui se met en modèle ou s'automatise, tester, affiner, puis passer au suivant.
+#1028 | Steve Huynh | conseil | Q9yTbdsL1aI 11:44 | Le travail le moins urgent (systèmes, modèles, processus) est souvent le plus important
+Améliorer de 10 % voire 100 % des tâches répétées a un effet cumulé à long terme. Il donne l'image d'un grand cuisinier à la cuisine chaotique qui s'épuise à chaque plat.
+#1034 | Steve Huynh | opinion | Q9yTbdsL1aI 19:31 | L'esprit est un jardin, pas une usine : redéfinir la productivité
+Lire, c'est de la recherche ; marcher, c'est digérer ; une sieste peut débloquer un problème. On ne force pas les idées à la demande, on crée les conditions : temps, espace, repos.
+#1086 | Steve Huynh | methode | R4ZhSoZwiyk 4:56 | Avant de commencer, définir la métrique et la façon de mesurer, et inclure la mesure dans l'estimation.
+Si la métrique n'est pas significative ou très difficile à mesurer, hésiter à faire le travail. Si mesurer l'avant et l'après coûte un peu plus, cela en vaut la peine : l'intégrer à ses estimations.
+#1167 | Steve Huynh | conseil | RhGbvprFzGw 1:05:20 | Quand on est bloqué, ne pas prendre un deuxième projet
+Si le projet 1 attend une réponse jusqu'à mardi, résister à l'envie de prendre le projet 2 : mardi arrive et on est responsable des deux. Garder une marge personnelle pour ne pas se surcharger.
+#1168 | David Markley | opinion | RhGbvprFzGw 1:06:57 | La marge donne une équipe plus saine et plus régulière
+Image des trains : la Suisse prévoit de la marge et les correspondances tiennent, l'Allemagne non et un retard en entraîne d'autres. Ne pas tirer la dernière goutte d'énergie d'une équipe permet de livrer de façon constante.
+#1211 | Michael Novati | methode | S9ioPP-n-iI 3:54 | Ne sauter une réunion que si l'on fait quelque chose de bien plus utile, et se faire représenter
+Rater des réunions n'est défendable que pour une raison liée aux valeurs et à l'impact, pas par confort personnel. Avant la réunion, Novati donnait au PM ses avancées et son inquiétude (par exemple sur le projet de deux ingénieurs), et le PM le représentait, parfois mieux que lui. Il sortait de la réunion, pas du processus de décision. Il ne recommande pas de fuir la politique comme stratégie générale.
+#1269 | Steve Huynh | exemple | TRgJT5gHXxo 2:10 | Le plan héroïque de 5 h à minuit s'effondre en trois jours.
+Se lever à 5 h, travailler au projet de 7 h à 9 h, à nouveau après le travail jusqu'à tard, cinq jours par semaine plus le week-end : il a souvent essayé une version de ce plan et il ne tient pas. Un vrai projet secondaire est substantiel et avance petit à petit, il faut donc le penser autrement.
+#1270 | Steve Huynh | methode | TRgJT5gHXxo 3:16 | S pour stratégie : se demander ce qui doit être vrai pour réussir, pas seulement quoi faire.
+La tactique, c'est faire des choses ; la stratégie, c'est penser à la façon de les faire. Une liste de tâches ou la volonté ne suffisent pas. S'imaginer le projet réussi et se demander quelle répartition d'effort entre aujourd'hui et ce moment aurait garanti le succès.
+#1271 | Steve Huynh | methode | TRgJT5gHXxo 4:23 | Répartir l'effort à peu près en tiers : vie personnelle, travail, projet, en prenant sur le travail.
+La plupart sont à environ 80 % travail et 20 % personnel. Sacrifier le temps personnel mène à l'épuisement, donc l'effort du projet doit venir du travail, avec des limites claires. Les pourcentages exacts peuvent varier. Il s'agit d'effort et non d'heures, et pas de faire semblant de travailler.
+#1274 | Steve Huynh | methode | TRgJT5gHXxo 9:19 | D : donner au projet ses une à deux meilleures heures de la journée, ses « heures caviar ».
+On n'a qu'une à deux heures de concentration maximale par jour, le matin pour les uns, le soir pour les autres. Les réserver au projet, sans distractions. Salarié avec des horaires flexibles et des débordements le soir, on ne doit pas culpabiliser si ces heures tombent en journée de travail, en compensant ailleurs. La qualité compte plus que la quantité.
+#1275 | Steve Huynh | anecdote | TRgJT5gHXxo 10:26 | En visant le minimum pour une évaluation correcte, il a obtenu la meilleure note trois ans de suite.
+S'appuyant sur la loi de Parkinson (le travail s'étale sur le temps disponible), il a refusé les réunions inutiles, en quittait quand il n'y servait à rien, se concentrait sur une ou deux choses et disait souvent non. Son chef et ses collègues en ont été plus satisfaits.
+#1276 | Steve Huynh | conseil | TRgJT5gHXxo 11:33 | E pour efficacité : chercher le moindre effort qui donne un résultat raisonnable au travail.
+Beaucoup de choses au travail sont facultatives et ne pèsent pas sur l'évaluation. Le travailleur du savoir consulte ses e-mails toutes les 6 minutes en moyenne. Il ne prône pas de devenir un robot, mais de supprimer ce qui dilue.
+#1284 | Steve Huynh | conseil | UAzQZdttdsA 6:34 | Alterner apprendre et oublier, et stocker l'essentiel hors de sa tête
+L'esprit sert à avoir des idées, pas à les retenir (formule de David Allen). Créer, relier, décider de la suite demande une tête désencombrée. Mets l'information critique dans un endroit où la retrouver et laisse partir ce qui se réapprend vite.
+#1285 | Steve Huynh | methode | UAzQZdttdsA 8:13 | Objectifs annuels, trimestriels et plans hebdomadaires dans un même modèle
+Il suit ses objectifs de l'année et du trimestre et sa planification hebdomadaire avec un seul modèle : portée, statut, dates de début et de fin. Chaque plan hebdomadaire contient des plans liés, une réflexion, une intention, un engagement et les objectifs avec leur avancement. Les anciens plans servent à alimenter le brag document.
+#1287 | Steve Huynh | methode | UAzQZdttdsA 12:02 | Couper les notifications par blocs et noter ce qui surgit sur papier
+Avant un bloc de travail, fixer quand on consultera e-mail, Slack et téléphone : par exemple couper les notifications de 8 h 15 à 9 h 45. Ce qui passe par la tête s'écrit sur un bloc-notes, pour ne pas s'exposer au téléphone ou à la messagerie. Les notifications arrivent au hasard, brisent l'attention, gênent la mémoire, augmentent le stress et entraînent à vérifier sans cesse.
+#1289 | Peter Yang (nom déduit) | conseil | UEsdgVOT76k 0:00 (extrait de OE4lIN235EQ) | Ne pas courir après chaque nouveau modèle
+Le meilleur modèle change d'une semaine à l'autre et changer sans cesse coûte beaucoup de temps. Construire plutôt son propre système de compétences (skills), de prompts et de documents de contexte et de mémoire, transportable d'un outil à l'autre.
+#1369 | Steve Huynh | conseil | XL-Tge8a2eg 9:20 | Acceptez le temps mort plutôt que d'ajouter un projet
+En attendant une dépendance, ne démarrez pas un second projet : la concentration suit une loi de puissance, deux projets vous rendent peut-être 15 % efficace sur chacun, pire à trois. Anticipez plutôt le travail du projet principal, même flou ou jetable.
+#1406 | Sundas Khalid | methode | XvtuW0UN4aA 11:40 | Tout mener de front : systèmes, sous-traitance et entourage
+Ses trois leviers : un conjoint qui soutient et cuisine ; la sous-traitance du ménage, du jardin et de tout ce qui peut l'être pour acheter du temps avec de l'argent ; des systèmes comme cuisiner une fois par semaine pour toute la semaine. Venant d'un milieu modeste axé sur l'épargne, comprendre qu'on peut payer pour gagner du temps a été un déclic.
+#1423 | Sundas Khalid | exemple | XvtuW0UN4aA 36:11 | Confier à l'IA le travail ingrat pour garder du temps d'analyse
+Elle utilise les outils IA internes de Google pour rédiger des documents, créer des présentations, résumer des réunions et écrire des courriels. Le temps gagné va à l'analyse et à la résolution de problèmes que l'IA ne sait pas faire.
+#1452 | Steve Huynh | methode | _LsreBQ4NF8 2:14 | Au moins une heure de concentration ininterrompue par jour
+Téléphone à l'autre bout de la pièce, notifications coupées : une heure minimum, deux de préférence, quatre si possible. Ne pas compenser par des nuits blanches, qui abîment les relations et mènent au burnout.
+#1511 | Muhan | anecdote | _aUO6n-m4pM 21:56 | Muhan contre les distractions : bloqueurs, lecture, méditation
+Interrompu par Reddit, YouTube et les messages, il finissait son travail de 19 h à 22 h et frôlait le burnout. Il a appliqué de petits changements, surtout inspirés d'Atomic Habits : bloqueurs sur téléphone et ordinateur (une application qui fait payer environ deux dollars pour ouvrir Reddit), un complément alimentaire et la méditation.
+#1543 | Ethan Evans | opinion | aTshQwxKk4Q 10:10 | Les longues heures font une grosse différence face à des pairs aussi bons
+À 40 heures contre 60, celui qui fait 40 doit être environ 50 % plus efficace. Un ancien principal pourrait surpasser des gens avec 20 ans de moins, mais parmi des pairs tous bons, ce n'est pas réaliste. Ethan hésite à dire que c'est la seule voie, mais juge que les heures comptent.
+#1544 | Ethan Evans | methode | aTshQwxKk4Q 11:49 | Chercher l'état de flow
+En travail très concentré, on coupe les stimuli extérieurs, on perd la notion du temps et la productivité augmente de façon non linéaire. L'intérêt principal est qu'on ne ressent plus les heures. Ethan, qui n'a plus besoin de travailler après Amazon, continue pour ce plaisir et serait moins heureux sans.
+#1598 | Steve Huynh | opinion | c3pzcV9yi24 0:36 | Gérer son temps, c'est surtout savoir ce qui compte et ce qu'il ne faut pas faire
+Image de Steve : renvoyé au lycée, la gestion du temps ne serait pas un problème, car on saurait quoi faire et quoi ignorer. Rétrogradé en L4 (développeur junior), il pense qu'il travaillerait environ 10 heures par semaine et serait promu au cycle suivant, grâce à ce discernement et non à son code. Il précise être alors principal engineer L7 chez Amazon, marié, avec un jeune enfant, deux chiens et une chaîne YouTube.
+#1599 | Steve Huynh | methode | c3pzcV9yi24 1:10 | Se concentrer 2 à 4 heures par jour sur sa priorité numéro un
+Première étape de sa méthode en trois temps : chaque jour, 2 à 4 heures de concentration totale sur la chose la plus prioritaire suffisent pour rester très performant. Les réalisations marquantes viennent de gros chantiers grignotés longtemps : un mijotage lent plutôt qu'un gros effort de dernière minute avant l'échéance, qui mène à l'épuisement. Les choses qui te distinguent ne se font pas en une fois.
+#1600 | Steve Huynh | methode | c3pzcV9yi24 1:42 | Protéger un créneau sans distraction, par exemple tôt le matin
+Commencer à 8 h donne deux à trois heures libres garanties, avant que les autres ingénieurs soient actifs. Mettre le téléphone dans une autre pièce et bloquer Reddit, Twitter, Instagram pendant ce temps. Le créneau n'est pas forcément le matin, et des pauses café ou grignotage sont permises tant qu'on évite le changement de contexte.
+#1601 | Steve Huynh | methode | c3pzcV9yi24 2:16 | Éviter les changements de contexte et accepter de s'ennuyer
+Il faut 15 à 30 minutes pour revenir là où on en était. Il appelle changement de contexte tout ce qui peut toucher tes émotions : e-mail, Reddit, Instagram. Contre la procrastination, reste dans la pièce : si le seul choix est entre s'ennuyer et faire la chose importante, tu finiras par la faire ; l'ennui pendant le travail profond est normal.
+#1602 | Steve Huynh | conseil | c3pzcV9yi24 3:22 | Une seule chose à la fois : on ne peut pas tout faire
+Deux choses ne peuvent pas être également prioritaires. À l'objection « j'ai 10 choses obligatoires », il répond qu'il y en a en réalité mille derrière, donc il faut accepter de ne pas tout faire, et que mener 10 priorités de front les fait toutes très mal. Il cite le médaillé Fields June Huh, qui ne fait qu'une chose par jour, qu'il s'agisse de maths ou d'organiser une activité pour ses enfants.
+#1603 | Steve Huynh | methode | c3pzcV9yi24 3:54 | Si les priorités se concurrencent, attribuer un jour à chacune
+Pas besoin d'un système compliqué : par exemple un jour pour finir une API et l'envoyer en revue de code, mardi pour intégrer les retours, mercredi pour la recherche d'un document à venir. À l'inverse, envoyer lundi une revue incomplète, puis commencer des recherches entre deux réunions, fait qu'on en est au même point le vendredi.
+#1604 | Steve Huynh | methode | c3pzcV9yi24 5:00 | Ne plus aller aux réunions pendant une semaine pour voir lesquelles comptent
+Pendant une semaine, par défaut ne pas aller aux réunions (sauf les tiennes ou celles que tu veux vraiment). Si personne ne te réclame, continue la semaine suivante ; si on te dit qu'on avait besoin de toi, excuse-toi et viens la fois d'après. Cela lui a fait gagner beaucoup de temps et a appris aux autres à venir le voir quand ils ont vraiment besoin de lui. Son équipe s'est très bien débrouillée pendant ses six semaines de congé paternité.
+#1605 | Steve Huynh | conseil | c3pzcV9yi24 5:34 | Une fois du temps libéré, ne pas le remplir : dire non
+Accepter une nouvelle réunion parce qu'on a désormais de la place, c'est le comportement qui a créé la surcharge. Il faut apprendre à dire non, parce que dire oui revient à dire non aux choses vraiment importantes.
+#1631 | Steve Huynh | methode | cvhgWgHVJ58 6:37 | Préparer one-on-ones, demandes de feedback et bilan de compétences
+Chaque vendredi, résumer la semaine dans un journal ; avant un one-on-one, préparer victoires récentes, blocages et sujets ; rédiger des demandes de feedback précises sur le travail commun ; analyser le brag book pour voir compétences récurrentes et lacunes.
+#1669 | Christophe Bisciglia | anecdote | efC1_kSIGhA 3:21 | Traiter ses courriels dans la navette
+La navette Google lui permettait de finir tous ses courriels avant d'arriver et d'avoir une journée productive.
+#1754 | Chris Brown | conseil | frqiUkjxAOE 49:21 | Le temps ne se rachète pas : choisir où mettre son temps et son énergie
+Quelle que soit la fortune, chacun meurt au même rythme. Chris est donc beaucoup plus attentif à son temps et à son énergie, y compris dans les relations. Il y a cinq ans il disait oui à des choses en se croyant doté de temps et d'énergie infinis.
+#1853 | Steve Huynh | opinion | gZv6QSUZNQg 0:00 | Les meilleurs ingénieurs cherchent à être bloqués le plus tôt possible
+La plupart du temps d'un projet, on attend : accès, approbations, réponses, ou on découvre trop tard que le besoin n'était pas clair. Les « 10x » que Steve a vus chez Amazon n'ont pas forcément travaillé plus d'heures ; ils suppriment presque toute cette attente en se cognant tôt aux obstacles.
+#1854 | Steve Huynh | exemple | gZv6QSUZNQg 1:38 | Tester la connexion dès le premier jour au lieu d'organiser des réunions
+Pour accéder à la base d'une autre équipe, le réflexe est une réunion avec la sécurité, des jours d'attente et des actions à faire, sans savoir si ça marche. Mieux : dès le jour 1, un script qui tente la connexion sur le port 443. S'il réussit, on évite les réunions ; s'il échoue, on a le journal d'erreur et un moyen de vérifier l'accès. Lui-même a perdu deux semaines sur un pare-feu non mis à jour puis un mauvais schéma.
+#1855 | Steve Huynh | methode | gZv6QSUZNQg 2:12 | La preuve d'échec : pas de « bloqué » sans message d'erreur
+Un blocage théorique est anticipé ; un vrai blocage est quand le système vous empêche physiquement d'avancer. Avant de vous déclarer bloqué, essayez de vous connecter et capturez l'écran d'accès refusé. Pour une décision, écrivez que vous allez procéder sauf objection motivée maintenant.
+#1857 | Steve Huynh | conseil | gZv6QSUZNQg 4:24 | Attendre la certitude est la forme de recherche la plus chère
+Les messages d'erreur sont gratuits, la spéculation coûte des semaines. Si les exigences risquent de changer, construisez ce que vous comprenez maintenant pour forcer la conversation : au pire vous apprenez quelque chose, au mieux c'est déjà fait.
+#1860 | Steve Huynh | conseil | gZv6QSUZNQg 6:38 | Attaquer d'abord la partie qu'on comprend le moins
+On repousse l'inconnu et on travaille sur ce qu'on maîtrise, alors que plus tard est le moment le plus cher pour apprendre : la confusion du jour 1 laisse du temps, celle du jour 90 coûte l'échéance, les nuits et les week-ends.
+#1868 | Steve Huynh | methode | gd_q_evF6QI 3:50 | Il n'y a qu'un seul goulot d'étranglement : traiter celui qui est devant soi
+Le goulot est ce qui retient tout le reste, comme l'accident dans un embouteillage. Les gens anticipent les goulots secondaires et tertiaires au lieu de traiter l'actuel.
+#1928 | Arjay McCandless | conseil | hOYzvUQKq8s 27:09 | Mener dix sessions d'agents en parallèle coûte cher mentalement
+Alterner entre cinq ou six projets (vidéo, app de mariage, reel) est désormais possible mais oblige à se rappeler où chacun en est, ce qui épuise bien plus vite qu'un seul problème de débogage. Il évite plusieurs terminaux sur un même projet, et recommande plutôt des chantiers sans rapport : comme chez Amazon avec trois tickets indépendants, on bascule quand l'un est bloqué.
+#1929 | Arjay McCandless | methode | hOYzvUQKq8s 28:16 | Avoir plusieurs chantiers sans rapport pour basculer quand l'un bloque
+Chez Amazon, il aimait avoir trois tickets indépendants : une revue de code ou un chef de produit vous bloque, on passe à un autre. Les agents amplifient ce mode de travail ; un hook leur fait rendre la main quand une longue tâche sur machine virtuelle se termine.
+#2018 | Steve Huynh | anecdote | hmxrOkhUWZ4 0:00 | Steve cumule poste de principal L7, chaîne YouTube, famille et loisirs
+À ce moment, il travaille à plein temps comme principal engineer dans la big tech, fait des vidéos, a une famille qui grandit et des loisirs (jeux, golf, sport, snowboard, photo). Il se dit accro à la productivité après avoir tout essayé : Pomodoro, deep work, habitudes, bullet journal, time blocking, inbox zero, GTD.
+#2019 | Steve Huynh | conseil | hmxrOkhUWZ4 1:38 | Juger la productivité sur ce qui est produit
+Quand on parle de productivité, il faut parler du résultat. Son premier usage de Notion est l'écriture, avec une base de données de ses vidéos et idées.
+#2020 | Steve Huynh | methode | hmxrOkhUWZ4 2:10 | Partir de modèles de page et les adapter à son flux
+Des modèles créent pages et bases avec une structure prédéfinie ; des milliers sont gratuits et on les modifie. Le sien pour les scripts vient d'Ali Abdaal et a été adapté.
+#2025 | Steve Huynh | opinion | hmxrOkhUWZ4 8:30 | Aucun système de productivité n'est définitif, car la vie est saisonnière
+Il a essayé la planification annuelle, puis hebdomadaire seule, puis des tâches priorisées ; son modèle actuel tient depuis six mois et il pourra l'abandonner. Chez son employeur, le T4 est la période de rush, puis ça ralentit ; étudiants, enseignants ou candidats ont leurs propres cycles, et les objectifs doivent en tenir compte.
+#2026 | Steve Huynh | methode | hmxrOkhUWZ4 9:37 | Fixer des objectifs d'environ une saison ou un trimestre
+Un objectif faisable en une semaine est une tâche. Au-delà de six mois, le monde peut changer et mettre l'objectif en péril. Il vise donc une saison ou un trimestre.
+#2027 | Steve Huynh | methode | hmxrOkhUWZ4 10:46 | Objectifs SMART, en commençant par pertinence et délai
+Il juge la pertinence et le caractère borné dans le temps bien plus importants que le reste. Il commence par : pourquoi cet objectif compte-t-il, et l'atteindre serait-il un accomplissement ?
+#2028 | Steve Huynh | methode | hmxrOkhUWZ4 11:20 | Calibrer l'ambition entre une cible facile et une cible quasi impossible
+Pour le volume comme pour le délai, poser les deux bornes puis choisir le milieu. Exemple d'une chaîne YouTube : facile, 1 vidéo ; quasi impossible, 10 ; choix 5. Délai facile 6 mois, impossible 3 semaines, choix 3 mois. L'IA peut ensuite générer un rétroplanning.
+#2029 | Steve Huynh | methode | hmxrOkhUWZ4 13:35 | Plan hebdomadaire : bilan, intention, tâches et engagement
+Chaque semaine : réfléchir à la période passée, poser une intention, lister toutes les tâches et prendre un engagement. La page est épinglée pour y revenir vite. Pour une première semaine de chaîne : nom, bannière, chaîne vide publiée.
+#2031 | Steve Huynh | conseil | hmxrOkhUWZ4 15:46 | Le cerveau sert à avoir des idées, pas à les stocker
+Il enregistre les articles avec l'extension Notion dans une boîte de réception, ce qui permet de fermer les onglets, puis les classe par domaine (system design, golf, productivité). L'IA les résume pour décider lesquels lire en entier.
+#2047 | Steve Huynh | methode | i8xSpSwm-90 6:04 | Avant de choisir un chantier : « si je le résous parfaitement, qu'est-ce qui s'améliore pour le client ? »
+Poser la question pour choisir sur quoi travailler et privilégier les chantiers où la réponse est claire. Michael Novati ajoute qu'une très bonne solution au mauvais problème est pire que ne rien faire.
+#2056 | Incertain | exemple | iRij6nd1DgI 0:42 (extrait de AJq-bo9tSCs) | Faire le strict nécessaire pour être efficace
+Avec les mêmes 52 tâches, la personne les traitait en 45 minutes tandis que son collègue de bureau passait deux jours à rédiger des estimations détaillées pour chacune. Dans bien des cas, faire le minimum requis est essentiel à l'efficacité.
+#2057 | Steve Huynh | methode | iUXs1YWF_7U 0:40 | Vérifier son temps d'écran et ranger son téléphone
+Ouvrir « Temps d'écran » dans les réglages : 3 à 8 heures par jour, c'est un emploi à plein temps offert aux publicitaires. Il travaille sur ordinateur, ne fait pas défiler son téléphone en travaillant et ne travaille pas loin de son bureau. Il veut être présent pour voir ses enfants grandir, et dit qu'ainsi on trouve le temps pour ce qu'on veut faire.
+#2061 | Steve Huynh | methode | j8T2mDmrmBg 1:05 | Regrouper les petites tâches et les traiter en lots
+À quelqu'un qui fait une grosse chose par jour et délaisse emails, appels, formulaires et courses : les faire d'un coup. Éparpillés dans la journée, ils provoquent des changements de contexte qui nuisent au travail de concentration.
+#2062 | Steve Huynh | conseil | j8T2mDmrmBg 1:37 | Pendant une pause, ne rien faire qui change son état émotionnel
+Le Pomodoro convient, et les pauses aussi (s'étirer, café), mais pas d'emails, d'actualités, de Reddit ou Twitter : ce qui remue émotionnellement impose un nouveau changement de contexte. En flow, on peut dépasser les 25 minutes.
+#2065 | Steve Huynh | methode | j8T2mDmrmBg 4:57 | Relever emails, Slack et SMS à heures fixes
+Trois ou quatre créneaux par jour (par exemple 8 h, midi, 16 h) : très peu de choses sont urgentes, la plupart supportent 2 à 4 heures de délai. Même un rythme horaire régulier vaut mieux que des consultations au hasard.
+#2066 | Steve Huynh | opinion | j8T2mDmrmBg 5:31 | L'attention entière est la monnaie la plus précieuse : ne pas la « pêcher »
+Ouvrir ses mails ou Slack par ennui, c'est chercher sur quoi dépenser son attention au lieu de choisir intentionnellement ce qui compte.
+#2067 | Steve Huynh | conseil | j8T2mDmrmBg 6:36 | Deux à quatre heures de concentration sur une seule tâche suffisent à un fort impact
+Cela donne une productivité remarquable ; le reste (emails, Slack, obligations non différenciantes) est en plus. Il faut placer ce bloc le plus tôt possible.
+#2069 | Steve Huynh | conseil | j8T2mDmrmBg 8:48 | Donner les heures fraîches au projet qui fait promouvoir, avant les tâches de routine
+À quelqu'un que 3 à 4 heures de maintenance quotidienne épuisent : faire d'abord 2 à 4 heures de travail projet (celui qui a de l'impact, influence d'autres équipes et mène à la promotion) et reléguer la routine ensuite, quitte à se lever plus tôt.
+#2091 | Steve Huynh | methode | jvxvPGz0RA4 4:59 | Acheter pas cher jusqu'à la limite, puis le haut de gamme pour les outils quotidiens
+Sa règle : la version bon marché jusqu'à ce qu'elle casse, vous casse ou atteigne ses limites, puis la bonne. Il a gardé plus de dix ans un bureau-porte Amazon mal réglé et une chaise bas de gamme, avec problèmes de dos et de poignets. Vérifier chaise, hauteur d'écran, souris, casque et mémoire de l'ordinateur.
+#2096 | Steve Huynh | conseil | jvxvPGz0RA4 11:36 | Racheter son temps en déléguant les corvées
+Les corvées qu'on ne paie pas mangent les seules heures libres. Payer ménage, linge au poids, assistant virtuel ou nounou libère du temps pour se reposer ou faire avancer sa carrière, et met une saine pression pour bien l'employer. Commencer ce mois-ci par le plus gros bloc de corvées.
+#2245 | Steve Huynh | methode | mV-JSdeMSn0 9:29 | Divisez vos délais par deux
+Si vous estimez 4 semaines, donnez-vous 2 ; 8 heures, donnez-vous 4 (loi de Parkinson). Cela force à prioriser, à décider plus vite et à ne pas trop réfléchir, avec souvent un meilleur travail.
+#2283 | Gergely Orosz | opinion | o7Asyo9s2_M 42:13 | L'énergie pèse plus que le process ou l'outil pour livrer.
+Une idée reprise de Steve McConnell : avec de l'énergie, on finit les choses avec ou sans IA ; sans énergie, aucune méthode (Scrum, Kanban, Pomodoro) n'aide. Les gens d'OpenAI expliquent leur vitesse par les personnes et une électricité dans l'air.
+#2339 | Sundas Khalid (nom déduit) | methode | ojSA_KCf17A 0:00 (extrait de XvtuW0UN4aA) | Systèmes, délégation et entourage pour mener des activités à côté d'un emploi
+Trois leviers : des systèmes, l'externalisation et les proches. Son mari la soutient entièrement ; elle paie pour le ménage et le jardin : venant d'un milieu modeste axé sur l'épargne, elle a compris qu'acheter du temps avec de l'argent permet d'en faire beaucoup plus.
+#2340 | Sundas Khalid (nom déduit) | exemple | ojSA_KCf17A 0:45 (extrait de XvtuW0UN4aA) | Cuisine en lots et emploi du temps calé sur la garderie
+Ils cuisinent une fois par semaine pour toute la semaine. Étudiante à l'Université de Washington sans moyens pour une crèche, elle déposait son fils dans une garderie limitée à 2 heures, prenait le bus pour aller en cours et revenait avant la limite.
+#2345 | Anjali Viramgama | methode | p5-ldzaAa5E 6:08 | Choisir ce qui est prioritaire, couper le reste et déléguer ce qu'on n'aime pas
+Avec 40 heures par semaine au poste d'ingénieure, elle avance par phases (coaching, puis vidéos longues). Elle choisit la priorité et abandonne le reste ; elle délègue le montage qu'elle déteste, et garde le script et les idées qu'elle aime.
+#2351 | Anjali Viramgama | conseil | p5-ldzaAa5E 14:25 | Être occupé n'est pas être productif : dézoomer et viser les actions à fort impact
+Elle se retrouvait à travailler dur sans résultat. Elle prend du recul, se demande si elle travaille vraiment ou s'occupe, comprend ce qu'il faut réellement et se concentre sur ce qui compte.
+#2367 | Anjali Viramgama | methode | p5-ldzaAa5E 33:08 | Regrouper la création en lots et capter les idées dans une app de notes
+Les idées de la semaine vont dans ses notes. Le samedi (12 à 13 h de travail) elle scripte le matin puis enregistre tout d'un coup ; le dimanche 6 à 7 h. Les monteurs montent, programment et publient.
+#2386 | Kun Chen | anecdote | q3ca41YIZjc 11:33 | Finir vite ses tâches lui a libéré du temps pour explorer
+Fort d'environ dix ans de pratique avant son premier emploi, il terminait tout avant qu'on sache quoi lui donner ensuite. Il a utilisé ce temps pour regarder les problèmes des autres.
+#2388 | Kun Chen | anecdote | q3ca41YIZjc 14:18 | Rester tard seulement quand le problème est trop amusant
+Il lui arrivait de passer la nuit sur un problème en pensant le résoudre en 15 minutes, mais le plus souvent il partait à l'heure et continuait à coder chez lui sur autre chose.
+#2420 | Kun Chen | methode | q3ca41YIZjc 57:41 | Se concentrer à fond sur la quête principale
+Il fait peu de quêtes annexes : s'il se met à en explorer, c'est le signe que la quête principale ne l'intéresse plus. Quand elle l'intéresse, il y met chaque minute, puis passe à autre chose.
+#2750 | Steve Huynh | opinion | wc9gBBybgLw 0:00 | Appliquer le levier à sa carrière : plus de valeur pour moins d'effort
+Comme un programmeur fait travailler des machines pendant son sommeil, le levier consiste à tirer plus de résultat et de valeur de moins d'effort. L'appliquer à la carrière permet de l'amplifier.
+#2756 | Steve Huynh | anecdote | wc9gBBybgLw 4:57 | Les systèmes de suivi lourds sont abandonnés dès que le travail chauffe
+Steve a essayé journaux quotidiens, résumés hebdomadaires, archivage de courriels et grands plans annuels : rien n'a tenu, ses journaux s'arrêtaient vers le 1er février. Les réalisations n'arrivent pas à cadence fixe ; le brag document s'alimente à la demande.
+#2764 | Steve Huynh | conseil | wc9gBBybgLw 10:58 | Dire non dix fois plus que oui
+La plupart du travail est indifférencié et sans impact, mais on veut faire plaisir et personne n'apprend à refuser. Chaque oui vole du temps à ce qui compte. Ne s'applique qu'aux demandes réellement facultatives, même si l'obligatoire est parfois formulé en question.
+#2765 | Steve Huynh | methode | wc9gBBybgLw 10:58 | Les trois cas où dire oui
+Un : le bénéfice est disproportionné par rapport à l'effort, directement ou pour un objectif qu'on s'est fixé. Deux : c'est une grande faveur pour le demandeur, surtout s'il peut aider plus tard, ou quelqu'un en vraie difficulté (sans pouvoir sauver ceux qui le sont chaque semaine). Trois : on a de la marge et la demande est vraiment minime, en se méfiant de l'accumulation.
+#2767 | Steve Huynh | methode | wc9gBBybgLw 12:39 | Un test : pourrai-je l'ajouter à mon brag document ?
+Dire oui quand le travail pourrait y figurer. Coût des trois habitudes : une minute pour créer le document et environ 10 minutes par an pour le tenir, environ 2 h 30 par mois d'entretiens, et l'impact comme critère principal du oui.

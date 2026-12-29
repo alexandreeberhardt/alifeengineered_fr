@@ -1,0 +1,314 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Comprendre le marché et la manière dont les entreprises recrutent",
+   "fiches": [
+    {
+     "ids": [
+      214,
+      829
+     ],
+     "titre": "La baisse des embauches tech vient surtout de la macroéconomie, pas de l'IA",
+     "detail": "Selon Stefan Mai, la baisse des recrutements vient surtout de la fin de l'époque des taux zéro et des pics du Covid ; le marché s'est ensuite stabilisé à un nouveau normal, un nouveau niveau. L'IA n'aurait pas vraiment changé le volume global des embauches, mais elle a fortement changé la façon de recruter : candidatures et entretiens."
+    },
+    215,
+    {
+     "ids": [
+      1635,
+      2269
+     ],
+     "titre": "Pourquoi l'embauche de juniors est au plus bas depuis environ cinq ans",
+     "detail": "Selon Gergely Orosz, le marché junior est très dur depuis 2020. D'abord le télétravail du Covid : les entreprises ont cessé d'embaucher des juniors faute de savoir les former à distance. Ensuite les grands licenciements liés au sur-recrutement (Facebook a même annulé ses stages un ou deux ans). Enfin les décideurs retiennent les embauches parce qu'ils entendent que l'IA vaut un junior et préfèrent faire travailler les seniors avec elle. Résultat : environ cinq années de forte baisse continue."
+    },
+    {
+     "ids": [
+      2510,
+      1389,
+      1390
+     ],
+     "titre": "Les postes juniors deviennent difficiles à justifier face au coût et à l'IA",
+     "detail": "Un junior sorti d'école ne livre rien de vraiment utile ou précieux pendant au moins six mois : l'embaucher revient à financer un programme de formation qui coûte des dizaines de milliers de dollars, avec le risque qu'il parte après un an. Les employeurs se demandent si une IA ne ferait pas ce travail pour bien moins cher, et les entreprises avec lesquelles travaille l'invité ont de plus en plus de mal à justifier l'embauche. La question touche les développeurs comme les avocats, ingénieurs et comptables : tout le premier barreau des professions intellectuelles."
+    },
+    1637,
+    2511,
+    2518,
+    2509,
+    2526,
+    760,
+    2590
+   ]
+  },
+  {
+   "titre": "Se démarquer dans la masse des candidats",
+   "fiches": [
+    {
+     "ids": [
+      50,
+      377,
+      2234,
+      2235
+     ],
+     "titre": "Sortir du lot sur au moins une dimension qui compte",
+     "detail": "Aux yeux d'un recruteur, tous les candidats se ressemblent : diplôme d'informatique, Python, JavaScript, React, LeetCode, mêmes projets perso, passion affichée. Face à des centaines de candidatures identiques, recruteurs et hiring managers subissent la paralysie du choix et ne remarquent pas une différence de 5 %. Comme un M&M au milieu de bonbons Reese's Pieces, on remarque ce qui est différent, pas forcément meilleur. Il faut être un « outlier », nettement différent d'une façon précise, sur une seule dimension significative ; pas besoin d'être le meilleur partout."
+    },
+    {
+     "ids": [
+      51,
+      376
+     ],
+     "titre": "Tutoriels, nouvelles technologies et certificats ne différencient pas",
+     "detail": "Alice empile les applis to-do et météo, Bob apprend toujours plus de langages et de frameworks, Charlie collectionne les certificats standards (AWS, CompTIA) : aucun des trois ne trouvera plus vite que les autres. Des milliers de candidats ont les mêmes projets, la même liste et les mêmes certificats ; ils travaillent dur à être identiques, et un recruteur ne voit pas une différence de 5 %. La bonne question n'est pas quoi apprendre, mais comment être fondamentalement différent."
+    },
+    1901,
+    52,
+    54,
+    1907,
+    2687,
+    2705
+   ]
+  },
+  {
+   "titre": "Construire des projets et se créer de l'expérience",
+   "fiches": [
+    {
+     "ids": [
+      196,
+      1902,
+      1903
+     ],
+     "titre": "Montrer un impact, pas des compétences : résoudre la douleur de quelqu'un",
+     "detail": "Chatbots, todo-lists ou prédicteurs du Titanic issus de tutoriels sont du bruit pour un recruteur qui en a vu 500, et « je sais construire » ne distingue plus puisque l'IA construit. Il faut montrer un impact : la question est de qui on résout le problème, « quelle douleur puis-je soulager ? ». Cette semaine, contacter trois personnes du réseau (un ami en startup, une personne employée dans une petite entreprise, un ancien collègue), demander la partie la plus pénible et répétitive de leur travail, écouter, puis en faire son projet. On pourra alors écrire « réduit la saisie manuelle de 6 heures par semaine pour une agence immobilière » au lieu de « chatbot en Python et Flask »."
+    },
+    58,
+    {
+     "ids": [
+      762,
+      1910
+     ],
+     "titre": "Junior sans emploi : créer sa propre expérience au lieu d'attendre qu'on la donne",
+     "detail": "Contre le cercle « pas d'emploi sans expérience », fabriquer sa propre expérience est l'idéal : un ordinateur, quelques centaines de dollars et de la volonté suffisent, sans permission, investisseurs ni cofondateur. Avec le cloud, on lance un site ou une appli et on trouve des clients très vite, voire on monte une entreprise. L'écart entre du code généré par IA et un produit qu'un inconnu paie est l'opportunité. Autre façon d'occuper le temps : un diplôme complémentaire ou un bootcamp, si cela n'endette pas trop."
+    },
+    862,
+    917,
+    207,
+    2273,
+    2274,
+    2275,
+    229,
+    1668
+   ]
+  },
+  {
+   "titre": "Portes d'entrée : stages, école et postes adjacents",
+   "fiches": [
+    36,
+    {
+     "ids": [
+      1636,
+      2270
+     ],
+     "titre": "Voies d'entrée qui marchent encore : stages, réseau, université reconnue",
+     "detail": "Selon Gergely Orosz, les embauchés qu'on lui signale viennent d'universités très bien cotées ou ont des contacts et relations. Les grandes entreprises continuent de proposer des stages, même réduits, et ils restent une voie solide et une bonne porte d'entrée."
+    },
+    348,
+    {
+     "ids": [
+      211,
+      763,
+      2739
+     ],
+     "titre": "Sans réponse pour un poste de développeur, viser les rôles adjacents",
+     "detail": "Testeur, QA, SDET, ingénieur support (les propres débuts de Steve), chef de projet ou de programme, TPM, SRE, administration système, cybersécurité ou autre rôle lié au développement. Cela met un pied dans la porte : mieux vaut apprendre le cycle de développement dans une vraie entreprise et ajouter de l'expérience professionnelle qu'attendre le poste parfait. C'est une autre façon de frapper à plus de portes, et cela a marché pour lui."
+    },
+    {
+     "ids": [
+      168,
+      210
+     ],
+     "titre": "Steve est entré chez Amazon par un contrat de support, puis a obtenu des offres de développeur",
+     "detail": "Diplômé en 2005, Steve visait un poste de développeur en big tech et ne recevait pas de réponse. En 2006, un ami lui garantissait un entretien de support engineer : il a préféré ce détour à l'attente et accepté un contrat de support chez Amazon à 35 $ de l'heure, avec l'intention de devenir salarié et d'absorber le métier de développeur en apprenant le maximum depuis l'intérieur. Il a obtenu trois offres de développeur en interne en 18 mois. Il craignait de freiner sa carrière, mais le support l'a ensuite aidé à concevoir des systèmes à haute disponibilité. Conseil associé : si le poste visé ne répond pas, entrer par un rôle voisin (testeur, chef de projet ou de programme, TPM)."
+    },
+    1222
+   ]
+  },
+  {
+   "titre": "CV, profil en ligne et visibilité",
+   "fiches": [
+    2112,
+    2113,
+    2114,
+    197,
+    55,
+    1995,
+    2346
+   ]
+  },
+  {
+   "titre": "Réseau et recommandations",
+   "fiches": [
+    1904,
+    97,
+    2741,
+    1715,
+    335,
+    226,
+    1906,
+    2350,
+    1713
+   ]
+  },
+  {
+   "titre": "Cibler les entreprises et organiser sa recherche",
+   "fiches": [
+    {
+     "ids": [
+      224,
+      1804
+     ],
+     "titre": "Le recrutement est un appariement, pas un classement mondial",
+     "detail": "Selon Stefan Mai, les entreprises ne piochent pas dans une liste mondiale classée de candidats : inutile de chercher à en être le premier. Elles cherchent une correspondance et vérifient si vous êtes un bon match et si vous passerez le processus. L'effort doit donc porter sur la pertinence pour une entreprise précise. Les moyens les plus efficaces de se démarquer restent classiques : bâtir des relations et activer son réseau. Les candidats dont d'autres ingénieurs peuvent attester les compétences ne peinent pas."
+    },
+    227,
+    230,
+    228,
+    {
+     "ids": [
+      1712,
+      2100,
+      2101
+     ],
+     "titre": "Traiter la recherche d'emploi comme un mi-temps organisé",
+     "detail": "Chercher un emploi, surtout le premier, est ambigu et chaotique : on le combat par la structure et la discipline, sans vivre en moine. Bob envoie son CV en rafale à des centaines d'offres, parfois deux ou trois fois la même, et mélange vidéos et jeux. Alice commence à 8 h et finit à midi : tableur de suivi des candidatures, notes sur chaque entreprise, plusieurs versions de CV, journal des démarches réseau et des recommandations restées sans réponse, travail systématique des exercices de code (en suivant ceux faits et en apprenant les concepts derrière ceux qui la bloquent), apprentissage de compétences recherchées comme l'IA. Steve parierait sur Alice ; cela demande quelques heures sérieuses par jour. Il faut se tenir prêt pour la reprise du marché, dont personne ne connaît la date."
+    },
+    {
+     "ids": [
+      204,
+      785
+     ],
+     "titre": "Varier les approches au lieu d'envoyer des candidatures en masse",
+     "detail": "La persévérance, c'est frapper à 100 portes différentes. Steve avance que 60 % des gens trouvent leur emploi par le réseau : il faut donc y consacrer plus que 0 % du temps, et pas seulement par des demandes LinkedIn. Postuler sur les sites des entreprises plutôt que les seuls job boards, lister les entreprises d'un certain rayon, viser hors de sa zone ou en télétravail, retrouver le recruteur ou le hiring manager sur LinkedIn et lui envoyer des courriels personnalisés, relancer. Changer de méthode quand elle s'use, car répéter l'échec démoralise."
+    },
+    {
+     "ids": [
+      1261,
+      1392
+     ],
+     "titre": "L'entretien est un jeu de probabilités : mener plusieurs processus en parallèle",
+     "detail": "Comme au poker, on peut avoir la meilleure main et perdre ; bien décider à répétition paie. Steve a aligné quatre entretiens et reçu trois offres, ce qui lui a permis de choisir, et dit qu'il aurait dû en prévoir dix. Démarrer avec plusieurs entreprises en parallèle et ne s'attacher à aucune : un intervieweur inexpérimenté ou de mauvaise humeur, une question non préparée ou un poste déjà pris échappent à votre contrôle."
+    },
+    334,
+    333,
+    2348,
+    2349,
+    {
+     "ids": [
+      860,
+      2789,
+      2790
+     ],
+     "titre": "Si les candidatures en masse ne marchent pas, tenter ce qu'on n'a pas encore essayé",
+     "detail": "Selon NeetCode, après 1000 candidatures sans réponse, il est tentant d'appuyer toujours sur le même bouton. Chercher comment se montrer, par exemple aller à un événement où sont des recruteurs, et se demander pourquoi on ne l'a pas fait : souvent par inconfort et parce qu'on espérait la voie facile, réussir en spammant. Montrer ce qu'on sait faire, chercher sur les réseaux sur quoi les gens travaillent et proposer de résoudre leurs problèmes ; à défaut, construire en un mois quelque chose d'original et de vraiment impressionnant. Il n'y a plus de règles : si la méthode de candidature ne marche pas, en changer complètement. Il a lui-même cherché près d'un an en se limitant à postuler et à faire du LeetCode, ce qu'il déconseille."
+    },
+    861,
+    407
+   ]
+  },
+  {
+   "titre": "Préparer et enchaîner les entretiens",
+   "fiches": [
+    {
+     "ids": [
+      202,
+      2293
+     ],
+     "titre": "Préparer les entretiens en parallèle de la recherche, pas après",
+     "detail": "Obtenir des entretiens et les réussir sont deux phases nécessaires, et les occasions arrivent souvent en avalanche après une longue sécheresse. Répartir volontairement son temps entre les deux au lieu de les enchaîner. Si on obtient facilement des entretiens, se concentrer sur la préparation ; inversement, si on est déjà au point, se concentrer sur les candidatures."
+    },
+    {
+     "ids": [
+      203,
+      593
+     ],
+     "titre": "Être capable de passer un entretien avec une semaine de préavis",
+     "detail": "Test : si on vous rappelait demain, pourriez-vous passer l'entretien dans la semaine ? Sinon, répartir environ 80 % du temps en préparation et 20 % en recherche, sans cesser de chercher, puis inverser une fois prêt. Repousser un entretien est risqué : les entreprises veulent pourvoir vite, et on arrête de postuler pendant le bachotage. Maintenir le niveau coûte ensuite peu, comme un avion en croisière."
+    },
+    {
+     "ids": [
+      1262,
+      1393,
+      2209
+     ],
+     "titre": "S'entraîner d'abord sur les entreprises moins prioritaires et garder celles de ses rêves pour la fin",
+     "detail": "Classer les entreprises en paliers. La meilleure pratique est le vrai entretien : après cinq boucles sur site avec analyse et travail des faiblesses, on devient très bon. Commencer par les entreprises moins prioritaires, qui servent à réduire le trac et peuvent surprendre en bien ; sinon on obtient le poste tout en bas de sa liste. Avec une bonne préparation, on doit attendre au moins une offre dans le palier du haut."
+    },
+    2325,
+    2210,
+    728,
+    730,
+    1158
+   ]
+  },
+  {
+   "titre": "Encaisser les refus et rebondir",
+   "fiches": [
+    936,
+    {
+     "ids": [
+      89,
+      937,
+      2228
+     ],
+     "titre": "Après chaque échec, faire sa rétrospective, corriger la cause puis repostuler",
+     "detail": "Noter toutes les questions, ses réponses et les relances, reconstituer ce que cherchaient les intervieweurs, ce qu'on aurait pu mieux faire et pourquoi la barre n'a pas été atteinte. Si on croit avoir été parfait, demander un avis extérieur. Adapter la préparation : pour les trous en code ou en system design, on sait ce que demandent les entreprises (par exemple, si deux questions de code sur trois ont raté, faire un plan d'étude) ; si le comportemental a raté, retravailler les histoires, la diction, la confiance et le discours de vente. Faire des simulations pour vérifier que les trous sont comblés sans payer un gros refus. Puis réessayer, en repostulant au délai minimal (le demander au recruteur)."
+    },
+    88,
+    479,
+    478,
+    {
+     "ids": [
+      276,
+      332
+     ],
+     "titre": "Le rejet n'a rien de personnel : Steve a essuyé 47 refus avant son premier stage",
+     "detail": "En première année d'université, Steve a été refusé 47 fois avant d'obtenir son premier stage ; personne n'affiche ses refus sur son CV ou LinkedIn. La réponse dans l'extrait parle de centaines de rejets. Ils peuvent venir d'un mauvais jour ou de meilleurs candidats et ne disent rien de votre valeur. L'accepter permet d'oser postuler à des entreprises qu'on croyait inaccessibles et d'obtenir plus d'opportunités."
+    },
+    330,
+    2326,
+    2230,
+    1885
+   ]
+  },
+  {
+   "titre": "Évaluer un poste avant de l'accepter",
+   "fiches": [
+    1875,
+    2138,
+    1764,
+    1763,
+    1155,
+    2706,
+    2001,
+    1565,
+    2730
+   ]
+  },
+  {
+   "titre": "Anticiper un départ et passer à l'action",
+   "fiches": [
+    208,
+    1653,
+    718,
+    {
+     "ids": [
+      326,
+      2547
+     ],
+     "titre": "Une panne d'accès déclenche la recherche : se préparer avant d'en avoir besoin",
+     "detail": "Pendant quatre ans, l'invitée (Maddy Zhang) n'avait rien fait : aimer son équipe et son manager l'avait rendue complaisante. Un bug a coupé son accès professionnel chez Google pendant environ quatre heures, un mardi, alors qu'aucun collègue de son équipe n'était touché : elle a cru être licenciée. Réalisant qu'elle pouvait perdre son poste à tout moment, elle a alors réellement envoyé son CV, regardé le marché et passé des entretiens, pour être prête si cela arrivait."
+    },
+    327,
+    2801
+   ]
+  }
+ ]
+}

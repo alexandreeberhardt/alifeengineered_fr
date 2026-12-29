@@ -1,0 +1,234 @@
+#7 | Steve Huynh | opinion | -LBUjaNEHcs 0:32 | Préparer des entretiens en étant en poste est un travail à plein temps de plus
+Il faut couvrir le code (Blind 75, Grind 75, NeetCode 150, des milliers de problèmes), le system design à partir de senior et les questions comportementales, sans savoir quand on est prêt. D'où la nécessité de choisir.
+#8 | Steve Huynh | conseil | -LBUjaNEHcs 2:12 | Préparer en ciblant ses faiblesses et en décidant ce qu'on ne préparera pas
+Comme retoucher les traces de feutre au lieu de repeindre toute la maison : ne pas lire Designing Data-Intensive Applications de bout en bout ni faire LeetCode dans l'ordre des numéros. Le temps est la ressource rare.
+#9 | Steve Huynh | opinion | -LBUjaNEHcs 2:44 | Vouloir être exhaustif mène à des puits sans fond en largeur et en profondeur
+En largeur (ML, IA, Rust, frameworks, embarqué) comme en profondeur (on remonte de Dijkstra à la philosophie), il n'y a pas de limite naturelle.
+#11 | Steve Huynh | methode | -LBUjaNEHcs 8:47 | Planifier à rebours depuis la date des entretiens pour être au pic le bon jour
+Comme un combattant avant la pesée : entourer sur un calendrier la date visée et remonter jusqu'à aujourd'hui, pratique courante chez Amazon. Planifier de gauche à droite (le plus gros point faible d'abord) ne garantit pas que tout soit prêt en même temps et finit en bachotage.
+#12 | Steve Huynh | methode | -LBUjaNEHcs 8:47 | Passer des entretiens dans des entreprises de second rang et des simulations avant les cibles
+La meilleure façon de savoir si on est prêt est de passer de vrais entretiens : programmer des entreprises « tier 2 » avant l'événement principal, et des mocks quelques semaines avant, en étant déjà en forme pour ne pas les gaspiller.
+#13 | Steve Huynh | methode | -LBUjaNEHcs 9:52 | Consacrer 5 à 10 % du temps de préparation à planifier
+Pour 3 mois (environ 90 jours), environ 5 jours pour cerner les priorités, découper en petits morceaux, fixer des jalons et anticiper les conflits d'agenda. Il parie davantage sur un candidat organisé à rebours que sur celui qui ne travaille que ses points faibles.
+#23 | Steve Huynh | chiffre | 0XUzt0D3xMw 0:32 | Les ingénieurs en FAANG ont davantage travaillé les problèmes difficiles
+Steve cite une étude d'interviewing.io : ceux qui se concentraient sur les problèmes hard étaient bien plus souvent en FAANG que ceux qui avaient résolu des centaines de medium. C'est vrai même si les entreprises posent surtout des easy et des medium. L'étude croise plus de 100 000 entretiens techniques avec les profils LeetCode et LinkedIn de plus de 700 personnes.
+#24 | Steve Huynh | conseil | 0XUzt0D3xMw 1:39 | Commencez : le volume compte, mais plafonne
+Le nombre total de problèmes résolus compte, avec un plafond net : inutile de dépasser 500. L'important est de démarrer si vous êtes à zéro ; la médiane est déjà atteinte vers 300 problèmes.
+#25 | Steve Huynh | chiffre | 0XUzt0D3xMw 2:46 | 135 problèmes hard sur 210 valent 690 problèmes surtout medium
+Exemple hypothétique tiré des données : Alex a résolu 690 problèmes dont 630 medium, Cara 210 dont 135 hard, et ils auraient à peu près la même performance en entretien. Les hard obligent à combiner plusieurs techniques (programmation dynamique avec fenêtre glissante, parcours d'arbre avec sommes préfixes), alors que les autres testent souvent une seule idée. La difficulté compte bien plus que le nombre.
+#26 | Steve Huynh | conseil | 0XUzt0D3xMw 3:20 | Les concours de programmation ne sont utiles que si vous les aimez
+Aucune corrélation n'a été trouvée entre la performance en concours et l'embauche dans les grandes entreprises. Le concours optimise la vitesse et la solution parfaite sous pression ; votre temps est mieux utilisé ailleurs pour préparer un entretien.
+#27 | Steve Huynh | critere | 0XUzt0D3xMw 3:54 | En entretien, la communication et la démarche comptent plus que la vitesse
+Un très bon entretien peut commencer par 15 minutes à réfléchir et discuter l'approche avant d'écrire la moindre ligne, ce qui serait un désastre en concours. La communication et la façon de résoudre le problème pèsent beaucoup plus que la vitesse brute de codage.
+#28 | Steve Huynh | methode | 0XUzt0D3xMw 3:54 | Choisir ses problèmes hard selon trois critères
+Prendre des problèmes au taux de réussite correct (donc faisables), qui reviennent souvent en vrais entretiens, et qui admettent plusieurs approches pour les attaquer sous différents angles. Ceux qui reposent sur une astuce précise rapportent peu.
+#29 | Steve Huynh | exemple | 0XUzt0D3xMw 7:16 | Le hard le plus accessible : Reverse Nodes in k-Group
+Il s'agit d'inverser une liste chaînée par groupes de k. Qui sait inverser une liste simple (un easy classique) a fait 80 % du chemin ; il reste à n'inverser que k nœuds à la fois et à garder les liens entre groupes. Amazon, Meta et Google l'aiment parce qu'il teste l'adaptation d'une compétence de base à un cas un peu plus complexe, comme au quotidien.
+#30 | Steve Huynh | exemple | 0XUzt0D3xMw 11:44 | Problème le plus rentable à préparer : Longest Increasing Path in a Matrix
+On cherche le plus long chemin strictement croissant dans une grille. On pense d'abord DFS, puis on voit qu'il faut de la programmation dynamique, et que c'est un graphe déguisé (tri topologique possible). Il combine huit concepts, a 54 % de réussite et a été posé par Amazon, Meta et Google dans les 6 derniers mois.
+#31 | Steve Huynh | methode | 0XUzt0D3xMw 12:18 | Liste courte de problèmes « couteaux suisses » à préparer
+Après Longest Increasing Path : Trapping Rain Water (deux pointeurs, programmation dynamique, pile), The Skyline Problem (diviser pour régner, BIT, tas), Word Break II (de la programmation dynamique aux tries) et Smallest Range Covering Elements from K Lists (fenêtre glissante et tas). Chacun fait travailler plusieurs outils utiles en entretien.
+#32 | Steve Huynh | exemple | 0XUzt0D3xMw 14:01 | Le hard le plus redoutable réellement posé : partitionner un tableau pour minimiser la différence
+Il faut couper un tableau de taille paire en deux moitiés égales dont les sommes diffèrent le moins possible ; la force brute est impraticable et il faut combiner recherche binaire, programmation dynamique et manipulation de bits. Taux de réussite de 21 %, posé par Google, Meta et Amazon. Suivent Regular Expression Matching, Reverse Pairs, Median of Two Sorted Arrays et Max Points on a Line.
+#33 | Steve Huynh | conseil | 0XUzt0D3xMw 17:17 | Comprendre en profondeur plutôt qu'enchaîner des centaines de problèmes
+Il n'est pas nécessaire de résoudre tout LeetCode ; visez une compréhension profonde des problèmes plutôt que la course au nombre. Et rien de cela ne sert si vous n'obtenez pas de rappels ni d'entretiens.
+#34 | Steve Huynh | opinion | 0Z9RW_hhUT4 0:36 | La plupart des conseils d'entretien visent les débutants
+L'obsession des algorithmes se justifie pour un diplômé ou un sortant de bootcamp, pas pour viser senior, principal ou staff. Steve parle de plus de 800 entretiens techniques menés.
+#37 | Steve Huynh | critere | 0Z9RW_hhUT4 3:17 | Les entretiens reposent sur des substituts difficiles à imiter
+Faute de temps pour évaluer conception et leadership réels, on utilise des substituts : les algorithmes prouvent qu'on sait coder ; des histoires de grands systèmes construits et d'équipes menées prouvent la conception et le leadership.
+#38 | Steve Huynh | critere | 0Z9RW_hhUT4 3:49 | Pour senior et au-dessus, le code est nécessaire mais insuffisant
+L'entretien a trois niveaux à franchir : code, system design, leadership. On cherche des leaders capables de contribuer à de grands projets de plusieurs années. Répéter sans cesse le niveau 1 est une perte de temps.
+#39 | Steve Huynh | critere | 0Z9RW_hhUT4 4:57 | Les questions de system design sont des questions comportementales déguisées
+« Comment concevrais-tu le fil Facebook ? » sonde si vous avez déjà bâti de tels systèmes. Les relances viennent : passage à des millions ou milliards d'utilisateurs, disponibilité et résilience, latence avec des données mondiales. Sans expérience, cela se voit ; on ne l'apprend pas comme un problème de code.
+#44 | Steve Huynh | methode | 0Z9RW_hhUT4 10:30 | Répartir sa préparation selon le niveau visé
+Sortie d'études ou bootcamp : 90 % code, 10 % comportemental. Peu d'expérience : 75 / 25. Expérimenté mais sous senior : 40 code, 20 design, 40 comportemental. Il ne faut pas négliger le code.
+#45 | Steve Huynh | methode | 0Z9RW_hhUT4 11:04 | Senior : 30/30/40 ; principal : 20/40/40
+Senior : 30 % code, 30 % design, 40 % leadership. Principal : 20 % code, 40 % design, 40 % leadership. Une fois le code jugé suffisant, tout se concentre sur le niveau réel de séniorité.
+#169 | Steve Huynh | methode | 3gk93625r-o 5:31 | Comment Steve est passé du support à développeur : étude, wiki interne, entretiens blancs
+Sans LeetCode à l'époque, il a cherché des problèmes de code partout, les a résolus au tableau et dans un IDE pendant des heures, a fouillé le wiki interne d'Amazon pour connaître les types de questions et a forcé ses amis développeurs à lui faire passer des entretiens blancs. Résultat en 2007 : trois candidatures internes, trois offres.
+#184 | Incertain | methode | 3yaCq3HP5X0 0:00 (extrait de 7FKNmNYAP-4) | Préparer des entretiens en poste : découper et s'entraîner à plusieurs
+Découper la tâche géante en sous-tâches la rend réaliste. S'entourer d'amis ou de collègues qui cherchent aussi un poste, organiser des séances d'étude et se faire passer des entretiens blancs aide à tenir ses engagements.
+#209 | Steve Huynh | methode | 557a30Ss_44 9:24 | Laisser la préparation d'entretien dicter les fondamentaux à étudier
+Commencez directement LeetCode ; quand un problème bloque (par exemple comparer deux solutions en complexité, ou la cohérence en system design), étudiez précisément ce point. Vouloir tout apprendre d'abord prend des années. Cela vaut mieux que lire DDIA d'un bout à l'autre.
+#216 | Stefan Mai | critere | 58mpmDJkFI8 2:51 | Les entretiens de code avec IA n'ont pas encore de critères clairs
+Chez Meta, les entretiens de code avec IA sont largement déployés, mais candidats et interviewers ne savent pas bien comment les évaluer. Finir le problème peut dépendre d'un prompt chanceux, et certains réussissent sans utiliser l'IA du tout.
+#218 | Stefan Mai | methode | 58mpmDJkFI8 4:28 | À quoi ressemble un entretien de code avec IA
+On est placé dans une base de code à plusieurs fichiers, plus réaliste qu'un problème type Two Sum mais plus petite qu'en entreprise, avec un panneau de chat IA. L'interviewer enchaîne des questions (en général 3 ou 4 sont traitées) : explorer le code, corriger des bugs, ajouter des fonctions, discuter la conception et la scalabilité. La qualité compte, car le code généré fonctionne souvent mais ne tient pas dans la durée.
+#220 | Stefan Mai | critere | 58mpmDJkFI8 7:13 | Avec l'IA, l'échec typique est de tout déléguer sans examen critique
+Les interviewers regardent surtout les résultats : le code fonctionne-t-il, le candidat comprend-il ce qui se passe. L'échec fréquent est de laisser l'IA tout faire sans relire ni comprendre. Peu d'entreprises savent évaluer la qualité des prompts, leurs grilles portent plutôt sur l'usage (utilisation, surutilisation) et les sorties.
+#221 | Stefan Mai | critere | 58mpmDJkFI8 8:52 | L'entretien en direct sert aussi à vérifier qu'on embauche la bonne personne
+Face aux risques de triche et de fuite des questions préparées, l'entretien est une vérification : on juge les capacités en regardant la personne travailler, ce qui ne se réduit pas au résultat.
+#222 | Stefan Mai | critere | 58mpmDJkFI8 9:24 | En system design, on juge les arbitrages et le raisonnement, pas seulement la solution
+L'évaluation ne porte pas que sur une solution jugée correcte : elle porte sur les compromis faits en chemin et sur la façon de penser du candidat. Ces jugements restent subjectifs et difficiles à structurer.
+#223 | Stefan Mai | critere | 58mpmDJkFI8 11:02 | Dans ces nouveaux entretiens, la mémorisation de motifs LeetCode pèse moins
+Les structures de données et algorithmes restent présents, mais on attend moins de reconnaître « fenêtre glissante » ou « programmation dynamique », que l'IA sait faire. L'accent est mis sur construire une fonctionnalité et trouver seul l'étape suivante.
+#254 | Stefan Mai | conseil | 58mpmDJkFI8 52:36 | En system design il n'y a pas de bonne réponse, que des compromis
+Beaucoup d'ingénieurs sont mal à l'aise hors du binaire juste ou faux : le design relève du goût et du jugement. L'accepter est la première étape. La lecture remplace une partie de l'expérience, mais pas tout (une fuite mémoire en production s'intériorise autrement).
+#256 | Stefan Mai | methode | 58mpmDJkFI8 54:49 | Apprendre le system design à rebours depuis le système à construire
+Plutôt que de partir de briques comme le consistent hashing en espérant savoir bâtir WhatsApp, partir du besoin (un système de chat à grande échelle) et se demander quelles intuitions et quels motifs éprouvés mobiliser. Exemple de motif : pour un classement, enregistrer, agréger hors ligne, servir depuis un cache.
+#257 | Stefan Mai | critere | 58mpmDJkFI8 56:26 | L'entretien de system design est un diagnostic, pas le travail réel
+Il cherche un signal corrélé à l'efficacité : cadrer les exigences, poser une architecture de haut niveau, plonger dans des parties, peser les compromis. Les vrais arbitrages durs demandent des jours et des benchmarks, qu'on ne voit pas en 45 minutes.
+#258 | Stefan Mai | critere | 58mpmDJkFI8 57:30 | Au-delà de senior ou staff débutant, on s'appuie sur la rétrospective de projet
+Le system design classique plafonne vers le niveau senior, voire début staff. Pour les niveaux plus élevés, on demande de raconter un système réellement construit, avec les décisions, la démarche et les contraintes. Ces entretiens exigent un interviewer assez compétent pour juger.
+#260 | Steve Huynh | anecdote | 58mpmDJkFI8 59:09 | Steve a formé des milliers d'interviewers chez Amazon, sans que ça suffise
+Steve animait des sessions de 3 à 4 heures pour former à l'entretien technique, mais elles ne faisaient pas de bons interviewers. Le recrutement à grande échelle l'imposait.
+#263 | Stefan Mai | opinion | 58mpmDJkFI8 1:01:21 | L'entretien tech fait beaucoup d'erreurs sans être totalement cassé
+Les entreprises continuent de croître et de concurrencer avec ; beaucoup de défauts persisteront. Les critiques du type « je n'utiliserai jamais ça au travail » se trompent sur le but de l'entretien.
+#264 | Stefan Mai | critere | 58mpmDJkFI8 1:03:01 | Les entretiens de code sélectionnent surtout l'intelligence brute et la ténacité
+Peu de questions LeetCode servent au travail, mais elles filtrent deux choses : l'intelligence brute et la volonté de travailler dur vers un but. Stefan pense que la combinaison code, design, comportemental arrive en bout de course.
+#265 | Stefan Mai | critere | 58mpmDJkFI8 1:03:34 | Le system design sert aussi de test subjectif par un ingénieur senior
+Il y a une grille, mais aussi une grande part subjective : un ingénieur plus expérimenté juge si le candidat est « assez bon ». C'est important, car embaucher des gens que l'équipe n'estime pas fait se fissurer l'organisation.
+#329 | Maddy Zhang | anecdote | 7FKNmNYAP-4 14:53 | Les entretiens ont des imprévus : garder une bonne attitude
+Un intervieweur d'astreinte a interrompu son entretien de code pour un incident majeur ; elle a plaisanté en disant qu'au moins elle n'utilisait pas leur modèle pour tricher, et elle a réussi. Un autre a disparu après une coupure de courant : après 20 minutes d'attente elle a écrit au recruteur et l'entretien a été replanifié.
+#336 | Maddy Zhang | conseil | 7FKNmNYAP-4 20:52 | Continuer à faire du LeetCode
+C'est un mal nécessaire. Certaines entreprises comme Meta testent des entretiens avec assistant IA ; pour ceux-là, elle conseille de s'entraîner à coder avec des LLM, sans pouvoir en dire beaucoup.
+#337 | Maddy Zhang | methode | 7FKNmNYAP-4 21:26 | Mélanger les difficultés et vraiment comprendre les solutions
+Faites un mélange d'easy, medium et hard. Bloqué, ne vous contentez pas de regarder la réponse : lisez-la, comprenez-la, retapez-la et exécutez-la. Sinon une variante du même problème vous bloque à nouveau, comme il lui est arrivé.
+#338 | Maddy Zhang | conseil | 7FKNmNYAP-4 21:59 | System design pour les niveaux intermédiaires et au-delà : deux ressources
+Elle recommande la chaîne Hello Interview, qui montre ce qui passe au niveau mid, senior ou staff, et « Grokking the System Design Interview » pour les fondamentaux et les cas classiques.
+#340 | Maddy Zhang | conseil | 7FKNmNYAP-4 23:39 | Former un groupe d'étude avec entretiens blancs
+Des amis qui cherchaient aussi se faisaient passer des entretiens blancs. L'engagement envers quelqu'un force à tenir ses objectifs et rend la préparation moins solitaire.
+#341 | Steve Huynh | anecdote | 7FKNmNYAP-4 24:44 | Une équipe en turbulence transformait une réunion en révision de system design
+Un ami de Steve avait planifié un point avec son groupe de travail qui servait en fait à étudier ensemble le system design ; son manager était invité mais n'est jamais venu, sinon il aurait vu la préparation aux entretiens à l'écran.
+#367 | Steve Huynh | methode | 7jKH8ROESz0 6:42 | Diagnostiquer par dichotomie et un seul changement à la fois
+Les meilleurs en appel d'incident font une recherche binaire, en coupant l'espace de recherche en deux à chaque itération. Deux correctifs simultanés empêchent de savoir lequel a marché, voire si cela s'est résolu seul.
+#726 | Steve Huynh | conseil | HXFX9yrenzQ 0:32 | Ne dites jamais « j'ai déjà vu cette question »
+On brise le cadre de l'entretien : soit l'intervieweur attend une réponse parfaite, soit il choisit une question plus dure non préparée. Beaucoup de questions célèbres ne sont que la première moitié, avec une contrainte ou un changement d'échelle prévus ensuite. En conception de système, le dire n'apporte rien : suivez la direction de l'intervieweur.
+#727 | Steve Huynh | exemple | HXFX9yrenzQ 1:38 | Montrez votre préparation au lieu de l'annoncer
+Sur l'inversion d'une liste chaînée, dites : « je peux le faire de trois façons : avec une pile, en récursion avec pile implicite, ou en place sans mémoire supplémentaire ; laquelle voulez-vous voir ? ». L'intervieweur voit que vous maîtrisez et demande en général la solution optimale.
+#729 | Steve Huynh | conseil | HXFX9yrenzQ 3:53 | Lisez et suivez les documents de préparation du recruteur
+Les recruteurs donnent guides, vidéos, articles et parfois les questions elles-mêmes (par exemple trier LeetCode par questions de Meta des 3 derniers mois). Un client qui avait survolé le document de LinkedIn a découvert que les exemples étaient exactement les questions posées. Ne révisez pas au hasard.
+#737 | Steve Huynh | critere | HXFX9yrenzQ 11:35 | Il n'y a pas de réponse optimale, il faut convaincre qu'on peut en discuter
+Concevoir Instagram en 30 minutes est impossible (des centaines de personnes, des années) : le but est de prouver que vous pouvez mener une discussion de conception solide. Sur un désaccord, on vérifie surtout que les divergences ne tournent pas à la bagarre. Même en code, on peut réussir sans trouver tout de suite la solution optimale.
+#765 | Steve Huynh | methode | Iuni7rj6OlQ 0:00 | Se préparer au code avec une liste structurée et commencer tout de suite
+Pour un débutant : prendre un jeu de problèmes comme Grind 75 ou NeetCode 75, noter le nombre d'essais et la date de dernière résolution, et en faire un peu chaque jour. Ne pas attendre d'avoir fini un cours ou un livre d'algorithmique pour commencer : plus on tarde, plus la préparation s'allonge.
+#847 | NeetCode | conseil | LLUldqkvS6g 18:56 | Les questions LeetCode reposent sur des patterns qu'il faut apprendre avant de pouvoir jouer
+Sans connaître le pattern applicable, on échoue, même si un peu de créativité sert parfois. Il faut donc d'abord apprendre tous les patterns. Il reconnaît que ce n'est pas forcément la meilleure façon de recruter.
+#848 | Steve Huynh | opinion | LLUldqkvS6g 20:01 | Le portail d'entrée ne ressemble pas au club : les compétences d'entretien ne sont pas celles du poste
+Les questions LeetCode servent à entrer mais plus une fois en poste, où il faut prouver sa valeur autrement. NeetCode confirme qu'elles ne sont pas utiles au travail.
+#849 | Steve Huynh | anecdote | LLUldqkvS6g 20:35 | Même après près de mille entretiens, Steve a parfois posé une question sans connaître la réponse optimale
+Il essaie de se corriger et souhaiterait un registre de questions où l'intervieweur devrait prouver qu'il sait les résoudre avant de les poser.
+#855 | Steve Huynh | opinion | LLUldqkvS6g 30:03 | Face à la triche par IA, les entretiens vont revenir au présentiel ou relever fortement la barre
+Soit on fait venir les candidats devant un tableau blanc, soit on autorise l'IA et on évalue les 5 ou 10 % qu'elle ne sait pas faire.
+#918 | Steve Huynh | conseil | MHdPt46R6ec 6:05 | Préparer le system design en construisant des systèmes
+Sans expérience de conception, on peut réussir avec quelques livres et la compréhension de systèmes existants, mais les réponses restent scolaires. Les meilleures conversations viennent de l'expérience : savoir pourquoi faire un choix plutôt qu'un autre, parfois parce que ça vous a explosé à la figure. Chercher dans son poste actuel à contribuer à la conception.
+#986 | Steve Huynh | anecdote | OKMhTDvvIRw 0:00 (extrait de fOnUAAUXC1E) | Un candidat compétent qui a tout raté par manque d'entraînement aux entretiens
+Steve s'attendait à un entretien facile : la personne avait quitté une grosse base de code bancale pour souffler 6 mois et voyager. Elle a complètement échoué : elle savait coder mais ne s'était pas préparée. Il faut garder ses compétences d'entretien chaudes même sans rappels, car il y a deux phases : obtenir l'entretien et le réussir.
+#987 | Steve Huynh | methode | OKMhTDvvIRw 0:39 (extrait de fOnUAAUXC1E) | Réviser un peu chaque jour pour exploiter la courbe de l'oubli
+D'après la courbe d'Ebbinghaus, réapprendre ce qu'on a déjà appris prend bien moins de temps que partir de zéro, et se retient plus longtemps à mesure qu'on le revoit. Réserver chaque jour du temps pour revoir ce qu'on devrait déjà savoir en vue des entretiens.
+#1233 | Michael Novati | opinion | S9ioPP-n-iI 39:50 | Le processus d'entretien tech n'est pas idéal mais c'est un compromis rationnel qui passe à l'échelle
+Les grandes entreprises l'ont ajusté pour obtenir des résultats précis, pas parfaits, puis les évaluations de performance corrigent les erreurs de recrutement. Les essais d'une semaine sous contrat (Stripe au début) ne passaient pas à l'échelle et posaient des problèmes juridiques. Facebook a réduit les entretiens de code des stagiaires de deux à un : résultats similaires, 500 heures d'ingénieurs économisées pour 500 stagiaires.
+#1234 | Steve Huynh | anecdote | S9ioPP-n-iI 40:55 | Chez Amazon, passer de deux présélections téléphoniques à une n'a rien changé aux résultats
+Les résultats étaient indiscernables, mais la seconde doublait le travail et éliminait des gens qui auraient réussi, réduisant le vivier.
+#1235 | Michael Novati | critere | S9ioPP-n-iI 43:07 | L'entretien de code évalue la démarche de résolution et l'organisation du code, pas la réponse finale
+Le format vise à neutraliser les frameworks et langages pour comparer des candidats aux parcours différents. L'intervieweur calibré regarde comment vous pensez un problème simplifié et si vous organisez le code proprement. Il n'existe pas de liste secrète de questions qui dispenserait de cela.
+#1236 | Michael Novati | conseil | S9ioPP-n-iI 44:14 | L'IA ne change presque rien à une préparation d'entretien bien faite
+Sa cofondatrice a présenté la même diapo pour préparer les entretiens avant et après l'IA, seul le titre changeait. La préparation mentale, la communication, la réflexion et la façon de parler du problème restent identiques.
+#1237 | Michael Novati | critere | S9ioPP-n-iI 45:21 | En entretien, un intervieweur calibré cherche le jugement senior : rebondissements, découpage, frontières entre composants
+Il ajoute des variantes à un problème (sur les arbres par exemple) pour voir votre aisance réelle. Il observe si vous pensez de haut en bas ou par blocs. En system design, il regarde si vous identifiez les frontières entre les boîtes et savez les reconnecter comme des Lego.
+#1238 | Michael Novati | question | S9ioPP-n-iI 45:21 | Ajouter des rebondissements à un problème pour sonder l'aisance réelle
+Novati part d'un problème (par exemple sur les arbres) et le modifie pour voir comment le candidat raisonne : de haut en bas ou bloc par bloc, et, en conception, s'il sait redécouper et reconnecter les composants. Il évalue surtout ce qui est entre les lignes.
+#1239 | Steve Huynh | critere | S9ioPP-n-iI 45:54 | Un bon intervieweur teste votre agilité quand les contraintes changent
+Steve cherchait à voir si le candidat peut déplacer son raisonnement quand le problème se décale un peu. Ce style ne passe pas à l'échelle : quand il faut embaucher des milliers de développeurs, beaucoup d'intervieweurs sont mal formés, et certains n'attendent qu'une seule réponse.
+#1240 | Michael Novati | conseil | S9ioPP-n-iI 47:02 | On tombe parfois sur un intervieweur non formé : ce n'est pas la norme
+Des candidats coachés sur la démarche et la communication reviennent en disant que leur intervieweur sortait de l'école depuis deux ans. Cela arrive et fausse le jeu, mais ce n'est pas le cas typique. Selon sa compréhension, Meta essaie de s'appuyer davantage sur ses ingénieurs les plus seniors pour les entretiens.
+#1241 | Steve Huynh | critere | S9ioPP-n-iI 48:10 | Un entretien de system design doit être une conversation utile, pas la conception réelle du système
+Aucun manuel crédible ne couvre vraiment l'ingénierie des grandes entreprises, au-delà de livres comme DDIA. En 45 minutes, personne ne conçoit un fil Twitter qu'on mettrait en production. Steve évaluait surtout la capacité à tenir une discussion utile sur des systèmes existants.
+#1242 | Steve Huynh | question | S9ioPP-n-iI 49:16 | « Concrètement, comment Meta utilise-t-il l'IA en entretien ? »
+Steve demande la forme pratique du changement, puis si c'est durable ou un essai qui sera abandonné. Il lit la nouveauté comme une expérimentation plutôt que comme une bascule acquise de toute l'industrie.
+#1243 | Michael Novati | conseil | S9ioPP-n-iI 49:50 | Meta ajoute un entretien de code assisté par IA, avec du code de départ volumineux
+Selon Novati, en complément partiel du tableau blanc classique, le candidat reçoit un pad de code, des LLM simples et beaucoup de code de départ, qu'il doit explorer puis étendre avec des fonctionnalités. Meta devrait calibrer ces questions avant de généraliser. D'autres entreprises suivront probablement.
+#1245 | Michael Novati | conseil | S9ioPP-n-iI 53:09 | Le format des entretiens avec IA reste très variable : se renseigner sur le type d'exercice
+Un fichier façon LeetCode avec un peu d'IA, quelques classes d'un jeu de plateau à modéliser ou une base de code où ajouter une fonctionnalité donnent des expériences très différentes. Novati n'avait pas encore d'information concrète, sinon que ce sera plus pratique avec plus de code de départ.
+#1263 | Steve Huynh | critere | Sb0p1-TGjmc 3:50 | L'entretien ne teste pas le métier : il sert à éviter les mauvaises embauches
+Les entreprises utilisent des questions de substitution faute de pouvoir donner un vrai travail en une heure, et optimisent pour le moins de faux positifs, quitte à écarter de bons candidats. Ne pas le prendre personnellement et jouer au jeu tel qu'il est.
+#1264 | Steve Huynh | anecdote | Sb0p1-TGjmc 4:56 | Il a raté une question sur un système qu'il avait lui-même bâti
+Interrogé sur un système qu'il avait construit et breveté, il a parlé de la réalité de la production alors que l'interviewer voulait aller ailleurs, et a échoué. L'interviewer cherche une conversation sur les sujets qu'il choisit : écouter et se laisser guider.
+#1282 | Steve Huynh | opinion | UAzQZdttdsA 5:28 | Réussir les questions d'entretien ne rend pas meilleur ingénieur
+L'écart est immense entre les questions d'entretien et le travail quotidien : ce dernier prend bien plus d'une heure, alors qu'on demande en entretien des problèmes compliqués, avec une astuce ou une intuition clé, résolubles vite. La récursion et la programmation dynamique, il ne les a presque jamais utilisées professionnellement.
+#1283 | Steve Huynh | anecdote | UAzQZdttdsA 6:01 | Faire du LeetCode chaque matin sans chercher de poste était une erreur
+Intervieweur (plus de 850 entretiens techniques), il voulait poser des questions qu'il maîtrisait à fond, donner de bons indices et suivre ce que demandaient les autres entreprises ; il résolvait donc des problèmes chaque matin. C'est devenu une corvée qui lui prenait des ressources pour rien. Un peu de préparation sur quelques questions à l'approche d'un entretien aurait suffi.
+#1371 | Steve Huynh | critere | XLTM3HCzg0o 1:05 | Les quatre dimensions d'évaluation au niveau senior
+Qualité de ce qu'on construit (craft), jugement (prendre les bonnes décisions), résolution de problèmes (venir à bout des obstacles difficiles) et communication (rendre compte de ce qu'on a fait). Chacune est notée : abaisse la barre, l'atteint ou la relève, puis vient la décision d'offre.
+#1375 | Steve Huynh | critere | XLTM3HCzg0o 6:38 | Ce qui fait relever la barre en jugement : ne pas sacrifier la sécurité pour la vitesse
+Devin a fait le travail en plus que la sécurité exige, là où l'ingénieur type envisage au moins de rogner sur les bonnes pratiques. Il a aussi présenté les décisions avec assez de contexte, sans sur-ingénierie, grande crainte de Steve avec les agents.
+#1376 | Steve Huynh | critere | XLTM3HCzg0o 7:44 | Relever la barre en résolution de problèmes exige un problème vraiment ambigu
+Devin a corrigé tout ce qu'on lui a donné, mais tous les problèmes avaient une forme connue. Il obtient seulement « atteint la barre » faute de preuve sur un problème ambigu.
+#1394 | Steve Huynh | critere | Xq0Fo0W4ttQ 3:59 | Les entretiens visent à ne jamais embaucher un mauvais candidat, pas à tester le travail quotidien
+Les entreprises préfèrent écarter des gens qui auraient réussi plutôt que risquer un faux positif, et utilisent des questions proxy car elles n'ont qu'une heure. Les compétences pour réussir au travail diffèrent de celles pour réussir l'entretien : préparez-vous à la réalité telle qu'elle est, sans le prendre personnellement.
+#1395 | Steve Huynh | anecdote | Xq0Fo0W4ttQ 4:38 | Il a raté un system design sur un système qu'il avait lui-même construit
+Il avait déposé des brevets dans ce domaine et a parlé de la réalité de la mise en production, alors que l'intervieweur voulait aller ailleurs.
+#1396 | Steve Huynh | conseil | Xq0Fo0W4ttQ 5:18 | En system design, écouter l'intervieweur et se laisser guider
+La question n'est pas de concevoir un système qui prendrait des mois : l'intervieweur veut une conversation intéressante sur les sujets qu'il a choisis pour vous jauger.
+#1458 | Steve Huynh | conseil | _LsreBQ4NF8 6:35 | Algorithmes et structures de données : un filtre d'embauche à préparer sans en faire tout le métier
+Beaucoup d'entreprises les utilisent pour les postes les mieux payés, en code en direct. C'est surtout un savoir livresque avec d'excellentes vidéos pour apprendre à résoudre vite ; ne pas surinvestir.
+#1672 | Christophe Bisciglia | question | efC1_kSIGhA 5:36 | Et si tu avais 10 000 fois plus de données ?
+En entretien de jeunes diplômés chez Google, après un exercice d'algorithmique, il relançait avec 10 000 fois plus de données, où tout casserait. La relance teste la capacité à raisonner à grande échelle, ce que les études de premier cycle n'enseignaient pas.
+#1716 | Steve Huynh | anecdote | fOnUAAUXC1E 8:11 | Un candidat très qualifié a raté tout son loop faute de préparation
+Recommandé, venant d'une entreprise respectée, même niveau et même pile technique, il avait pris 6 mois de pause. Il savait clairement coder, mais n'avait rien préparé, ce qui se voyait dans tous les entretiens. Chez Amazon, tout SDE doit démontrer qu'il sait coder.
+#1717 | Steve Huynh | methode | fOnUAAUXC1E 8:43 | Entretenir ses compétences d'entretien avec la courbe de l'oubli
+Réapprendre coûte bien moins que partir de zéro : révisez chaque jour, faites quelques exercices LeetCode au hasard et un entretien blanc environ par mois avec des amis en recherche. Selon lui, l'entretien des acquis coûte 5 à 10 % du temps d'apprentissage initial.
+#1828 | Steve Huynh | chiffre | gZ2V5VtwrCw 27:45 | Les meilleurs intervieweurs choisissent environ 30 % mieux, les pires font pire que le hasard
+Steve rapporte les propos d'un Bar Raiser qui l'a formé : les meilleurs intervieweurs sont meilleurs d'environ 30 %, mais laissent quand même passer des gens qu'il ne faudrait pas et en refusent de bons. Les pires font moins bien qu'un tirage à pile ou face. Selon Steve, ni Amazon, ni Google, ni Meta n'ont résolu le problème du recrutement.
+#1829 | Casey Muratori | opinion | gZ2V5VtwrCw 28:49 | Un entretien mesure la compétence en programmation, pas la productivité future
+Muratori pense pouvoir toujours déterminer si quelqu'un sait programmer, mais aucun entretien ne dit s'il sera productif chez vous. On voit s'il l'a été par le passé, pas s'il le restera. Il considère cette seconde moitié comme peut-être insoluble.
+#1830 | Casey Muratori | methode | gZ2V5VtwrCw 29:54 | L'entretien « drill down » : faire enseigner au candidat son propre code jusqu'au détail d'implémentation
+Méthode apprise de Chris Hecker : discuter, choisir soi-même dans le CV un travail du candidat, descendre jusqu'à un détail d'implémentation littéral et lui demander de vous l'enseigner. Un bon programmeur y arrive toujours, un faible non, et Muratori dit ne l'avoir jamais vue échouer. Elle fonctionne mieux quand l'intervieweur est du même domaine et peut orienter vers ce qu'il connaît.
+#1831 | Casey Muratori | methode | gZ2V5VtwrCw 29:54 | C'est l'intervieweur qui choisit le sujet à creuser, pas le candidat
+Muratori lit le CV puis désigne lui-même un travail passé à approfondir, pour que le candidat ne puisse pas amener son sujet préparé, tout en restant sur quelque chose qu'il a réellement fait.
+#1832 | Steve Huynh | opinion | gZ2V5VtwrCw 31:32 | LeetCode et le system design d'entretien ne ressemblent pas au travail réel
+Les questions de code (inverser une liste chaînée, un arbre binaire) n'ont rien à voir avec le quotidien. L'entretien de system design non plus : on ne conçoit pas le fil Twitter en 30 minutes avec un inconnu, cela demande bien plus d'efforts, de détails et de coordination.
+#1833 | Casey Muratori | methode | gZ2V5VtwrCw 32:08 | Pendant le drill down, l'intervieweur joue l'ignorant sans piéger
+Il fait enseigner des choses qu'il sait parfois déjà : il ne cherche pas à induire en erreur, mais ne souffle aucune réponse et laisse le candidat faire le travail. Un candidat à l'aise pour discuter technique avec lui est la condition du bon entretien.
+#1834 | Casey Muratori | methode | gZ2V5VtwrCw 32:41 | Interroger sur le travail du candidat pour le mettre en terrain sûr, puis ajouter des contraintes
+Partir d'un code que la personne a écrit la met à l'aise et la fait raisonner comme au travail, au lieu de la tester sur un exercice mémorisé ou jamais vu. Si elle ne comprend pas son propre code, c'est déjà une information forte. Ensuite viennent les balles courbes, par exemple : et s'il fallait le faire en 30 millisecondes, ou sans tel composant ?
+#1835 | Casey Muratori | critere | gZ2V5VtwrCw 32:41 | Ne pas comprendre le code qu'on a écrit est un signal très fort
+Un bon programmeur se souvient de comment il a fait les choses, même 30 ans plus tard, avec quelques imprécisions. S'il ne comprend pas son propre code, Muratori conclut qu'il ne s'agit probablement pas de la bonne personne. Les exercices appris par cœur, eux, ne l'aident pas à juger.
+#1836 | Casey Muratori | question | gZ2V5VtwrCw 36:29 | Question de drill down : « Quelle partie de ce code avez-vous écrite, et comment était-elle structurée ? »
+Après « parle-moi de code que tu as écrit toi-même », il enchaîne : quel back-end, quel langage, quelle partie exactement, comment le programme était structuré, puis quel type de requête arrive et comment l'objet client est obtenu. Il cherche à voir si le candidat peut descendre indéfiniment dans les détails. La version longue ferait parcourir tout le système, par exemple le verrouillage des billets sur plusieurs machines.
+#1837 | Steve Huynh | exemple | gZ2V5VtwrCw 37:03 | Exemple de réponse de Steve sur une billetterie : réservation en deux étapes et fragmentation des sièges
+Sur un clone de Ticketmaster en Java découpé en services web, il explique les grosses mises en vente où le trafic culmine à l'ouverture et où on ne peut pas vendre deux fois un siège : une recherche verrouille les billets (« encumber »), le client a 15 minutes pour payer, puis le minuteur les remet en vente. Il ajoute le problème des sièges isolés invendables, proche de la fragmentation mémoire de malloc, non résolu en général. La réponse est bonne parce qu'elle donne les contraintes, le mécanisme et un problème difficile précis.
+#1838 | Casey Muratori | question | gZ2V5VtwrCw 38:09 | Creuser jusqu'au problème dur : « les billets doivent être verrouillés sur plusieurs machines »
+La version complète de son entretien fait parcourir tout le système et pousse vers la difficulté, ici le verrouillage des sièges avec plusieurs serveurs, en relançant encore et encore. Si le candidat continue à répondre en profondeur, il est manifestement assez compétent pour le travail ; on le voit très vite.
+#1840 | Casey Muratori | critere | gZ2V5VtwrCw 40:55 | Le drill down marche mieux entre gens du même domaine
+Un intervieweur du domaine connaît les difficultés typiques et peut orienter la discussion pour vérifier que le candidat les connaît. Hors domaine, comme lui face à une billetterie, il suit ce qui paraît intéressant et cela fonctionne encore, moins bien. En pratique on recrute généralement dans sa propre discipline.
+#1918 | Steve Huynh | critere | hOYzvUQKq8s 8:54 | Un schéma fait d'icônes AWS reliées par des traits n'est pas une conception de système
+Steve raconte qu'un de ses agacements chez les SDE 1 et 2 était de recevoir comme « system design » des briques AWS assemblées comme des Lego. Ce qu'il attend, c'est la conception elle-même, pas un assemblage de services.
+#1964 | Arjay McCandless | conseil | hOYzvUQKq8s 1:18:00 | S'exposer à des paradigmes absents de son quotidien pour le system design
+Chez Amazon, tout ce qu'il faisait était du CRUD avec API Gateway, Lambda et DynamoDB, sans jamais toucher Kafka et rarement SQS. Il recommande aussi LeetCode et Hello Interview pour aller en profondeur.
+#1980 | Num | conseil | hQPrILnHlpQ 4:25 | Passer de vrais entretiens plutôt qu'enchaîner les LeetCode seul
+Au lieu de viser un nombre de problèmes résolus en isolation, passer des entretiens réels. On y apprend à gérer le stress, à saisir les indices de l'intervieweur et à expliquer son raisonnement ; l'entretien est une compétence qui ne se maîtrise qu'en le pratiquant.
+#2203 | Steve Huynh | critere | l7JHKa_Qocw 1:04 | On peut avoir une offre avec de gros indices, et être rejeté en connaissant les réponses optimales
+Il a mené près de mille entretiens techniques chez Amazon. Chaque question (code, system design pour les plus seniors, comportemental) a un niveau de surface et une « question derrière la question », qui est ce qui est réellement évalué.
+#2204 | Steve Huynh | critere | l7JHKa_Qocw 2:10 | Coding : la vraie question est « cette personne sait-elle résoudre des problèmes ? »
+Une solution optimale sortie en 3 minutes en silence montre seulement un surentraînement. Il vaut mieux raisonner à voix haute, de la force brute (trier, n log n) vers la table de hachage linéaire puis le calcul courant sans mémoire linéaire, même quand on connaît la réponse. Cela permet de réussir sans connaître la réponse au départ.
+#2205 | Steve Huynh | methode | l7JHKa_Qocw 3:16 | Préparer le code : concepts et motifs plutôt que du LeetCode à l'aveugle
+Maîtriser les concepts fondamentaux et reconnaître les motifs. Pendant l'entretien, penser à voix haute, dire ce qu'on sait et accueillir les indices permet de synthétiser la solution sur place.
+#2208 | Steve Huynh | methode | l7JHKa_Qocw 6:37 | S'exposer au stress par paliers avant le vrai entretien
+D'abord se filmer seul et se forcer à revoir la vidéo, puis des entretiens blancs avec amis ou collègues, puis des mocks payants. La nervosité ne disparaît jamais, mais elle ne doit pas être découverte le jour de l'entretien.
+#2211 | Steve Huynh | critere | l7JHKa_Qocw 12:10 | System design : « cette personne pourrait-elle contribuer à notre conception ? »
+« Concevez Amazon » ou Prime Video n'a aucun sens comme vrai travail de conception : les systèmes évoluent sur des années et il n'y a pas de bonne réponse. Ce qui est évalué est la qualité d'une conversation : écoute active, esprit critique, apport.
+#2212 | Steve Huynh | methode | l7JHKa_Qocw 12:44 | Déroulé d'un entretien de system design
+1) Clarifier le besoin et recueillir exigences fonctionnelles et non fonctionnelles, sans quoi l'interviewer conclut qu'on construit sans réfléchir au problème. 2) Définir les entités principales et des API sensées. 3) Proposer une architecture de haut niveau qui tient. 4) Suivre l'interviewer dans les approfondissements (passage à l'échelle, cas délicat, extensibilité).
+#2213 | Steve Huynh | question | l7JHKa_Qocw 14:25 | Design Ticketmaster : comment garantir des sièges côte à côte ?
+Après entités (client, billet, événement), recherche et transaction, il creusait un point délicat : quatre billets achetés pour un concert à places assignées doivent être voisins, comment le modéliser ? Il ne cherchait pas la solution d'Amazon (il a dirigé son offre billetterie) mais une discussion utile. Les pires candidats détournaient vers un sujet préparé ou cherchaient un piège.
+#2217 | Steve Huynh | conseil | l7JHKa_Qocw 17:42 | Toujours penser à voix haute, dans les trois types d'entretiens
+Cela maximise la chance de recevoir un petit indice décisif en code, permet une vraie conversation en system design même en terrain inconnu, et montre son raisonnement en comportemental. L'ajouter explicitement à sa préparation.
+#2323 | John | anecdote | oNxRxSE_eog 22:04 | Se lancer sans préparation a coûté cher à John
+John a fait 12 à 15 entretiens en presque un an. Sûr de retrouver vite un poste, il a commencé tout de suite, dont Amazon en premier, où il s'est fait « crucifier » : trop peu préparé en system design et en conception de classes (le casier Amazon). Il n'arrivait plus à sortir de cet échec, même sur les questions de management où il se pensait fort.
+#2324 | John | anecdote | oNxRxSE_eog 24:15 | Comment John a comblé ses lacunes techniques
+Chez Anduril, un entretien de conception de classes (écrire une classe qui transfère un fichier vers le cloud) a révélé une faiblesse. Il s'est fait aider par un pair chez Netflix qui coache, puis s'est tourné vers l'ingénierie IA (piste AI engineering de ByteByteGo, communautés MLOps) et s'est mis à coder et construire, ce qui lui donnait plus de confiance que LeetCode. Il travaille maintenant avec une jeune startup.
+#2327 | Steve Huynh | critere | oNxRxSE_eog 26:28 | Apprendre quelque chose à l'intervieweur rend un entretien exceptionnel
+Ce qui fait passer de bon à exceptionnel est d'apprendre à l'intervieweur quelque chose sur un sujet qu'il connaît bien. Exemple : un candidat system development engineer a répondu à toutes les questions de code puis a appris à Steve beaucoup sur les systèmes, et a été embauché. Même chose pour le poste de responsable YouTube que Steve recrute ; c'est facile et peu probant si le recruteur ne connaît pas le domaine (la vente pour Steve).
+#2328 | Steve Huynh | methode | oNxRxSE_eog 28:06 | Préparer une question technique pointue pour « Avez-vous des questions ? »
+Trouver un billet ou une vidéo de l'entreprise lié à l'organisation visée, dire qu'on l'a trouvé intéressant, puis interroger la personne la plus technique du panel sur un aspect précis, survolé ou délicat. Cela signale le bias for action, la compréhension technique et la capacité à formuler une question impressionnante.
+#2675 | Steve Huynh (nom déduit) | conseil | v84Hqh6y1Zs 0:00 (extrait de oNxRxSE_eog) | Apprendre quelque chose à l'intervieweur rend un entretien exceptionnel
+Un candidat au poste d'ingénieur système avait répondu à toutes les questions de code, puis enseigné à l'intervieweur beaucoup de choses sur les systèmes : il a été embauché et a progressé très vite. Transformer un bon entretien en entretien exceptionnel consiste à apprendre à l'intervieweur quelque chose sur un sujet qu'il connaît pourtant bien.
+#2742 | Steve Huynh (nom déduit) | opinion | vjMJjIzowpI 0:00 (extrait de LLUldqkvS6g) | Face à la triche par IA : retour au tableau blanc ou IA autorisée avec barre plus haute
+La triche avec GPT s'est généralisée, y compris aux entretiens de code. Deux réponses possibles : refaire venir les candidats sur place devant un tableau blanc, ou autoriser explicitement l'IA et relever fortement l'exigence.
+#2758 | Steve Huynh | conseil | wc9gBBybgLw 5:30 | Ne pas laisser rouiller ses compétences d'entretien, en faisant passer des entretiens
+Steve a fait 850 entretiens techniques chez Amazon, formé des milliers d'ingénieurs et est bar raiser. Un entretien coûte environ 2 h à 2 h 30 (questions, entretien, compte rendu, débrief), mais c'est un levier car il entretient d'autres compétences rares.
+#2762 | Steve Huynh | conseil | wc9gBBybgLw 9:18 | Faire passer des entretiens ne prépare pas à en passer
+Cela aide un peu (écoute), mais ne pas préparer, c'est se voir échouer en direct. Une fois à l'aise, faire des entretiens périodiquement suffit ; plus de 100 par an, comme Steve certaines années, devient une charge et n'est plus un levier.
+#2763 | Steve Huynh | anecdote | wc9gBBybgLw 9:51 | Steve a raté un entretien interne faute de préparation
+Il y a dix ans, développeur senior très sûr de lui, fraîchement bar raiser, il voulait changer d'équipe et n'a pas préparé son entretien avec un senior principal, devenu distinguished engineer. Il a échoué lourdement et l'a su pendant l'entretien.

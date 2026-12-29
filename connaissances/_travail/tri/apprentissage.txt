@@ -1,0 +1,362 @@
+#21 | Invité (nom inconnu) | conseil | 0Oc-GQ6pXYM 0:00 (extrait de MFsYKQdcdz0) | Étudiants : apprendre l'ingénierie, pas seulement le code, avec l'IA
+La formation en informatique passera du code à l'ingénierie : juger si un système est modulaire, découplé et résilient, ce qu'on apprenait en senior, doit s'apprendre d'emblée. S'appuyer sur l'IA pour l'apprendre, car on devient chef d'équipe d'agents, sans la moitié des ennuis humains.
+#53 | Steve Huynh | methode | 0kMWWm3BnBQ 8:21 | Devenir expert d'une fonctionnalité dès sa sortie
+Surveiller les notes de version des technologies que vous utilisez : à la sortie d'une grande fonctionnalité, personne n'est expert, il n'y a ni bonnes pratiques ni documentation. Exemples : React Server Components, les opérateurs JSON path de Postgres, le cache côté client de Redis. Plongez tout de suite pendant que les autres attendent les tutoriels.
+#59 | Steve Huynh | methode | 0lOgFcMnJeI 0:45 | Prendre ses notes en quatre rubriques : faits, procédures, concepts, questions
+Sa méthode pour monter en compétence très vite : les faits (le quoi), les procédures (le comment, SOP, étapes de build et de déploiement), les concepts (les idées et leurs liens) et les questions, qui révèlent ce qu'on suppose savoir et ce qu'on ignore. Classer chaque information au moment où elle arrive, en réunion, lecture ou formation ; en cas de doute, la mettre dans les questions.
+#60 | Steve Huynh | conseil | 0lOgFcMnJeI 1:28 | Structurer l'information à l'arrivée, pas après coup
+Le cerveau organise mal l'information après coup ; lui donner un cadre dès le départ accélère nettement l'intégration et l'apprentissage, même sans rien faire d'autre.
+#96 | Steve Huynh | methode | 24zp6pabmrk 9:49 | Intégration : classer les termes inconnus, puis comprendre ce que font l'équipe et l'entreprise
+Dans ses notes, trier chaque terme inconnu en terme d'industrie, d'entreprise ou d'équipe, puis bâtir une compréhension conceptuelle. Les étapes sont les mêmes pour junior et senior, mais le senior doit aller plus vite car les problèmes ressemblent à ceux déjà vus.
+#153 | Steve Huynh | anecdote | 2_HxguGi3Ek 54:21 | Exclu de l'université, Steve est revenu en démontrant pourquoi ce serait différent.
+Mis en probation puis renvoyé, il a fait appel immédiatement et a été refusé. Au plus bas à l'idée de mourir sans diplôme, il s'est mis à la place de ceux qui décidaient : ils voulaient une raison crédible que les choses changent. Il a pris plusieurs mesures, a été réadmis et a figuré au tableau d'honneur ensuite.
+#163 | Invité (nom inconnu) | conseil | 2wAqjd-lgI8 0:00 (extrait de gZ2V5VtwrCw) | Bootcamp ou fac : surtout se rendre visible avec sa passion
+À un jeune ou à quelqu'un en reconversion : rester agréable et facile à aborder, laisser parler sa passion, publier des choses, streamer, participer, car sinon personne ne peut vous trouver.
+#164 | Invité (nom inconnu) | conseil | 2wAqjd-lgI8 0:40 (extrait de gZ2V5VtwrCw) | Augmenter sa surface de chance à la « loterie »
+La loterie n'est pas totalement aléatoire : on peut streamer sans demander la permission et les connaissances sont gratuites sur YouTube.
+#206 | Steve Huynh | conseil | 557a30Ss_44 6:39 | N'apprendre qu'une grande chose nouvelle par projet
+Choisissez la compétence ou technologie principale visée et gardez le reste dans votre zone de confort. Cumuler plusieurs nouveautés mène à l'échec.
+#241 | Stefan Mai | anecdote | 58mpmDJkFI8 32:38 | Passer au machine learning a demandé un gros travail en dehors du poste
+Voulant faire du ML sans occasion au travail, Stefan a appris, lu, mené des projets et participé à des compétitions Kaggle, où il a d'abord été très mauvais. Cela lui a montré qu'il contrôlait son destin, et il a fini chez Amazon par passer d'une équipe publicité à une équipe ML en supply chain.
+#253 | Stefan Mai | opinion | 58mpmDJkFI8 50:23 | Un bon professeur modélise votre raisonnement, pas seulement l'information
+L'IA fournit beaucoup d'informations mais construit mal l'intuition : le bon enseignant comprend comment l'élève pense, où il se trompe, et le guide.
+#255 | Stefan Mai | anecdote | 58mpmDJkFI8 53:11 | Certaines leçons ne s'apprennent qu'en production
+Ses fuites mémoire, revenant tous les 3 jours avec des effets catastrophiques pendant les astreintes, ont changé sa façon de concevoir d'une manière qu'aucune lecture ne reproduit.
+#285 | Steve Huynh | conseil | 5s5e-CVfKDw 4:57 | Principe 3 : laisser quelqu'un d'autre découvrir d'abord
+Être le premier est la façon la plus chère d'apprendre. Si le patron demande comment l'équipe peut utiliser l'IA et qu'on explore seul en plus de son travail, on promet une percée sur un délai, on paie chaque impasse et un échec entame sa confiance.
+#287 | Steve Huynh | methode | 5s5e-CVfKDw 6:37 | Trouver qui l'a déjà résolu et se le faire enseigner
+Chercher d'abord autour de son équipe puis élargir jusqu'à toute l'industrie : quelqu'un fait déjà ce qu'on demande. Se faire former par des gens quelques pas devant est l'un des moyens les plus simples d'opérer au niveau supérieur. Steve, qui a cessé de coder en 2024, fait ainsi rattraper ses deux ans par des amis.
+#314 | Steve Huynh | conseil | 6cxK0CCnfy8 8:15 | Reprendre des études seulement si on le regretterait ou si l'employeur visé l'exige
+Le crédentialisme recule : son entreprise accepte désormais bootcamps ou expérience équivalente au lieu du diplôme. La meilleure formation est de travailler avec des gens excellents. Un diplôme en parallèle coûte environ 15 h par semaine pendant deux ans, soit 1 500 h ; la moitié consacrée à des compétences demandées suffit pour travailler où l'on veut.
+#316 | Steve Huynh | conseil | 6cxK0CCnfy8 9:20 | Salarié, apprendre sur le temps de travail ; prestataire, non
+Pour ce qui touche au travail quotidien, un développeur salarié peut légitimement utiliser le temps de l'entreprise pour progresser. Un contractuel ou consultant est payé pour une tâche précise et ne doit pas rogner les heures facturées. Une partie du rôle de Steve consiste à suivre les nouvelles technologies.
+#355 | Maddy Zhang | conseil | 7FKNmNYAP-4 44:06 | Les réseaux sociaux comme source de tutoriels
+Elle regarde les vidéos d'amis créateurs et des tutoriels, par exemple installer un serveur MCP ou créer le sien ; le format rend engageant un sujet ennuyeux malgré sa faible capacité d'attention.
+#371 | Steve Huynh | methode | 7jKH8ROESz0 11:06 | Avant de prompter, regarder comment l'équipe a déjà fait, et pourquoi
+En arrivant dans une équipe : lire comment c'est fait, comprendre ce que dit un test existant, puis écrire le sien à leur manière avec l'IA. Sans figer le processus : on en est l'intendant, et connaître le pourquoi est ce que l'IA ne fait pas.
+#422 | Dave Anderson | methode | AJq-bo9tSCs 23:48 | Monter en compétence sur un domaine inconnu en faisant dessiner chaque ingénieur
+Arrivant à la tête du réseau AWS sans rien savoir du réseau, il a lu deux livres en entier avant de commencer, puis a demandé à chaque ingénieur de dessiner au tableau le réseau et tous les services. Cela lui permettait de repérer des incohérences, d'ouvrir de vraies discussions, et les principals lui ont enseigné le reste. Six mois plus tard, il participait aux appels opérationnels et rédigeait les messages de panne.
+#472 | Philip Su | conseil | BgE6yfblex0 39:16 | Choisir un employeur qui autorise l'IA, sous peine d'être disrupté
+Après cinq ans chez un employeur qui interdit ces outils, on se dessert : il imagine le ministère de la Défense comme exemple inventé. Être le seul développeur à ne pas savoir utiliser les LLM serait un gros problème.
+#502 | Demetri Spanos | exemple | DF5M5CJi9sM 5:31 | Garder la capacité d'écrire du code de qualité à la main, tout en utilisant l'IA
+Il suit environ sept ingénieurs au début de la vingtaine qui tiennent à savoir écrire du bon code à la main, ce qu'il présente comme une préférence personnelle et non une obligation. Au travail, ils font pourtant déjà environ 70 à 80 % avec l'IA et 20 à 30 % de relecture et retouches humaines, part d'IA qui ne fera sans doute que monter. Il y a dix ans il pouvait dire avec assurance d'investir dans Go ou Rust ; aujourd'hui, la seule certitude est qu'on ne peut pas ignorer l'IA.
+#503 | Demetri Spanos | conseil | DF5M5CJi9sM 8:14 | Ignorer les fondamentaux peut passer 2 ou 3 ans, mais coûtera ensuite
+Un junior pourrait sans doute négliger structures de données, algorithmes et matériel à court terme, car les modèles sont bons et les employeurs veulent des profils à l'aise avec les agents. Le risque est de ne pas savoir évaluer les réponses de l'IA dans trois ans, quand les tâches dépasseront le niveau junior. Une tâche junior est cadrée (une fonctionnalité, des bugs) avec un succès clair, alors que les choix d'un senior ont des conséquences longues et difficiles à mesurer.
+#556 | Demetri Spanos | methode | DF5M5CJi9sM 1:23:26 | Se tenir à jour en suivant directement des chercheurs
+Pour les derniers jours, il passe par X et en partie Bluesky, et suit des chercheurs comme Andrej Karpathy et Jeremy Howard. En partant d'eux et en suivant les recommandations, on tombe sur tout un groupe dont on observe les discussions au quotidien. Il ajoute des voix du métier sur l'aspect business, dont Steve.
+#563 | Steve Huynh | exemple | DtSDaD4L3p0 2:15 | Le levier personnel vient des compétences, pas des heures
+Alice traite deux fois plus de clients en travaillant de 9 h à 21 h six jours par semaine ; Bob en fait autant grâce aux macros Excel puis à Python et à l'automatisation, appris le soir et le week-end. Empiler des compétences pertinentes est le plus fort levier ; les heures extra restent pour quand il faut.
+#573 | Steve Huynh | methode | E0SfGdeVzQE 2:46 | Apprendre à apprendre plutôt que choisir le prochain langage
+On lui demande souvent quel langage ou framework apprendre, ou s'il faut devenir expert en IA. Il y aura toujours du neuf : mieux vaut travailler le méta-apprentissage pour apprendre plus vite.
+#578 | Steve Huynh | conseil | E0SfGdeVzQE 6:10 | Ne pas faire seulement ce dans quoi on est bon
+La facilité porte pendant les études et le début de carrière, puis ne tient plus. Il faut viser des compétences qu'on n'a pas encore, malgré l'inconfort, pour acquérir une vraie profondeur.
+#581 | Steve Huynh | methode | E0SfGdeVzQE 7:48 | Arriver dans un nouveau poste : accepter de ne pas tout comprendre
+Il a passé sa trentaine chez Amazon avec plus de 20 managers différents. La clé d'une intégration rapide est d'être à l'aise avec le flou et d'avoir des attentes réalistes sur la durée de montée en compétence.
+#595 | Steve Huynh | opinion | FCdFTStzmi8 0:00 | Les meilleurs ingénieurs ne peuvent pas laisser tomber une chose qui n'a pas de sens au travail
+C'est le trait commun que Steve a vu chez les meilleurs avec qui il a travaillé, en près de 20 ans chez Amazon, où il est devenu principal engineer et a obtenu la meilleure note de performance pendant des années. Les autres retournent aux tâches du sprint et reçoivent la même évaluation année après année. Il propose quatre principes : se laisser absorber par son travail, tenir pendant le creux, accepter que l'apprentissage soit pénible, et croiser ses obsessions.
+#596 | Steve Huynh | conseil | FCdFTStzmi8 0:34 | Plonger volontairement dans des sujets liés à son poste, pas dans n'importe quoi
+Une curiosité dirigée vers un bug étrange ou un système incompris de son travail fait avancer plus vite que presque toute autre compétence. Veiller jusqu'à 1 h sur du LeetCode paraît productif mais ne touche pas aux responsabilités du poste. Hors recherche d'emploi, c'est selon lui une perte de temps, comme les anecdotes sans rapport avec le travail.
+#597 | Steve Huynh | anecdote | FCdFTStzmi8 1:41 | Étudier le contrôle de congestion lui a permis de briller sur un problème d'une équipe voisine
+Dans l'équipe Prime Video Live Events, Steve a passé des jours à étudier le contrôle de congestion au niveau des protocoles TCP et HTTP, alors que le flux vidéo relevait de l'équipe playback. Quand il a fallu travailler avec elle sur des problèmes de disponibilité, il a pu contribuer presque immédiatement et a fait très bonne impression.
+#598 | Steve Huynh | methode | FCdFTStzmi8 2:14 | Choisir une chose incomprise au travail et regarder sous le capot
+On ne sait pas à l'avance ce qui va accrocher : regarder autour de soi, et une seule question suffit (comment le code arrive-t-il en production ? que se passe-t-il entre le clic sur le bouton de paiement et le colis livré ?). Le signal est une sensation que ne pas comprendre vous ronge : la suivre. Éviter les sujets sans rapport avec le poste.
+#601 | Steve Huynh | conseil | FCdFTStzmi8 5:34 | S'attendre à ce que l'apprentissage soit pénible
+On imagine une boucle où chaque séance est un peu meilleure ; en réalité on bute, on se sent idiot et on doute. Aborder l'apprentissage en s'attendant à souffrir le rend plus facile. Une pratique qui semble facile ne fonctionne pas : relire six fois un paragraphe sans comprendre indique qu'on est sur la bonne voie.
+#603 | Steve Huynh | methode | FCdFTStzmi8 6:40 | Choisir la pratique sans filet
+Prendre la version de l'exercice où l'on doit performer. Pour un nouveau sujet, écrire sur une page blanche tout ce qu'on sait puis vérifier soi-même les erreurs. Pour la communication, présenter à un collègue avant la réunion au lieu de relire ses notes.
+#756 | Steve Huynh | anecdote | IMiYawxC6EU 0:32 | Autodidacte entré chez Amazon au plus fort de la Grande Récession
+Steve a survécu à trois effondrements du secteur (bulle internet, Grande Récession, 2024) et est devenu développeur chez Amazon sans formation, preuve pour lui que c'est possible.
+#784 | Steve Huynh | conseil | KvAdErRPCvE 0:41 | Avouer qu'on ne sait pas, puis prouver qu'on apprend vite
+Les profils à haut potentiel ne savent pas tout, ils montent vite en compétence ; il a appris une vingtaine de langages et frameworks chez Amazon. Face à une lacune, l'assumer et montrer à quelle vitesse on la comble.
+#797 | Aneesh Chopra | methode | L4-sJcTr0YU 15:57 | Gardez un projet personnel comme châssis d'exploration
+Aneesh entretient des produits et applications personnels surtout pour avoir un support sur lequel tester les nouvelles technologies. S'il ne fallait faire qu'une chose : s'obséder des nouveaux produits et les essayer.
+#810 | Aneesh Chopra | conseil | L4-sJcTr0YU 28:07 | Fabriquez des choses pour former votre intuition
+Ayez des loisirs où vous créez (un clone de Tetris hier, un studio de jeu aujourd'hui), pas forcément pour entreprendre. Aneesh reconnaît que « faites plus de choses » est un conseil frustrant, mais créer est un exutoire et développe le jugement.
+#825 | Aneesh Chopra | opinion | L4-sJcTr0YU 40:10 | Un diplôme en informatique reste une bonne idée
+Les initiés (Stanford, Harvard) savent qu'il est très important, tandis que les médias annoncent la fin de l'informatique et découragent ceux qui sont hors de la bulle. Aneesh juge que c'est une erreur : c'est seulement un nouveau niveau d'abstraction.
+#852 | NeetCode | conseil | LLUldqkvS6g 25:02 | Travailler chez Google n'apprend pas tout : il faut apprendre par soi-même
+Il dit avoir appris plus en construisant NeetCode qu'au travail. Chez Google, les problèmes de systèmes distribués sont déjà résolus par des outils internes (Borg, Spanner) qu'on utilise sans comprendre ; hors de là on apprend à partir des principes.
+#854 | Steve Huynh | opinion | LLUldqkvS6g 28:22 | L'IA risque de priver les débutants du bricolage qui forme
+Il a beaucoup appris au lycée en faisant un Tetris en Visual Basic 6. Il se demande si le Steve de 16 ans l'aurait construit ou l'aurait généré d'un coup pour le montrer à ses amis.
+#856 | NeetCode | methode | LLUldqkvS6g 31:09 | Prendre l'IA comme premier pas, quel que soit le sujet à apprendre
+Elle peut servir de point de départ presque à chaque fois, mais l'essentiel reste d'apprendre comment on apprend, différemment selon la discipline.
+#857 | NeetCode | methode | LLUldqkvS6g 31:41 | Apprendre à programmer comme un jeu vidéo : essayer, se tromper, revenir
+Contrairement aux maths qui demandent de réfléchir très fort, on peut écrire du code de travers, le dupliquer, puis revenir apprendre. Valable quand le projet n'est pas critique. Il conseille aussi d'apprendre à apprendre et de faire ce qu'on aime.
+#858 | NeetCode | conseil | LLUldqkvS6g 32:14 | Étudiant : faire une appli complète, puis tenter quelque chose de difficile et d'original
+Une application CRUD déployée avec l'IA montre comment tout s'enchaîne ; ensuite il faut faire du neuf et du dur. Parler aussi aux professeurs et aux autres sans chercher à en tirer quelque chose.
+#870 | Casey Muratori (nom déduit) | opinion | LxvZx7VyLFg 0:00 (extrait de gZ2V5VtwrCw) | Hors des rares génies, il faut travailler et le montrer
+La réussite a deux faces : quelques personnes sont si bonnes qu'elles s'imposent (la personne ne s'y compte pas) ; les autres doivent travailler dur et montrer qu'elles pratiquent beaucoup pour qu'on leur donne leur chance.
+#887 | Steve Yegge | anecdote | MFsYKQdcdz0 24:54 | Six mois avant, il refusait net l'idée de coder sans IDE
+En apprenant que des ingénieurs d'Anthropic codaient en ligne de commande sans IDE, sa réponse fut un « non » catégorique ; dès qu'il a essayé, il a supprimé ses IDE. L'essai a renversé l'opinion.
+#893 | Steve Huynh | opinion | MFsYKQdcdz0 32:04 | Entre le diplôme et le rôle de chef d'équipe d'agents, il manque une marche
+Objection de Steve Huynh : le goût et le jugement nécessaires pour diriger des agents (voir un projet dérailler, faire les grands choix) viennent d'habitude avec 5 à 10 ans d'expérience.
+#894 | Steve Yegge | conseil | MFsYKQdcdz0 32:37 | Les étudiants doivent apprendre l'ingénierie, pas seulement le code, et tôt
+Le jugement sur la modularité, le découplage et la résilience, qu'on acquérait en devenant senior, doit s'apprendre dès le début. Étudiants et jeunes diplômés peuvent s'appuyer sur l'IA pour l'apprendre.
+#912 | Steve Huynh | anecdote | MHdPt46R6ec 0:32 | Steve code depuis la fin des années 80 et a 40 ans en 2022
+Ses deux parents étaient ingénieurs en électricité. Son premier ordinateur était un IBM XT 8088 avec deux lecteurs de disquettes, sans disque dur, avec 640 Ko de RAM, et il programmait en BASIC avec des numéros de ligne. Il est alors principal engineer L7.
+#984 | Peter Yang | exemple | OE4lIN235EQ 51:25 | Créer un jeu vidéo avec son enfant par dictée vocale
+La fille de Peter a fabriqué un jeu de maquillage en dictant à l'IA ce qu'elle voulait ; il recommande vivement cette activité à faire avec ses enfants.
+#1001 | Steve Huynh | methode | Ocr0bdB1d9M 13:12 | Désambiguïser : « si je continue à faire le travail, est-ce que ça finira par aboutir ? »
+Si oui, mettez les heures. Si non, arrêtez d'en ajouter : listez ce que vous ignorez, demandez-vous à quoi ressemble « terminé » et quelle est la plus petite version qui compte, puis allez chercher les réponses, surtout auprès des gens, jusqu'à pouvoir écrire les étapes. Une conversation avec la bonne personne peut remplacer un mois de tâtonnement.
+#1007 | Steve Huynh | methode | PIVxP3li-Kc 0:39 | Montrer son schéma à l'expert et lui tendre le stylo
+Un expert ne sait pas ce que vous savez : dessinez d'abord vos propres boîtes, même incomplètes. Au lieu d'une liste de questions, dites : « Voici ma compréhension de haut niveau de l'assemblage, où est-ce que je me trompe ? » puis donnez-lui le stylo. Les experts adorent corriger des schémas et détestent en créer de zéro ; les erreurs et manques apparaissent aussitôt.
+#1008 | Steve Huynh | conseil | PIVxP3li-Kc 1:19 | Accepter de paraître ignorant pour aller vite au tableau blanc
+Il faut du courage pour exposer son ignorance à quelqu'un de plus savant, mais c'est la réalité de la situation. Atteindre ce stade au plus vite, plutôt que mémoriser ou se perdre dans la doc, permet selon lui de contribuer en heures ou en jours.
+#1015 | Demetri Spanos (nom déduit) | conseil | Pp35Zdj04cU 0:00 (extrait de DF5M5CJi9sM) | Continuer à savoir écrire du code de qualité à la main
+En 2016, l'invité conseillait avec assurance d'investir dans Go ou Rust ; c'est plus difficile aujourd'hui à cause des outils d'IA. Il recommande, avec un certain succès apparent, de maîtriser l'écriture manuelle d'un code de grande qualité, même si son rôle dans l'industrie change.
+#1016 | Demetri Spanos (nom déduit) | chiffre | Pp35Zdj04cU 0:32 (extrait de DF5M5CJi9sM) | Travail actuel : 70 à 80 % par l'IA, le reste en relecture
+Les personnes qu'il mentore, même attachées à la compétence manuelle, font de plus en plus 70 à 80 % de leur travail avec l'IA, et 20 à 30 % en relecture et retouche humaines. Cette part de l'IA ne devrait qu'augmenter.
+#1029 | Steve Huynh | anecdote | Q9yTbdsL1aI 12:49 | Le piège de l'expert : enseigner sans plus apprendre
+Un coaché lui a demandé ce qu'il avait appris cette année et il n'a rien eu à répondre hormis le marketing. Comme un compte bancaire avec des retraits sans dépôts, on finit à court de capital ; c'est ce qu'il reprochait aux leaders techniques qui vivent sur leur acquis.
+#1030 | Steve Huynh | methode | Q9yTbdsL1aI 13:56 | Bloquer un créneau d'apprentissage sacré chaque semaine
+Le mercredi matin : ni création ni enseignement, seulement exploration et expérimentation (il apprend les animations avec Manim, ce qui le fait coder). Les meilleurs mentors sont d'éternels étudiants.
+#1041 | Steve Huynh | methode | QItzhtTQO9g 2:12 | Le bon conseil est un modèle mental accompagné de son pourquoi
+La bonne granularité : un cadre de pensée plus un argument convaincant sur la raison pour laquelle il mène au succès. En ajoutant ta situation personnelle au modèle, tu en tires tes propres objectifs et actions. À fuir : le conseil trop prescriptif (si une checklist suffisait à être promu, tout le monde serait PDG) et les formules creuses du type « work smarter not harder » sans explication.
+#1042 | Steve Huynh | critere | QItzhtTQO9g 3:18 | Un récit de réussite n'est pas un conseil
+Raconter comment on a réussi n'est pas conseiller, surtout si le secret tient à la chance. Si la personne ne t'a même pas demandé ce que tu as vécu, elle te fait sans doute du conseil autobiographique. Imiter robotiquement les actions de quelqu'un qui a réussi est un piège : rien ne garantit le même résultat.
+#1043 | Steve Huynh | methode | QItzhtTQO9g 3:52 | Trier les conseils d'une même personne et les tester
+Chacun donne un mélange de bons et de mauvais conseils, inutile de tout prendre : un divorcé peut très bien repérer les signaux d'alerte d'une relation sans savoir en réussir une. Entraîne ton filtre en testant les conseils comme des hypothèses. Le bon conseil paie sur la durée ; sinon, corrige ton modèle mental et recommence.
+#1192 | David Markley | methode | RhGbvprFzGw 1:41:41 | Apprendre avec une IA qui ne donne jamais la réponse complète
+Avec son fils diplômé, il a modifié le prompt pour que l'IA indique quoi regarder au lieu de donner la solution, avec un système de tickets où David joue le product manager. Comprendre le code généré, comment il passe à l'échelle, et la conception système.
+#1193 | David Markley | conseil | RhGbvprFzGw 1:41:41 | Acquérir d'abord les bases, puis utiliser l'IA sur l'architecture
+Son fils voulait tout faire seul ; David soutient l'acquisition des bases. Il faut ensuite comprendre le code qu'on n'écrit pas, comment il passe à l'échelle, et la conception système au-delà du LLM.
+#1221 | Michael Novati | opinion | S9ioPP-n-iI 21:07 | Alterner études courtes et apprentissages en entreprise serait la meilleure façon de former des juniors
+Face à l'IA, les diplômés en informatique et bootcamps peinent à acquérir l'expérience exigée. Il propose environ un an d'études, puis un an d'apprentissage avec entreprise et mentor, puis retour aux études. Le modèle de Waterloo (5 ans, 6 stages alternés) produit des nouveaux diplômés équivalents à des ingénieurs de niveau intermédiaire. Cela suppose un soutien public plus large.
+#1225 | Michael Novati | opinion | S9ioPP-n-iI 27:15 | Le modèle économique des bootcamps privés de zéro à un fonctionne mal
+Malgré des frais d'environ 20 000 à 25 000 dollars, les marges sont faibles et de bons instructeurs coûtent cher. Les ingénieurs très seniors gagnent des sommes à sept chiffres et n'ont pas d'intérêt à enseigner, donc les bootcamps embauchent leurs propres diplômés, qui manquent de jugement. L'exception positive qu'il cite : un bootcamp où les élèves observaient des seniors sur des contrats payés, dont environ cinq sont aujourd'hui chez Google.
+#1226 | Steve Huynh | opinion | S9ioPP-n-iI 29:58 | L'apprentissage exige un grand écart avec le maître, ce qui ne passe pas à l'échelle
+Un apprenti sert sous un compagnon ou un maître, pas sous quelqu'un d'à peine plus avancé. La pyramide des niveaux en big tech étant très plate, ceux qui enseigneraient le mieux à grande échelle n'ont aucune incitation économique à le faire.
+#1230 | Michael Novati | conseil | S9ioPP-n-iI 35:28 | Le goût et le jugement se construisent par les erreurs, que les seniors devraient raconter
+Les juniors prennent les seniors pour infaillibles, alors que Novati dit avoir grandi en se trompant, par exemple en mettant une équipe en colère. Il cite les revues SEV de Facebook, où un large panel analyse en détail une panne : ce qui a cloché avant, pendant et après. Les seniors devraient être plus ouverts sur leurs échecs.
+#1231 | Michael Novati | opinion | S9ioPP-n-iI 36:32 | La prochaine avancée pourrait venir du partage des échecs
+Les modèles apprennent surtout sur des réponses correctes à imiter. Documenter les échecs et en tirer un apprentissage collectif, idéalement entre entreprises, ferait progresser l'industrie.
+#1279 | Steve Huynh | chiffre | UAzQZdttdsA 2:44 | Ce qu'on a oublié se réapprend bien plus vite
+Ebbinghaus, à la fin du XIXe siècle, a mémorisé des syllabes sans sens puis mesuré pendant six ans le temps économisé en les réapprenant. Même après un long délai on ne repart pas de zéro, et la mémoire s'efface moins vite aux apprentissages suivants. En 2022, des vers à qui il avait fallu environ quatre heures pour apprendre à fuir une bactérie ont réappris en 15 minutes, soit environ 94 % de temps économisé.
+#1280 | Steve Huynh | methode | UAzQZdttdsA 3:50 | Pour un examen : rappel actif et répétition espacée
+Quand il faut vraiment retenir pour une date précise, se tester avec des cartes (flash cards) et espacer les révisions, par exemple à une heure, un jour, une semaine et un mois. Mais la vie professionnelle n'a pas de date d'examen, contrairement à l'école.
+#1281 | Steve Huynh | opinion | UAzQZdttdsA 4:23 | Traiter sa vie professionnelle comme l'école, en accumulant tout, freine la carrière
+Il est tombé dans ce piège : croire que remplir sa tête le rendait très intelligent. Garder des connaissances prêtes à l'emploi coûte du temps et de l'énergie, qui sont limités, et bloque d'autres choses parce qu'on reste accroché au passé.
+#1307 | Steve Huynh | conseil | UxgGrO9GBvY 5:32 | Être intimidé par des collègues plus expérimentés est normal et c'est un bon endroit où être
+Un L4 a typiquement moins de 2 ans d'expérience, un L5 de 2 à 10 ans ou plus : l'écart équivaut à un diplôme en plus. Steve recommande d'être un petit poisson dans un grand bassin : on voit les meilleurs travailler et cela déteint. Revenir à un périmètre confortable fait stagner, ce qui est bien plus douloureux à 5 ans d'expérience.
+#1336 | Steve Huynh | anecdote | Vx4-6cDYvAs 0:40 (extrait de s0h3nkvx-cQ) | Livreur de journaux à 12 ans : sa première leçon d'ownership
+Il livrait 40 journaux avant 7 h à Seattle, les ensachait les jours de pluie et les posait sur le paillasson, face vers le haut, soit environ cinq minutes de plus. Deux semaines après son départ, des clients se plaignaient que le remplaçant jetait les journaux trempés dans les buissons.
+#1337 | Steve Huynh | exemple | Vx4-6cDYvAs 0:40 (extrait de s0h3nkvx-cQ) | « Je ne sais pas, mais je trouve qui peut répondre avant ce soir »
+En réunion, « je ne sais pas, ce n'est pas mon service » laisse la question en plan. La bonne réponse : « Je ne sais pas de tête, mais je vais trouver qui peut répondre et je reviens par mail en fin de journée. » Presque pas de travail en plus, mais on est retenu comme fiable ; l'ownership fait étiqueter « haut performeur ».
+#1347 | Invité (nom inconnu) | conseil | WgBHtTluWSA 0:00 (extrait de L4-sJcTr0YU) | Pour débuter avec l'IA : essayer tous les produits
+Le conseil numéro un aux débutants est d'essayer tous les produits et nouveaux modèles importants, pour se forger sa propre intuition à partir de sources primaires. Avoir des projets à soi fournit un châssis pour tester la technologie. Même un usage encore peu sophistiqué vaut la peine.
+#1357 | Steve Huynh | methode | Wgb3xWca_UQ 8:06 | Pour une compétence, observer le travail réel et faire un retour honnête
+Évaluer la qualité et le niveau sur pièces : dans la même entreprise, rien n'empêche de lire un document du mentoré (hors entreprise, partager du code est souvent interdit). Donner un retour franc et actionnable, puis vérifier régulièrement qu'il est appliqué et le clarifier, car la réalité est plus cahoteuse que prévu.
+#1400 | Sundas Khalid | anecdote | XvtuW0UN4aA 5:05 | Première marche : l'examen TOEFL préparé en convalescence avec un bébé
+Anglais langue seconde, elle a d'abord préparé le TOEFL tout en se remettant et en s'occupant de son bébé, puis a commencé au community college quand son fils a eu huit mois. Elle avait appris l'anglais en regardant des séries comme Friends.
+#1401 | Sundas Khalid | anecdote | XvtuW0UN4aA 6:09 | Apprendre l'anglais avec la série Friends
+Elle ne parlait pas anglais à son arrivée et l'a appris en regardant des séries, ce qui explique selon elle son peu d'accent. Certains mots lui résistent encore, comme Massachusetts.
+#1449 | Steve Huynh | opinion | _LsreBQ4NF8 0:34 | Un diplôme d'informatique n'est pas nécessaire
+Un diplôme ne fait pas de mal aux étudiants et un bootcamp convient à ceux qui aiment un cadre, mais on peut faire une très belle carrière sans : Steve n'a pas de diplôme d'informatique et presque tout s'apprend gratuitement en ligne.
+#1450 | Steve Huynh | conseil | _LsreBQ4NF8 1:08 | Maîtriser la ligne de commande et un langage à fond, sans craindre d'en changer
+Le langage choisi importe peu ; on peut en changer sans coût irrécupérable, la syntaxe venant vite une fois les concepts compris. Apprendre aussi git, qui sauvegarde le code et sert au travail en équipe.
+#1451 | Steve Huynh | opinion | _LsreBQ4NF8 1:40 | Vouloir un métier bien payé est une raison aussi valable qu'une autre
+La motivation importe peu, seule compte l'envie ; ignorer ceux qui critiquent l'effet de mode. Il dit que le monde a besoin de plus de programmeurs (2022).
+#1453 | Steve Huynh | conseil | _LsreBQ4NF8 3:20 | Tester son code, chercher de l'aide et expliquer aux autres
+Les tests évitent qu'un correctif casse autre chose et sont la marque d'un bon développeur (sauf dans le jeu vidéo, dit-il en plaisantant). Trouver quelqu'un dans la vraie vie pour répondre à ses questions, et expliquer à d'autres pour consolider ce qu'on sait.
+#1454 | Steve Huynh | question | _LsreBQ4NF8 3:52 | Comment un pro ferait-il cela ?
+À se demander en permanence : le but est de devenir un professionnel payé, pas seulement de connaître un langage. Les débutants se focalisent sur « ça marche » ; il faut apprendre à quoi ressemble le bon (apprenti, compagnon, maître).
+#1455 | Steve Huynh | methode | _LsreBQ4NF8 4:25 | Apprendre par projets juste au-delà de son niveau, avec un cimetière de projets
+Dire « je veux construire un hello world en Rust » plutôt que « regarder des vidéos sur Rust ». On est dépassé quand on ne sait même plus formuler sa question ; on peut alors abandonner en notant où l'on en était, les concepts manquants viendront plus tard. Les projets finis servent aussi sur le CV.
+#1456 | Steve Huynh | conseil | _LsreBQ4NF8 5:31 | La programmation est un sport d'équipe : faire des hackathons
+Une fois les bases acquises, les hackathons montrent comment opèrent des gens plus expérimentés et ce que c'est que livrer sous pression.
+#1479 | Carlos Arguelles | conseil | _ToZs0OVAUs 27:03 | Apprendre à apprendre, car le savoir technique se périme
+Il a appris Pascal, Cobol, Lisp et les mainframes : tout cela est obsolète. Ce qui reste, c'est la curiosité et la capacité à changer vite. Il s'inquiète pour ceux qui refusent l'IA générative ou de nouveaux langages.
+#1540 | Ethan Evans | conseil | aTshQwxKk4Q 6:50 | Mieux vaut un choix au hasard que la paralysie
+À celui qui a l'ambition mais ne sait pas quoi faire : ne pas rester bloqué à analyser ; choisir quelque chose, même bête, apprend quand même.
+#1542 | Ethan Evans | question | aTshQwxKk4Q 7:57 | « Qu'est-ce que je fais déjà le week-end ? » pour trouver sa voie
+La question révèle ce qui passionne sans effort. Relance : comment rendre cela utile au travail, comment les cercles du diagramme de Venn peuvent-ils se recouper ? C'est là, selon Ethan, que vient la percée.
+#1656 | Steve Huynh | anecdote | eawHgYNFn3Q 0:00 | Chez Amazon, on le parachutait dans des équipes en difficulté et il devait avoir un impact vite
+En près de 20 ans comme ingénieur puis principal, il rejoignait des équipes aux gros problèmes, parfois dans des domaines inconnus, face à des ingénieurs pointus qu'on ne pouvait pas baratiner. Il considère la montée en compétence rapide comme la compétence la plus importante de sa carrière.
+#1657 | Steve Huynh | methode | eawHgYNFn3Q 1:38 | Classer ses notes d'onboarding en quatre seaux : faits, procédures, concepts, questions
+Tout savoir ne se traite pas pareil. Créer quatre titres dans ses notes et classer chaque information au moment où on la reçoit, car on organise mal après coup. En cas de doute, mettre dans « questions » : elles portent des hypothèses sur ce qu'on sait ou ignore.
+#1658 | Steve Huynh | methode | eawHgYNFn3Q 4:59 | Faits : séparer la mémoire de travail de la référence
+Mémoire de travail : nom et but de l'équipe, noms des choses, parties prenantes, à revoir chaque jour jusqu'à les savoir (Anki pour ce qui doit être juste du premier coup). Référence : codes d'erreur, identifiants partagés, à consulter au besoin. Par défaut en référence, et on promeut ce qui revient souvent.
+#1659 | Steve Huynh | methode | eawHgYNFn3Q 6:38 | Procédures : les exécuter sous supervision le plus tôt possible au lieu de les relire
+Lire des SOP en attendant d'être prêt est un piège. Demander à être présent quand quelqu'un les déroule, ou mieux, à conduire pendant qu'il regarde. Les gens difficiles à réserver trouvent alors du temps.
+#1660 | Steve Huynh | exemple | eawHgYNFn3Q 6:38 | Demander à doubler l'astreinte dès la deuxième semaine
+Les nouveaux évitent l'astreinte (on call) faute de se sentir prêts, alors qu'elle soulage l'équipe. Une bonne demande : accompagner l'astreinte, ou être astreint secondaire et appeler si on n'y arrive pas. Steve répondrait avec enthousiasme.
+#1661 | Steve Huynh | methode | eawHgYNFn3Q 7:46 | Concepts : un schéma de boîtes et flèches de 12 boîtes au maximum
+Sur Excalidraw ou papier, dessiner les composants et étiqueter les liens (envoie des données à, dépend de, déclenche). Au-delà d'environ 12 boîtes, on se noie dans les détails : regrouper en boîtes plus abstraites.
+#1663 | Steve Huynh | methode | eawHgYNFn3Q 9:24 | Dessiner son modèle à un expert puis lui tendre le feutre
+Présenter sa compréhension à haut niveau (12 boîtes maximum) et le laisser corriger : les experts adorent corriger un schéma, pas en créer un. On vise les cinq composants clés et leurs liens avant de mémoriser ce qui se consulte, et on monte en compétence en heures plutôt qu'en semaines.
+#1664 | Steve Huynh | methode | eawHgYNFn3Q 9:56 | Ne jamais effacer les questions : les marquer répondues
+La liste trace la progression (de « que fait cette API ? » à « comment gère-t-elle la limitation de débit au Black Friday ? »), fait apparaître des motifs, sert à intégrer le prochain arrivant et donne le meilleur cadre pour un document ou une présentation.
+#1665 | Steve Huynh | critere | eawHgYNFn3Q 10:31 | Le signe qu'on n'est plus le nouveau : un expert dit que l'équipe cherche aussi la réponse
+Quand votre question fait dire aux experts qu'ils essaient eux-mêmes d'y répondre, vous êtes à la frontière du savoir de l'équipe. La plupart connaissent bien leur tranche et avancent avec une information partielle, d'où la possibilité de les rattraper vite.
+#1681 | Christophe Bisciglia | opinion | efC1_kSIGhA 18:18 | Une certification peut servir de crédibilité en milieu de carrière
+Les certifications Hadoop, qu'il trouvait drôles au départ, étaient prisées surtout par des gens en milieu de carrière voulant monter d'un cran. Elles leur permettaient de dire à leur direction qu'ils maîtrisaient le sujet et de demander à mener un projet.
+#1733 | Chris Brown | opinion | frqiUkjxAOE 21:26 | Avec l'IA, on programme en exprimant une intention et l'apprentissage devient incertain
+Sa génération apprenait à chaque erreur parce que tout se faisait à la main, ligne par ligne. Aujourd'hui on exprime une intention et beaucoup de choses restent derrière le rideau. Il ne sait pas comment un jeune développeur peut acquérir de l'expérience dans ces conditions.
+#1734 | Steve Huynh | anecdote | frqiUkjxAOE 21:58 | L'argument d'un invité : les outils d'IA n'ont pas de courbe d'apprentissage
+Un invité plus jeune soutenait que s'il dormait deux ans, il serait à jour sur le nouvel outil de codage en trois jours environ. Interrogé, Chris juge impossible de parier sur ce que sera le paradigme : les prédictions à 5 ou 10 ans se sont souvent trompées.
+#1745 | Chris Brown | opinion | frqiUkjxAOE 35:42 | Les vraies compétences viennent des cicatrices, pas des livres
+Chris, revenu à l'électronique, constate que des concepts simples sur le papier échouent de cinq façons en pratique. Le choix d'une résistance ou d'un condensateur au tantale ne sort pas d'un livre mais d'expériences qui ont mal tourné.
+#1766 | Tuomas Artman | anecdote | g8iO2Z-oJDY 1:42 | Abandon de l'université après une semaine pour apprendre en travaillant
+En 1996, en Finlande, son premier cours était de la programmation en Pascal alors que Java et Internet arrivaient. Il a quitté au bout d'une semaine, a trouvé un emploi de programmation de CD-ROM multimédia et a constaté en quelques semaines qu'il apprenait bien plus au travail.
+#1767 | Tuomas Artman | conseil | g8iO2Z-oJDY 3:55 | Aujourd'hui, faire ses études, et les faire vite
+Il ne conseillerait pas à un jeune de 18 ans de 2026 d'abandonner comme lui. L'université donne en accéléré ce qu'il faut au quotidien et enseigne désormais des langages réellement utilisés (Java, Swift, Kotlin). Son cas tenait à une époque où l'on apprenait bien plus seul.
+#1811 | Casey Muratori | anecdote | gZ2V5VtwrCw 2:13 | Entré chez Microsoft au lycée grâce à quelqu'un de sa ville, au lieu d'aller à l'université
+Il programmait seul chez lui, avant l'Internet grand public. Un habitant de sa ville parti chez Microsoft, qui y avait du poids, lui a obtenu un stage d'été alors qu'on ne prenait pas de lycéens. Les rencontres faites là ont changé sa trajectoire ; il juge que c'était de la pure chance et que sans cela il serait simplement allé à l'université.
+#1812 | Casey Muratori | anecdote | gZ2V5VtwrCw 3:19 | Stagiaire sans encadrement, il aurait eu besoin d'une main ferme
+La personne censée encadrer les stagiaires n'était pas là et on lui a confié au hasard une petite bibliothèque de lecture de curseurs animés, vite terminée. Indiscipliné et n'ayant jamais connu le monde du travail, il aurait eu besoin que quelqu'un lui montre comment faire ; l'été a surtout été du chaos.
+#1814 | Casey Muratori | opinion | gZ2V5VtwrCw 11:03 | Une entrée dans le métier demande à la fois du travail visible et quelqu'un qui donne une chance
+Sauf pour le petit groupe de gens exceptionnels, percer a deux faces : travailler beaucoup et le montrer, pour qu'on croie que vous méritez une chance, et croiser une personne plus expérimentée qui décide de la donner. Il y a donc une part réelle de chance. Muratori a lui-même eu un stage chez Microsoft au lycée grâce à un habitant de sa ville, puis est allé travailler avec les gens rencontrés là-bas au lieu d'aller à l'université.
+#1816 | Casey Muratori | conseil | gZ2V5VtwrCw 13:16 | Débutant : rester agréable et laisser sa passion se voir pour élargir sa surface de chance
+Muratori dit ne pas savoir trancher entre bootcamp, autoformation et diplôme. Son seul conseil : être agréable et facile à aborder, éviter ce qui rebute ceux qui pourraient vous donner une chance, publier des choses, streamer en codant, participer, car sinon personne n'a de moyen de vous trouver. La surface d'exposition possible n'a jamais été aussi grande et personne n'a besoin de demander la permission.
+#1817 | Casey Muratori | conseil | gZ2V5VtwrCw 14:25 | Les outils et le savoir sont gratuits : se laisser porter par la curiosité et produire
+Ordinateur ou téléphone, outils gratuits, YouTube : des ressources qui n'existaient pas autrefois sont accessibles presque partout, même dans des régions très pauvres. Quelle que soit la motivation, on peut simplement faire quelque chose pour être remarqué.
+#1822 | Steve Huynh | opinion | gZ2V5VtwrCw 20:31 | Un « nerd » aime quelque chose au point de se moquer du regard des autres
+Pour Steve, la passion peut porter sur le code, un jeu, un manga, le bois ou la musique : ce qui compte est de vouloir comprendre ce qui se passe. Dans le métier, on veut quelqu'un qui se passionne ainsi pour le code.
+#1845 | Casey Muratori | opinion | gZ2V5VtwrCw 46:31 | Ce qui l'intéresse est de comprendre et d'écrire le code lui-même
+Qu'une IA recrée Quake 2 ne l'attire pas : il veut savoir comment marche le texture mapper et le réécrire, aujourd'hui avec du SIMD adapté au matériel actuel. L'IA ne lui servirait que d'assistant pour des tâches qu'il ne voulait pas faire, comme des vérifications.
+#1890 | Steve Huynh | anecdote | gd_q_evF6QI 18:40 | Sa crédibilité est son atout le plus précieux, il entretient donc les bases
+Steve dit suivre des cours sur les modèles de langage pour rester à jour hors de son domaine : se tromper sur les bases en réunion ou en vidéo coûte beaucoup de crédibilité.
+#1908 | Steve Huynh | methode | hKpY693YUo8 7:08 | Devenir expert via les notes de version d'une technologie déjà utilisée
+Lire les release notes de la dernière version, repérer une fonctionnalité peu connue même si on ne comprend pas tout, l'apprendre jusqu'à l'implémenter dans un petit projet, traiter les cas limites, puis publier un article ou une vidéo. La profondeur se trouve là où il n'y a plus de tutoriel.
+#1966 | Arjay McCandless | conseil | hOYzvUQKq8s 1:19:05 | Avoir un ou deux projets perso pour pousser l'IA à fond, puis ramener au travail ce qui est raisonnable
+Un projet où l'on peut tout lâcher (app gratuite, jeu rêvé) sert à trouver la limite de ce que l'IA sait faire ; on redescend ensuite à un niveau prudent au travail. Cela permet de rester à la pointe et devant les autres.
+#1967 | Arjay McCandless | conseil | hOYzvUQKq8s 1:20:10 | Même en poste dans une big tech, construire de zéro avec des outils extérieurs
+Pour un SDE II chez Amazon, Google ou Meta : un projet perso fait découvrir d'autres outils et modèles que ceux imposés en interne (Kiro, Muse) et travailler sans les garde-fous de l'écosystème. Beaucoup d'ingénieurs n'ont jamais fait du zéro à un : ils maintiennent, migrent ou ajoutent un endpoint, alors qu'on peut désormais monter un service web complet en une après-midi.
+#1988 | Kevin | conseil | hQPrILnHlpQ 12:14 | Apprendre les détails à fond dès la première fois
+Ingénieur chez Google, il apprenait au début juste assez (20 % ou moins) pour finir la tâche. Il la ratait ou la faisait inefficacement, devait recommencer et apprendre quand même les détails. Creuser d'emblée les concepts sous-jacents évite ce temps perdu et donne un savoir rare, utile toute la carrière.
+#1998 | Steve Huynh | conseil | hQPrILnHlpQ 26:09 | Regarder des conseils donne l'illusion de progresser : en appliquer un
+Le point commun des créateurs est qu'ils agissent, pas au hasard : ils recueillent des idées, choisissent avec soin puis avancent d'un pas décidé. Il propose de choisir son conseil préféré et de s'engager à l'appliquer, pour être quelqu'un qui fait et pas seulement qui sait.
+#2024 | Steve Huynh | conseil | hmxrOkhUWZ4 6:51 | Un site CRUD relié à une base est un bon premier projet
+La plupart des applications sont des applications CRUD (créer, lire, modifier, supprimer). Choisir un framework front et y brancher différentes bases fait comprendre le fonctionnement des applis et des sites. Exemples : suivi de recettes, listes de tâches, notes.
+#2039 | Steve Huynh | conseil | hxMBqYhY9Rs 7:07 | Poser tôt les questions de base plutôt que d'avancer sans comprendre
+Certains des meilleurs ingénieurs que Steve connaît refusent d'avancer tant qu'ils n'ont pas compris concepts et contexte. Demander en réunion, surtout au début, peut sembler trahir son ignorance, mais il vaut mieux bâtir la base tôt que de révéler tard qu'on ignore les fondamentaux.
+#2040 | Steve Huynh | exemple | hxMBqYhY9Rs 7:39 | Un distinguished engineer cherche exprès les pièces où il n'est pas l'expert
+Expert mondial des systèmes d'exploitation dans les années 80, il a voulu apprendre les bases de données et s'est entouré d'experts, dont les inventeurs des bases relationnelles ; en 2 ans il était de classe mondiale, publiait et menait le groupe. Il a refait la même chose avec le réseau. Ce qui impressionne Steve est l'attitude : voir l'expertise autour de soi comme une chance.
+#2042 | Kun Chen | question | i8xSpSwm-90 1:05 | « Qu'ai-je su faire ce mois-ci que je ne savais pas faire le mois dernier ? »
+Cette question mensuelle détecte la stagnation tôt. Attendre une promotion manquée est un indicateur très tardif : on a déjà perdu au moins un an.
+#2043 | Steve Huynh | methode | i8xSpSwm-90 2:11 | Chaque début de mois, écrire « à la fin du mois, je saurai… »
+Une nouvelle capacité par mois, évitant à la fois une compétence par an et l'apprentissage éparpillé à chaque nouvel outil. La formuler comme une action (déployer une application, diagnostiquer un incident de production, concevoir un système), pas comme un sujet (« apprendre Kubernetes »). Après un an, douze progrès tangibles.
+#2053 | Steve Huynh | anecdote | i8xSpSwm-90 11:34 | La compétence la plus profonde : se réinventer
+En près de 20 ans, le poste pour lequel on l'avait embauché a disparu au moins six fois (outils, produits, langages). Ont réussi ceux qui devenaient vite utiles dans un domaine inconnu. Carlos Arguelles s'est reconstruit trois fois et l'IA raccourcit la durée de vie du savoir.
+#2064 | Steve Huynh | opinion | j8T2mDmrmBg 3:18 | Il n'y a pas d'âge limite pour apprendre à coder
+On vit plus longtemps et changer de métier à 50 ans n'est pas rare. À l'entretien comme en réunion, personne ne connaît votre âge exact ; une fois embauché comme junior avec les compétences, personne ne s'en soucie.
+#2068 | Steve Huynh | conseil | j8T2mDmrmBg 7:09 | Nouveau dans une équipe : comprendre avant de vouloir avoir un impact
+Le défaut des nouveaux chez Amazon est de vouloir contribuer trop tôt. Prendre au moins quelques semaines pour saisir le contexte, les dynamiques d'organisation et les concepts de l'équipe. Ceux qui changent tout dès l'arrivée ne sont pas bêtes, ils manquent d'information.
+#2092 | Steve Huynh | conseil | jvxvPGz0RA4 6:40 | Payer des coachs, et en changer jusqu'à trouver le bon
+Il a des coachs de golf, de communication et de vietnamien. Il y a beaucoup de mauvais coachs ou de styles incompatibles, donc il faut continuer à essayer. Un bon coach a vu beaucoup de gens, sait où l'on bloque et quelles techniques ajouter.
+#2109 | Aneesh Chopra (nom déduit) | opinion | kNGQ5zqrVgg 0:00 (extrait de L4-sJcTr0YU) | Un diplôme en informatique reste très précieux
+Les initiés (Stanford, Harvard) savent que le diplôme en informatique compte énormément, alors que les médias annoncent sa fin et découragent ceux qui sont déjà hors de la bulle. La personne juge que c'est une erreur : l'IA n'est qu'un nouveau niveau d'abstraction.
+#2124 | Steve Huynh | conseil | kmnG5Fy8kEs 1:36 | Ne pas avoir peur de poser des questions de débutant : l'équipe veut que vous réussissiez
+On attend que le nouveau grandisse assez pour rentabiliser le temps investi, et aider à la montée en compétence est récompensé par les employeurs : tout le monde y gagne, mais seulement si vous demandez. Beaucoup se souviennent aussi d'avoir été débutants.
+#2125 | Steve Huynh | methode | kmnG5Fy8kEs 2:10 | Poser des questions sans agacer : écouter la réponse et avancer
+Ne pas redemander sous une autre forme ce qui a déjà été répondu (« j'ai réuni les ingrédients, et ensuite ? » alors que la recette a été indiquée). Revenir avec un blocage précis à l'étape 3 montre qu'on a écouté et avancé seul.
+#2126 | Steve Huynh | methode | kmnG5Fy8kEs 2:42 | Apprendre à pêcher : anticiper la question suivante et regrouper
+En demandant aussi où sont rangées toutes les recettes, on saura démarrer la tâche suivante seul, et on acquiert une réputation de débrouillard qui apprend vite.
+#2127 | Steve Huynh | opinion | kmnG5Fy8kEs 3:48 | Un débutant ne peut pas distinguer l'ignorance du code de l'équipe de sa propre inexpérience
+Même « faut-il écrire des tests unitaires, avec quelle couverture ? » dépend du code et de la philosophie de l'équipe. Une base de 2,5 ans avec 10 personnes représente environ 25 années-personnes de décisions et de styles ; seul le temps permet de démêler. Le logiciel en entreprise est un sport d'équipe.
+#2136 | Steve Huynh | anecdote | kmnG5Fy8kEs 10:56 | Il a eu 18 managers en 17 ans : on est « le nouveau » bien des fois
+À chaque changement (remplacement ou mutation), il devait revérifier les attentes et souvent apprendre un nouveau code et de nouveaux collègues.
+#2139 | Steve Huynh | conseil | kmnG5Fy8kEs 12:38 | Profiter du statut de nouveau pour poser des questions « idiotes »
+On a un laissez-passer, et ces questions ont parfois un effet inattendu et important sur la direction de l'équipe. Comme on sera souvent nouveau, mieux vaut apprendre à bien questionner.
+#2224 | Steve Huynh | methode | lbhnKnzb3I4 4:24 | Lire 1 à 4 heures par jour de travail pour former son goût
+Documents de conception d'équipes, livres de productivité, articles de recherche, nouvelles technologies. Celui qui fige sa liste de morceaux, ou croit qu'un seul framework suffit, se dépasse.
+#2238 | Steve Huynh | methode | mV-JSdeMSn0 1:41 | Triez ce que vous apprenez en quatre seaux
+Au lieu de lire la doc de la page 1 à la fin : les faits (équipes, systèmes clés, parties prenantes) à mémoriser, en résumant agressivement avec un LLM ; les procédures, apprises en faisant sous supervision ; les concepts, à comprendre ; et les questions.
+#2239 | Steve Huynh | conseil | mV-JSdeMSn0 2:13 | Apprenez les procédures en faisant, pas en lisant
+SOP, build, déploiement : on les apprend en pratiquant avec quelqu'un à côté. Pour l'astreinte, suivez la personne de garde plutôt que de lire toutes les procédures.
+#2240 | Steve Huynh | anecdote | mV-JSdeMSn0 3:22 | Les concepts se transfèrent d'un domaine à l'autre
+Le catalogue de livres de Search Inside the Book lui a resservi pour la billetterie de concerts (artiste, tournée, concert ou siège comme objet central ?) puis pour Prime Video : mêmes questions de SKU, fusion de données, erreurs de métadonnées, localisation.
+#2241 | Steve Huynh | methode | mV-JSdeMSn0 3:55 | Dessinez votre modèle mental et faites-le corriger par un expert
+Placez le concept central au milieu, reliez des boîtes avec des liens nommés (dépend de, active, est un type de). Plus de 12 boîtes, vous êtes trop dans le détail. Montrez-le à un expert : il repère les erreurs, environ 10 fois plus vite qu'une explication depuis zéro.
+#2243 | Steve Huynh | methode | mV-JSdeMSn0 7:47 | Créez des boucles de retour rapides
+Face à une nouvelle base de code, ne la lisez pas des semaines : faites un petit changement, écrivez un test, faites vérifier votre compréhension après quelques heures. Livrez un MVP, demandez la revue tôt, partagez le brouillon ; la vitesse d'itération compte plus que la qualité du premier essai.
+#2244 | Steve Huynh | exemple | mV-JSdeMSn0 8:54 | Rejoignez tôt l'astreinte avec un filet
+Ceux qui voulaient 6 mois de lecture avant l'astreinte montaient moins vite que ceux qui la rejoignaient tôt : une semaine d'observation puis secondaire, appelé seulement si le primaire ne s'en sort pas. La possibilité d'être appelé force à apprendre les systèmes critiques et les problèmes fréquents à partir d'incidents réels.
+#2246 | Steve Huynh | conseil | mV-JSdeMSn0 10:02 | Prenez des projets un peu au-delà de vos capacités, avec un soutien
+Intermédiaire, prenez du travail de senior ; portez-vous volontaire sur une technologie inconnue, postulez avant d'avoir toutes les qualifications. Condition : quelqu'un à qui poser des questions et qui vous recadre, pour ne pas vous noyer.
+#2247 | Steve Huynh | methode | mV-JSdeMSn0 11:09 | La qualité de vos questions mesure votre apprentissage
+Les questions passent de « que fait ce système ? » à « pourquoi cette architecture ? que se passe-t-il si ce composant tombe ? ». Tenez une liste de tout ce qui vous vient, même bête. Vous êtes à niveau quand un expert répond qu'on cherche justement à le savoir.
+#2248 | Steve Huynh | methode | mV-JSdeMSn0 12:15 | Tenez un document de questions en quatre sections
+Répondables seul, à rechercher, à poser à quelqu'un, sans réponse connue : les questions descendent au fil de l'apprentissage. Ne les supprimez jamais, marquez-les répondues ; elles servent à accueillir les nouveaux et à structurer vos documents et présentations.
+#2249 | Steve Huynh | conseil | mV-JSdeMSn0 12:48 | Avec un expert, exposez votre compréhension et demandez à être corrigé
+Au lieu de demander qu'on vous explique, dites : « voici ce que je crois qui se passe, est-ce juste, qu'est-ce qui manque ? ».
+#2250 | Steve Huynh | methode | nlRNc2YbwR4 0:00 | Tenir un « dossier de montée en compétence » quand on rejoint une équipe
+Au lieu de noter les termes inconnus et de demander leur sens, créer un modèle avec trois rubriques (terminologie, concepts, contexte historique), dupliqué dans un même document pour chaque organisation : son équipe (la plus grosse section), les équipes voisines, l'organisation élargie et l'industrie si elle est nouvelle. Chaque apprentissage va dans la bonne section, expliqué de façon autonome. Les mises à jour se raréfient quand on est au niveau ; partager ensuite le dossier avec les nouveaux arrivants.
+#2251 | Gergely Orosz | conseil | o7Asyo9s2_M 3:49 | Continuer à construire pour ne pas devenir un commentateur de seconde main.
+Il n'est plus employé mais maintient des intégrations d'API pour sa newsletter et un projet annexe, où il teste les outils d'IA ; les agents réussissent parfois, souvent non. Cela lui donne un avis informé.
+#2253 | Gergely Orosz | anecdote | o7Asyo9s2_M 7:06 | Arrivé senior Android chez Uber sans connaître Android.
+Deux semaines avant son arrivée, son manager lui a demandé de faire de l'Android ; il avait fait iOS et Windows Phone. Il est arrivé avec un livre d'introduction, a promis à sa mentor d'apprendre vite, et est devenu tech lead assez rapidement sur le projet. Il avait auparavant accepté une boucle backend organisée par erreur.
+#2264 | Gergely Orosz | methode | o7Asyo9s2_M 20:14 | Combler ses lacunes techniques en notant tout ce qu'on ne comprend pas en réunion d'architecture.
+Manager d'une équipe mobile et backend sans connaître les systèmes distribués ni Python, il a assisté aux réunions d'architecture, noté chaque concept inconnu (cohérence forte ou faible, durabilité, idempotence), demandé aux gens puis cherché lui-même, et lu beaucoup de RFC. En quelques mois il comprenait.
+#2266 | Steve Huynh | opinion | o7Asyo9s2_M 21:20 | Aujourd'hui on peut tout apprendre : rester non technique est un choix.
+Tout manager est capable de comprendre ces sujets s'il y consacre le temps. Sans cela, il reste bloqué à attendre son conseiller technique, sur des décisions qui touchent plusieurs équipes.
+#2342 | Anjali Viramgama | methode | p5-ldzaAa5E 1:08 | Apprendre en enseignant, même sans élève
+Elle a remarqué en donnant des cours particuliers qu'elle apprend le mieux en enseignant. Sans élève, elle se parlait à elle-même pour s'expliquer les concepts, puis a pris des notes simplifiées et les a publiées.
+#2358 | Anjali Viramgama | conseil | p5-ldzaAa5E 22:06 | Sortir de la boucle des tutoriels et certificats : faire un vrai projet à soi
+Le principal blocage des étudiants internationaux qu'elle coache (plus de 200) est de consommer passivement cours sur cours. Il faut mettre les mains dedans : en recopiant un tutoriel pas à pas, on ne rencontre pas les bugs imprévus qui font comprendre.
+#2360 | Anjali Viramgama | conseil | p5-ldzaAa5E 23:43 | Choisir un projet utile dans sa vie réelle
+Exemple : un petit script qui extrait les vidéos qui marchent sur les réseaux, en une quinzaine de minutes, utile pour elle et formateur. Il n'y a pas de liste universelle, l'industrie est trop large.
+#2361 | Anjali Viramgama | methode | p5-ldzaAa5E 24:50 | Rejoindre un projet de recherche, même en commençant par le README
+Dès la première année, elle est allée voir professeurs et doctorants en proposant son aide. Retoucher un README oblige à lire et comprendre le code ; après quelques mois on suggère un ajout et on participe vraiment. La recherche demande de la patience et offre des humains qui débloquent vite, contrairement aux idées de projets faisables en un week-end ; l'open source est une autre voie.
+#2362 | Steve Huynh | conseil | p5-ldzaAa5E 26:30 | Le savoir est devenu gratuit : ce qui compte est de produire un résultat utilisable
+Autrefois il fallait acheter un livre à 50 dollars sans savoir s'il servirait. Aujourd'hui les explications sont gratuites et la connaissance perd de sa valeur ; pour entrer dans l'industrie, chercher à livrer quelque chose qui marche.
+#2365 | Steve Huynh | opinion | p5-ldzaAa5E 29:17 | Rien ne remplace le bureau entouré de gens plus forts
+On progresse au contact de collègues plus intelligents que soi dans certains domaines. Anjali ajoute qu'à Seattle, entre événements et collègues de Microsoft ou Amazon, on apprend de chacun.
+#2366 | Anjali Viramgama | anecdote | p5-ldzaAa5E 31:31 | Un caissier devenu program manager chez Microsoft après un an et demi de mentorat
+Il voulait être program manager sans savoir coder. Elle l'a poussé à apprendre les bases de la tech et l'a suivi chaque semaine pendant un an à un an et demi ; il est aujourd'hui chez Microsoft.
+#2369 | Anjali Viramgama | conseil | p5-ldzaAa5E 35:22 | Se donner 6 à 12 mois avant d'abandonner une compétence difficile
+Les premiers mois sont pénibles et on se dit qu'on n'est pas passionné : c'est normal, c'est pourquoi la compétence paie. Attendre six mois à un an avant de décider qu'elle n'est pas pour soi.
+#2371 | Anjali Viramgama | opinion | p5-ldzaAa5E 36:30 | L'université de quatre ans reste un accélérateur d'accès, au prix de son coût
+Elle admet être partiale : sans elle, elle n'aurait pas eu la discipline. On y a du temps, des pairs, des groupes de recherche, des hackathons, des stages et des salons où entrer est bien plus facile qu'en postulant en ligne parmi des millions d'étudiants. Les autodidactes très disciplinés réussissent aussi.
+#2372 | Anjali Viramgama | opinion | p5-ldzaAa5E 38:12 | Un bootcamp est possible mais exige une discipline énorme
+Elle n'en a pas fait. Les concurrents ont étudié quatre ans ou plus, et la profondeur sera valorisée puisque tout le monde peut prompter du générique. Steve conseille d'y entrer en visant d'être le meilleur de la promotion, puis d'étudier seul en plus.
+#2379 | Steve Huynh | conseil | ps1-vlRidV4 0:00 | Les quatre langages qu'il choisirait : C, Python, JavaScript, Java
+C pour comprendre ce qui se passe sous le capot ; Python pour l'IA et la data, avec une syntaxe facile pour débuter ; JavaScript pour tout le front-end ; Java pour un emploi solide en entreprise, avec beaucoup d'offres, typage fort et JVM omniprésente. Steve dit programmer depuis plus de 30 ans et connaître plus de 15 langages.
+#2381 | Kun Chen | methode | q3ca41YIZjc 0:33 | Le test mensuel : qu'est-ce que je sais faire ce mois-ci que je ne savais pas faire le mois dernier ?
+Si pendant quelques mois on n'a pas de bonne réponse, on ne grandit plus, même si on fait les mêmes choses plus vite. Deux issues : chercher avec son manager des missions qui étirent, ou acquérir une expérience complètement différente. Il faut raccourcir encore la période à mesure que l'IA fait évoluer les outils, sans forcément changer d'entreprise (2:12).
+#2383 | Kun Chen | anecdote | q3ca41YIZjc 2:45 | Programmer avant 10 ans, sur papier
+Il a découvert l'ordinateur sur le portable de sa mère, puis dans un camp d'été où, faute d'ordinateurs, on écrivait le code au tableau et sur papier et le professeur le saisissait. Au lycée, il a construit des sites et des applications, puis des logiciels de triche pour un MMO qu'il vendait.
+#2384 | Kun Chen | anecdote | q3ca41YIZjc 7:08 | Son expérience est venue de ses projets plus que de l'université
+En informatique à l'université, il dit avoir peu appris des cours et surtout construit sans arrêt avec quelques amis en dortoir. En troisième année, il a réussi un test de Microsoft et obtenu un stage d'été, puis y a pris son premier emploi.
+#2385 | Kun Chen | anecdote | q3ca41YIZjc 10:27 | Comprendre un grand système prend des années
+Au moteur de recherche de Microsoft, il comprenait chaque élément du grand diagramme sans voir comment ils s'assemblaient à grande échelle. Il a traité les problèmes de ses composants et il lui a fallu environ 2 à 3 ans pour avoir la vue d'ensemble. C'est normal pour un nouveau.
+#2415 | Kun Chen | conseil | q3ca41YIZjc 51:35 | Construire une centaine de projets personnels plutôt qu'un seul
+Avant Microsoft, il avait probablement construit une centaine de jouets, certains vendus, beaucoup pour le plaisir. Ils exposent à des technologies et outils absents du poste principal, surtout en grande entreprise où la pile se fige (52:08).
+#2477 | Demetri Spanos | opinion | rMi8-c1T0Ao 6:38 | Pour la première fois, on peut obtenir la réponse sans construire la compréhension qui va avec
+Avant, chaque avancée majeure se « méritait » : il fallait bâtir les fondations pour l'atteindre. L'IA sépare le résultat du processus qui forme l'intuition. Des mathématiciens partent dans les labos d'IA, et une piste serait que des humains réécrivent les résultats pour reconstituer l'intuition.
+#2478 | Demetri Spanos | opinion | rMi8-c1T0Ao 8:16 | Comprendre comment ça marche reste précieux même quand le résultat suffit
+Même si l'on accepte d'utiliser un médicament efficace sans connaître son mécanisme, savoir pourquoi il agit a de la valeur pour la société. Sur l'anesthésie, des patients conscients en apparence inconscients montreraient qu'il reste quelque chose à comprendre.
+#2492 | Demetri Spanos | opinion | rMi8-c1T0Ao 40:17 | Construire des tests que le prochain modèle rendra inutiles peut être du temps perdu
+Ses anciennes évaluations sont désormais réussies. Il hésite à en bâtir de nouvelles, car personne ne sait ce que les modèles sauront faire dans trois mois.
+#2499 | Demetri Spanos | opinion | rMi8-c1T0Ao 46:53 | L'IA rend les juniors difficiles à évaluer
+Si le travail rendu sur un cas test ou un projet de 3 mois est surtout produit par l'IA, on apprend peu sur la personne. Il le voit en droit, en génie civil et en programmation, et cela complique la responsabilité professionnelle (licences comptables, juridiques, médicales). Il n'a pas de solution.
+#2512 | Steve Huynh | methode | rMi8-c1T0Ao 1:03:19 | Associer juniors et seniors pour diriger les agents ensemble
+Modèle qu'il a entendu proposer : de petites équipes où le junior pilote les agents avec le senior, pour recevoir son expérience du logiciel. Il note que les profils expérimentés tirent le plus des agents.
+#2515 | Steve Huynh | exemple | rMi8-c1T0Ao 1:05:30 | Le shadowing intensif comme formation : l'exemple de MrBeast
+MrBeast aurait formé des gens qui le suivaient en permanence pendant six mois, jusqu'à pouvoir prendre de grandes décisions à sa place. Steve demande l'équivalent sans les excès pour former des juniors en entreprise.
+#2516 | Demetri Spanos | conseil | rMi8-c1T0Ao 1:06:03 | L'apprentissage de type compagnonnage est le moyen le plus rapide de former des gens très qualifiés
+Il le défend depuis des années et pense que le mentorat personnel comptera encore plus, car les compétences techniques distinguent de moins en moins un junior. Limites : il faut pouvoir se le payer et avoir des seniors dont le tempérament supporte la friction d'avoir des apprentis autour d'eux.
+#2517 | Demetri Spanos | conseil | rMi8-c1T0Ao 1:06:35 | Pour un junior, la technique seule distingue de moins en moins
+La transmission par mentorat personnel a toujours compté et comptera davantage ; au niveau débutant, les compétences techniques différencient moins.
+#2519 | Steve Huynh | opinion | rMi8-c1T0Ao 1:07:41 | Les compétences de prompting se périment vite
+Des créateurs vendent des « skills » pour tirer le meilleur des LLM, mais le modèle suivant absorbe souvent cet avantage, ce qui rend le titre de généraliste IA flou.
+#2520 | Demetri Spanos | conseil | rMi8-c1T0Ao 1:08:16 | Ne pas trop investir dans les outils qui vont changer vite
+Conseil qu'il donne aux juniors : tout ce qui est un outil ou un processus posé par-dessus l'IA risque d'être remplacé dans l'année (il estime à environ 80 % des workflows élaborés actuels). MCP en est un exemple : très demandé, puis beaucoup moins évoqué.
+#2535 | Steve Huynh | anecdote | s0h3nkvx-cQ 7:10 | Les journaux trempés de son successeur lui ont appris ce que vaut l'appropriation.
+Livreur de 40 journaux à 12 ans, il mettait cinq minutes de plus pour les emballer les jours de pluie et les poser sur le paillasson, face vers le haut. Deux semaines après son départ, des clients se plaignaient de journaux trempés ou éparpillés, et certains refusaient de payer.
+#2539 | Steve Huynh | anecdote | s0h3nkvx-cQ 9:24 | Il a voulu quitter l'équipe car il se sentait dépassé ; son manager l'a fait former, et ce projet a mené à sa première promotion.
+Première année chez Amazon sur le système de commandes, sans rien connaître des systèmes distribués, il a d'abord voulu faire semblant puis a avoué à son manager, qui a répondu que personne n'était né avec ce savoir et l'a mis avec un senior. Documentation, schémas d'architecture et un million de questions ; en un mois il contribuait.
+#2540 | Steve Huynh | critere | s0h3nkvx-cQ 9:56 | Ce n'est pas ce qu'on sait, mais la vitesse à laquelle on apprend.
+Il a appris environ 20 langages et frameworks depuis ses débuts, quand Amazon tournait surtout en Perl. Les gens à haut potentiel choisissent très sélectivement ce qu'ils visent, puis mettent toute leur énergie à monter en compétence vite.
+#2562 | Casey Muratori | opinion | suZ2Gt6i8do 18:06 | Pour donner un avis informé sur l'IA, il faudrait la pratiquer tous les jours
+Il se tient à l'écart des recommandations car son avis serait totalement non informé. Pour conseiller, il voudrait tenter chaque jour des choses extrêmes, comme un essaim d'agents construisant un compilateur.
+#2609 | Casey Muratori | opinion | suZ2Gt6i8do 1:19:49 | Il programme pour trouver de nouvelles façons de faire, donc il doit le faire lui-même
+Il n'utilisera pas d'assistant de code pour du vrai travail dans les cinq ans : la question n'est pas la qualité produite mais son envie. Une IA conçue pour aider à découvrir des algorithmes serait imaginable, mais personne ne la construit aujourd'hui.
+#2627 | Steve Huynh | conseil | uUKAVfIahCY 4:21 | Pour acquérir une compétence, chercher de nouveaux yeux plutôt que plus de savoir
+Observer les autres pour comprendre : pourquoi son code est toujours impeccable, pourquoi elle dit toujours la bonne chose devant les partenaires, comment il trouve le temps de faire des vidéos avec un emploi à plein temps.
+#2745 | Steve Huynh | methode | vuHe7pKT67c 0:00 | Demander « Est-ce que je peux conduire pendant que tu regardes ? »
+Chez Amazon, il a vu des nouveaux disparaître des semaines dans des centaines de pages de runbooks et rester pas prêts. Pour tout processus documenté, demander à observer la prochaine exécution, ou mieux à la faire soi-même sous les yeux d'un expérimenté. La personne qui n'avait jamais le temps en trouve soudain.
+#2746 | Steve Huynh | conseil | vuHe7pKT67c 0:40 | Apprendre une procédure en la faisant avec un expert
+Chaque minute passée à vous former lui fera gagner du temps. En pratiquant accompagné, on pose toutes ses questions, on apprend à quoi faire attention ou quoi ignorer, on obtient ce qui n'est pas écrit et on corrige la documentation sur-le-champ.
+#2751 | Steve Huynh | conseil | wc9gBBybgLw 1:07 | Acquérir des compétences rares, précieuses et demandées
+D'après Cal Newport (So Good They Can't Ignore You), ce « capital de carrière » rend recherché : on devient si bon qu'on ne peut plus vous ignorer. Une compétence peut être rare parce que difficile, ou parce que presque tout le monde la fait mal ou la néglige ; pas besoin d'années de pratique pour toutes.

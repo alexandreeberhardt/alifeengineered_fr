@@ -1,0 +1,149 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Pourquoi le réseau compte",
+   "fiches": [
+    {
+     "ids": [
+      561,
+      1568
+     ],
+     "titre": "Le réseau est sous-estimé par les techniciens : qui vous connaissez compte beaucoup",
+     "detail": "« Ce n'est pas ce qu'on sait mais qui on connaît » est très vrai et contrarie les profils techniques ; Ethan a mis longtemps à l'admettre. Les bonnes personnes ouvrent des portes à qui elles apprécient et en qui elles ont confiance, plutôt qu'au plus intelligent ou brillant qu'elles ne connaissent pas. Steve ajoute que renforcer son réseau avec autant d'effort que le reste aurait un bien plus grand effet de levier."
+    },
+    225,
+    2373,
+    2375,
+    2421,
+    498,
+    1701,
+    1685
+   ]
+  },
+  {
+   "titre": "Obtenir recommandations, pistes et renseignements",
+   "fiches": [
+    {
+     "ids": [
+      56,
+      1905
+     ],
+     "titre": "Obtenir une recommandation par ses contacts : conseil d'abord, recommandation ensuite",
+     "detail": "Cherchez vos relations dans l'entreprise et demandez une recommandation. Sur LinkedIn, chercher les employés de l'entreprise, regarder les relations communes et demander une introduction à la personne commune. Même sans connaître personne, contactez des ingénieurs de l'équipe qui recrute, intéressez-vous sincèrement à leurs défis. Ne pas réclamer tout de suite la recommandation : demander sur quoi travaille l'équipe, ce qu'elle cherche, comment se préparer, la stack, le processus ; à la fin, demander s'il veut bien vous recommander. Au pire ils ignorent ; la plupart acceptent, d'autant qu'il y a souvent une prime pour eux, et ils suivent votre candidature."
+    },
+    {
+     "ids": [
+      1714,
+      2528,
+      2740
+     ],
+     "titre": "Tout le monde a un réseau : dire ce qu'on cherche et entretenir ses liens, y compris hors tech",
+     "detail": "Le réseautage n'est pas supplier tout le monde pour un emploi mais garder des liens solides avec les gens qu'on connaît. Expliquez à famille et amis le poste visé : un oncle qui ignore tout de l'informatique peut connaître beaucoup de monde (par exemple à son église) et faire passer le mot. Contactez les camarades de fac ou de bootcamp pour conseils, pistes et recommandations ; demander n'a rien d'étrange, et ceux qui peuvent aider le feront, car les rôles pourront s'inverser. Donnez aussi : aidez quelqu'un à coder, présentez deux personnes."
+    },
+    2716,
+    2714,
+    2725,
+    621,
+    1671,
+    1246
+   ]
+  },
+  {
+   "titre": "Créer et entretenir les liens",
+   "fiches": [
+    {
+     "ids": [
+      579,
+      2474
+     ],
+     "titre": "Entretenir ses amitiés et ses contacts, par exemple avec un mème d'anniversaire",
+     "detail": "Se faire des amis devient plus dur avec l'âge : il faut faire des efforts pour en créer et garder les liens, avec au moins une conversation par an, un message d'anniversaire ou un mème. L'anniversaire est un moment naturel pour entretenir une relation ; au lieu d'un message ennuyeux, envoyer un mème, car l'humour crée un lien plus fort."
+    },
+    1182,
+    1433,
+    {
+     "ids": [
+      1278,
+      2374
+     ],
+     "titre": "Trois messages par jour : une personne admirée, un senior d'une entreprise visée, un pair",
+     "detail": "15 minutes chaque jour (chaque matin). 1) À quelqu'un qu'on admire, sans attendre de réponse, en disant ce qu'on admire et pourquoi, et proposer un café (le CEO de HackerRank a répondu). 2) À un ingénieur senior ou manager d'une entreprise visée, en expliquant pourquoi on mérite un stage. 3) À un pair, avec une offre réciproque de mise en relation avec les recruteurs (présenter son recruteur de Meta contre celui de Google). Ce troisième type a eu le plus d'impact : les pairs répondent le plus et se dispersent ensuite partout."
+    },
+    791,
+    1036,
+    871,
+    1534,
+    789,
+    1813
+   ]
+  },
+  {
+   "titre": "Présence en ligne, communautés et visibilité",
+   "fiches": [
+    {
+     "ids": [
+      868,
+      2352,
+      2353
+     ],
+     "titre": "Avoir une présence en ligne avant d'en avoir besoin : au moins un post par semaine",
+     "detail": "Même sans vouloir devenir influenceur : on ne peut pas réapparaître sur LinkedIn seulement quand on cherche un emploi, écrire à des contacts perdus de vue depuis six ans et espérer une réponse. Au minimum, publier une fois par semaine, cinq minutes (le week-end par exemple). LinkedIn est le plus simple (texte, programmation). Sujets : ce sur quoi on travaille, un article intéressant résumé ou partagé, un projet (sans rien de confidentiel, au besoin seulement les compétences apprises). Les gens savent ce qu'on fait et des opportunités arrivent en messages privés."
+    },
+    1248,
+    1909,
+    2354,
+    587,
+    {
+     "ids": [
+      867,
+      2768
+     ],
+     "titre": "Suivre Twitter pour voir arriver les nouvelles tech en premier, en filtrant le bruit",
+     "detail": "Après des années à ne pas comprendre Twitter, NeetCode y voit un espace brut où, une fois le spam filtré, on suit les débats tech. Les grosses nouvelles et événements majeurs du secteur y sortent parfois avant le Wall Street Journal ou le New York Times. Steve ajoute qu'il faut accepter d'être le filtre et se méfier des hallucinations de Grok."
+    },
+    866,
+    1403,
+    349
+   ]
+  },
+  {
+   "titre": "Choisir de qui prendre conseil",
+   "fiches": [
+    {
+     "ids": [
+      1038,
+      1340
+     ],
+     "titre": "Prendre conseil et chercher un mentor une à deux marches au-dessus de soi",
+     "detail": "Pour juger un conseil, regarder le contexte : qui le donne et comment. Idéalement, la personne est une à deux progressions de carrière plus loin que soi. La répartition des niveaux est une pyramide très plate : trois marches au-dessus ou plus, les gens sont rares, occupés et très sollicités. Viser le niveau suivant sans sauter d'étapes : un junior travaille à devenir intermédiaire, pas senior. Un mentor peut même être au même niveau que vous ; écrire à un distinguished engineer est prématuré et un peu irrespectueux. Steve s'applique le test : principal engineer chez Amazon, ses conseils valent pour quelqu'un de la tech qui vise senior, staff ou principal, pas pour devenir acteur."
+    },
+    1977,
+    1978,
+    1976,
+    1039,
+    775,
+    569
+   ]
+  },
+  {
+   "titre": "Travailler avec un mentor, un coach ou un sponsor",
+   "fiches": [
+    {
+     "ids": [
+      1341,
+      1348
+     ],
+     "titre": "Distinguer sponsor, coach et mentor",
+     "detail": "Le sponsor use de son autorité pour créer des occasions (vous faire entrer dans une formation). Le coach évalue où vous en êtes et propose un plan d'action sur mesure (par exemple : apprendre à concevoir des systèmes à grande échelle). Avec un mentor, c'est le mentoré qui arrive avec un sujet précis, et le mentor raconte comment il a fait dans une situation proche. « Je ne suis pas promu, fais quelque chose » appelle un sponsor ; « je ne sais pas pourquoi » un coach ; « je dois devenir un meilleur chef d'équipe » un mentor. Un mentorat prolongé peut tourner au coaching, mais c'est le mentoré qui fournit le point de départ."
+    },
+    1343,
+    1342,
+    1344,
+    1345,
+    1346,
+    1352,
+    2093
+   ]
+  }
+ ]
+}

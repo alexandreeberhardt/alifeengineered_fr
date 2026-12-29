@@ -1,0 +1,279 @@
+{
+ "sous_themes": [
+  {
+   "titre": "La relation avec le manager : ce qu'elle décide",
+   "fiches": [
+    {
+     "ids": [
+      627,
+      1584,
+      1874,
+      2303,
+      2709
+     ],
+     "titre": "La relation avec le manager est la plus importante et la plus critique au travail",
+     "detail": "Selon Steve, c'est la relation la plus importante : un bon manager peut faire décoller une carrière, un mauvais l'étouffer. Elle enclenche un cercle vertueux ou vicieux : mauvaise, on n'obtient pas les meilleurs sujets, on s'investit moins, les problèmes de performance s'accumulent et on redoute le bureau ; bonne, on reçoit du bon travail et on donne le meilleur. Le manager n'est pas une partie prenante comme les autres : il attribue les projets, rédige les évaluations et plaide, ou non, pour la promotion. Steve regrette d'avoir réparti son attention à parts égales entre haut, bas et côtés ; la plupart des gens sous-investissent cette relation. Il a mis longtemps à comprendre qu'il vaut mieux être apprécié que bon : avec le soutien de quelqu'un qui a du pouvoir, on encaisse beaucoup, même quand tout s'écroule autour. Cela reste à reconstruire souvent : il a eu plus de 20 managers chez Amazon en 13 ans, dont le même pendant les cinq dernières années ; avec autant, on tombe forcément sur des toxiques. Un manager qui vous soutient, politiquement habile et qui sait faire avancer les choses, rend le travail formidable ; un mauvais (mauvais communicant, peu compétent, difficile) n'est pas compensé par le salaire. Colin confirme que la plupart de ceux qui changent d'emploi fuient leur manager."
+    },
+    {
+     "ids": [
+      108,
+      1304,
+      2144
+     ],
+     "titre": "Sans le soutien du manager, la promotion ne passe pas",
+     "detail": "La relation avec le manager est la plus importante pour la prochaine promotion, et c'est le plus grand obstacle à la promotion senior que Steve ait vu. Le manager doit se mouiller, prendre un risque pour vous et fournir un travail en plus, dont rédiger le document de promotion. Il ne le fait que pour des gens en qui il a confiance, pas pour quelqu'un avec qui la relation est mauvaise, et ne le peut pas s'il est incompétent. Sans son soutien, la promotion est quasi impossible. Avec un excellent manager, restez ; avec un manager incompétent ou avec qui vous ne vous entendez pas, partez."
+    },
+    {
+     "ids": [
+      109,
+      1106
+     ],
+     "titre": "Diagnostiquer la relation, puis la réparer ou changer de manager",
+     "detail": "Avant de viser la promotion, diagnostiquer sa relation avec son manager. Bonne et soutenante : on est bien parti. Tiède, ou le manager ignore qu'on veut être promu : la renforcer. Mauvaise, ou résistance, refus ou report : essayer de la réparer, sinon changer d'équipe ou trouver un manager qui soutient, ou obtenir le niveau par un poste ailleurs. On ne réclame pas la promotion, on demande ce qu'il faut. Sans manager qui offre des occasions de faire ses preuves, même le plus talentueux ne sera pas promu."
+    },
+    1585,
+    1644,
+    {
+     "ids": [
+      1586,
+      1645
+     ],
+     "titre": "On ne monte pas de groupe graduellement : il faut épater",
+     "detail": "Faire la même chose un peu mieux ne suffit pas pour être reclassé : une hausse de 25 % laisse au milieu du classement. Il faut enthousiasmer le manager par des actions précises et impressionnantes qui l'obligent à revoir son jugement. La relation avec le manager est la plus importante au travail : elle décide des augmentations et de la survie aux licenciements. Ethan Evans, ancien VP chez Amazon, disait aimer avoir de très bons principals sous ses ordres car ils le faisaient paraître meilleur VP."
+    },
+    2143
+   ]
+  },
+  {
+   "titre": "Reconnaître un bon, un mauvais ou un manager toxique",
+   "fiches": [
+    624,
+    2634,
+    927,
+    626,
+    2779,
+    2777,
+    2778,
+    2700,
+    2708,
+    831,
+    {
+     "ids": [
+      1306,
+      1876
+     ],
+     "titre": "Manager ou collègue toxique : sonder le skip-level et préparer son départ",
+     "detail": "Les managers peuvent être peu performants à tous les niveaux, et un comportement toxique change rarement à court terme (un collègue toxique ne change probablement pas). Parler au manager du manager pour savoir si ce comportement est acceptable, en signalant qu'on n'est pas seul concerné, et lui demander ce qu'il compte faire. Écarter quelqu'un prend de l'ordre de 6 mois : être patient au début. Si le skip ne voit pas de problème ou que rien ne sera fait, le comportement est toléré : chercher une autre équipe ou entreprise, et partir devient une décision facile."
+    },
+    1305,
+    {
+     "ids": [
+      1012,
+      2258,
+      2259
+     ],
+     "titre": "Deux contre-modèles chez Gergely : le manager qui dit toujours « bon travail » et le micromanager",
+     "detail": "Chez Microsoft, un manager très encourageant lui donnait toujours des pouces levés en one-on-one, puis il a eu une évaluation moyenne sans que le manager puisse dire quoi améliorer, tandis qu'un collègue plus insistant et un peu meilleur était promu. Leçon : l'absence de conflit n'est pas un signe de bon management ; un manager qui dit toujours « bon travail » peut s'en ficher, et on ne félicite pas si on ne le pense pas. L'équipe suivante avait un manager très investi qui micromanageait : tech lead d'un projet de trois semaines, Gergely a signalé en semaine 2 un petit risque de retard avec son plan pour le corriger, et le manager, débutant, a immédiatement pris la main. Il a tiré de ces deux managers opposés la liste de ce qu'il ne ferait pas : ni indifférence ni micromanagement."
+    },
+    434,
+    432,
+    1561
+   ]
+  },
+  {
+   "titre": "Clarifier les attentes et demander du retour",
+   "fiches": [
+    {
+     "ids": [
+      496,
+      497,
+      1116
+     ],
+     "titre": "Au « continue comme ça », demander un retour précis",
+     "detail": "Ce retour est courant et relève d'un leadership paresseux : il ne donne aucune information utile pour progresser. Ne pas repartir avec ça. Demander à son manager ce qu'il juge exceptionnel dans votre travail, avec des exemples, et ce qu'il faudrait faire pour se démarquer et être vu comme faisant plus que le standard. Questions possibles : « Que dois-je faire pour passer au niveau suivant ? », « Où en suis-je dans ce domaine ? », ou, sur un projet que l'on pense réussi, « Qu'est-ce qui n'a pas marché ? ». Se contenter du compliment signale au manager qu'il a fait son travail et que vous êtes satisfait de votre place : vous n'avancerez pas."
+    },
+    1117,
+    1118,
+    1122,
+    1587,
+    1588,
+    {
+     "ids": [
+      1149,
+      1150
+     ],
+     "titre": "Savoir où l'on en est, au moins chaque trimestre et par écrit (éviter le PIP)",
+     "detail": "Connaître ses objectifs, demander un retour objectif au manager et aux pairs au moins une fois par trimestre, et garder des traces (e-mails). Même sans one-on-ones réguliers dans de grandes équipes, il faut un moyen de savoir tôt si l'on s'écarte des attentes : une petite correction précoce change la destination, tardive elle est brutale. L'ingénieur discret dont personne ne sait ce qu'il fait risque d'être mis en PIP au classement. Chez Amazon, un quota d'environ 10 % fait que de bons éléments y passent aussi."
+    },
+    2128,
+    2129,
+    2393,
+    1123,
+    1124,
+    1382,
+    1383,
+    648,
+    1094,
+    1620,
+    1989
+   ]
+  },
+  {
+   "titre": "Dire son ambition et obtenir la promotion",
+   "fiches": [
+    2077,
+    2079,
+    2080,
+    94,
+    1107,
+    1112,
+    2078,
+    995,
+    {
+     "ids": [
+      1104,
+      1303,
+      2016,
+      2084
+     ],
+     "titre": "Son manager n'a pas déposé sa demande de promotion (6 mois perdus, puis des années)",
+     "detail": "Récit que Steve reprend dans plusieurs vidéos (les détails varient et ne se recoupent pas entièrement). Version senior : senior chez Amazon, il a relancé son manager chaque jour pendant des semaines ; la date est passée sans document, soit 6 mois de retard ; la promotion n'était pas urgente pour le manager. Steve aurait pu changer d'équipe ou d'entreprise mais ignorait sa valeur. Version principal : le manager devait saisir la demande sur une page interne ; Steve l'a demandée un mois à l'avance, a vérifié à l'approche de l'échéance puis le jour même, et elle n'a pas été faite, ce qui imposait 6 mois d'attente ; il aurait dû comprendre que le manager ne le soutenait pas ou était incompétent, il a cru pouvoir contourner et n'a pas pu. Version 2016 : il était le meilleur ingénieur de son organisation, prêt à être promu principal, et son manager n'a même pas cliqué sur le bouton qui lance le processus ; c'était le signal pour partir, qu'il a ignoré ; trois ans plus tard un excellent manager a transmis son dossier à son successeur avec une forte recommandation et il a été promu peu après, environ 2 ans et demi de retard, plus de 500 000 dollars perdus. Autre version : quelques années avant de devenir principal, il a rappelé les échéances une quinzaine de fois ; le dossier n'a pas été soumis (6 mois de plus) ; il aurait dû partir mais aimait l'équipe, le produit et le salaire ; seule une réorganisation, près de deux ans plus tard, l'a placé sous un autre manager. Sa leçon : un tel manager est un problème insoluble, il faut partir."
+    },
+    1206
+   ]
+  },
+  {
+   "titre": "Se rendre utile au manager et le faire briller",
+   "fiches": [
+    303,
+    1120,
+    {
+     "ids": [
+      1592,
+      1646,
+      2305
+     ],
+     "titre": "Demander sur quoi le manager est jugé et l'aider à briller devant son propre chef",
+     "detail": "Le manager a son propre chef, ses objectifs et ses indicateurs. Repérez sur quoi il est jugé et sous pression. Au prochain one-on-one, demandez : « Sur quelle métrique ou initiative êtes-vous évalué en ce moment ? » ou ce qui préoccupe le plus son chef. Cherchez comment y contribuer, même hors de votre périmètre : signaler les menaces, proposer des solutions, lui fournir des munitions, demander ce type de travail. Livrez-le si bien que votre manager puisse le montrer, et vous avec. Traitez le manager comme votre client le plus important : vous faites avancer sa carrière et il a intérêt à faire avancer la vôtre. Même si la relation est mauvaise, il faut le gagner à votre cause ; si c'est impossible, trouvez une équipe où le manager vous apprécie."
+    },
+    633,
+    638,
+    640,
+    1594,
+    {
+     "ids": [
+      1593,
+      2304
+     ],
+     "titre": "Il a résolu la pression de vélocité de son manager, ce qui a aidé deux promotions",
+     "detail": "Le N+2 (chef du manager) avait mis en avant ou critiqué la vélocité de l'équipe en réunion générale, et le manager était pressé de l'améliorer. Au lieu de coder plus vite, Steve a analysé où partait le temps et montré avec des données les semaines perdues au passage produit-ingénierie : exigences floues, allers-retours avec les chefs de produit, fonctions accessoires coupées ensuite. Le manager a standardisé cette passation ; la vélocité a fortement augmenté, ce qui a contribué à sa promotion puis a beaucoup compté pour celle de Steve."
+    }
+   ]
+  },
+  {
+   "titre": "Informer son manager : visibilité, pas de surprises, escalade et crise",
+   "fiches": [
+    632,
+    1438,
+    1589,
+    1121,
+    136,
+    1859,
+    1858,
+    1550,
+    1551
+   ]
+  },
+  {
+   "titre": "Se mettre à la place du manager",
+   "fiches": [
+    628,
+    655,
+    657,
+    658,
+    659,
+    2458,
+    576
+   ]
+  },
+  {
+   "titre": "La politique d'entreprise : l'accepter et la jouer avec intégrité",
+   "fiches": [
+    {
+     "ids": [
+      48,
+      611
+     ],
+     "titre": "La politique n'est que de l'interaction humaine pour concilier des objectifs avec des ressources limitées",
+     "detail": "La politique est la manière dont une entreprise et ses membres concilient des objectifs différents avec des ressources limitées : par exemple deux équipes qui dépendent l'une de l'autre et veulent chacune livrer d'abord selon leur calendrier. Ethan demande aux ingénieurs de ne pas réagir négativement au mot : c'est de l'interaction humaine, des relations et de la négociation. Le processus peut devenir méchant ; certains la pratiquent salement, mais on n'est pas obligé de le faire pour avoir une meilleure carrière et se défendre."
+    },
+    {
+     "ids": [
+      49,
+      613
+     ],
+     "titre": "Politique 101 : les relations comptent, accepter qu'elle existe, être raisonnable, cela s'apprend",
+     "detail": "Pour résoudre les conflits d'agenda et de priorités, la première chose à avoir en tête est l'importance de la relation. Règle 1 : abandonner le « je ne devrais pas avoir à m'en soucier » (le mot « should » désempouvoire en faisant attendre les autres) et accepter que la facilité de la relation avec vous influence les gens. Règle 2 : être raisonnable, c'est-à-dire ni illogique, ni buté, ni fermé. Règle 3 : l'intelligence émotionnelle est une compétence qu'on peut choisir de développer, en quelques années au plus, bien plus vite que le parcours technique vers principal."
+    },
+    615,
+    1209,
+    619,
+    622,
+    623,
+    620,
+    1779,
+    1780,
+    {
+     "ids": [
+      533,
+      666
+     ],
+     "titre": "Quand l'usage de l'IA est imposé par métrique, les gens le mettent en scène",
+     "detail": "Des ingénieurs à qui l'on impose de fermer au moins 20 % de leurs tickets avec l'IA déclarent simplement 20 % comme faits par l'IA, et c'est tout. Une part des récompenses liées à l'IA va ainsi à l'apparence de productivité (peut-être 20 ou 40 %) et est mal dirigée : c'est une dynamique d'entreprise ordinaire."
+    },
+    1427,
+    1184
+   ]
+  },
+  {
+   "titre": "Collègues, réputation et compétition interne",
+   "fiches": [
+    {
+     "ids": [
+      1865,
+      1898
+     ],
+     "titre": "Ne jamais s'abaisser aux méthodes d'un collègue toxique",
+     "detail": "Mentir, cacher des informations ou poignarder dans le dos peut gagner quelques batailles, mais c'est une très mauvaise stratégie : la carrière dure des décennies. Face à ces collègues : leur réputation limitera leur carrière, car elle se construit lentement et se perd très vite ; ils finiront pris, et l'évaluation annuelle ou la promotion s'en ressentiront. Quand on remarque ce comportement : respirer, ne pas mordre à l'hameçon et laisser le temps agir."
+    },
+    2131,
+    2220,
+    2766
+   ]
+  },
+  {
+   "titre": "Stack ranking, PIP et licenciements",
+   "fiches": [
+    {
+     "ids": [
+      297,
+      740,
+      1710
+     ],
+     "titre": "Licenciements : on est résumé à des puces, et un manager qui ne se bat pas vous met sur la liste",
+     "detail": "Les meilleurs sont placés d'abord, puis les faibles ou ceux dont les managers se soucient peu ; les vraies discussions portent sur le milieu. Chaque personne y est réduite à quelques puces sur des interactions mémorables et des réalisations, sans aucune nuance, et les décideurs les comparent. Des puces faibles ou absentes viennent d'un travail invisible. Se retrouver sur la liste vient le plus souvent d'un manager qui ne veut pas se battre pour vous : se mettre bien avec lui même si on ne l'aime pas, et soigner la qualité de ses livrables pour compenser les points négatifs. Une fois dans la liste des gardés, ne pas se relâcher car d'autres visent la place. Ce n'est pas personnel : une nécessité d'entreprise exécutée par des gens imparfaits ; mieux vaut dépenser son énergie à éviter le licenciement qu'à s'en indigner."
+    },
+    1711,
+    1148
+   ]
+  },
+  {
+   "titre": "Devenir manager : ce qu'on découvre de l'autre côté",
+   "fiches": [
+    2260,
+    2262,
+    1553
+   ]
+  }
+ ]
+}

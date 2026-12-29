@@ -1,0 +1,394 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Savoir ce que l'on veut avant de choisir",
+   "fiches": [
+    {
+     "ids": [
+      63,
+      2803
+     ],
+     "titre": "Sans savoir ce que vous voulez, d'autres vous utiliseront pour ce qu'ils veulent",
+     "detail": "Il faut un but clair, une étoile polaire, comme l'obsession client chez Amazon. Sinon le manager vous pousse vers ses objectifs, l'entreprise vers sa vision, la famille vers son idée ou sa définition de la réussite : on devient un PNJ dans le jeu d'un autre."
+    },
+    {
+     "ids": [
+      64,
+      2804
+     ],
+     "titre": "Si vous pouviez avoir une seule chose dans votre carrière, laquelle ?",
+     "detail": "Question de coaching qui force à être précis : « succès » ou « bonheur » est trop vague. Exemples de réponses ou de relances : staff engineer dans une FAANG à 35 ans, sa propre startup, 1 million de dollars de rémunération. Relance : à quoi ressemble un mardi ordinaire dans cette vie ? Chaque but a un prix, rarement en dollars."
+    },
+    90,
+    2085,
+    2368,
+    {
+     "ids": [
+      1021,
+      1037
+     ],
+     "titre": "Vérifier si l'on va vers quelque chose ou si l'on fuit",
+     "detail": "Avant de partir, clarifier ce qui motive : « j'ai besoin de grandir » n'est pas « j'ai besoin de partir ». Les raisons de vouloir partir peuvent être valables sans imposer de partir tout de suite. Regarder aussi ce qu'on abandonne : rémunération, relations, projets, opportunités proches. Exercice pour quelqu'un à un carrefour : qu'est-ce que vous voulez rejoindre, plutôt que fuir ? Imaginer ce vers quoi on veut courir, quel problème empêche de dormir, ce qu'on construirait si l'échec était impossible. Cette question donne la direction, que la fuite ne donne pas."
+    },
+    450,
+    451,
+    1174,
+    1169,
+    1175,
+    1177,
+    {
+     "ids": [
+      93,
+      307
+     ],
+     "titre": "Senior (L5) est un niveau terminal légitime, mais laisser de la place pour changer d'avis",
+     "detail": "Content de son niveau L5 : bravo. Partir du mode de vie voulu : si on veut un bon équilibre, peu de stress et assez d'argent, inutile de pousser plus haut. Mais les gens reconnaissent avoir beaucoup changé en dix ans et sous-estiment leurs changements futurs ; la vie change vite (famille, emprunt). En 2013 Steve était senior, célibataire, sans enfants, hypothèque, chiens ni chaîne YouTube. « Senior » est aussi une bande très large : certaines petites entreprises donnent ce titre comme outil de rétention, ailleurs c'est proche de staff. 130 000 $ en télétravail est bien, mais aux États-Unis on peut tripler avec un équilibre comparable : continuez à développer vos compétences."
+    },
+    951,
+    954,
+    1170,
+    952,
+    956
+   ]
+  },
+  {
+   "titre": "Décider s'il faut rester ou partir",
+   "fiches": [
+    922,
+    2810,
+    923,
+    772,
+    2637,
+    2418,
+    2380,
+    1461,
+    1992,
+    629,
+    2145,
+    637,
+    635,
+    636,
+    2633,
+    2636,
+    1877,
+    1022,
+    2082,
+    2074,
+    2081,
+    2306,
+    1675,
+    631,
+    1755,
+    328,
+    323,
+    2711,
+    1302,
+    2638,
+    630,
+    777,
+    774,
+    408,
+    2394,
+    2721
+   ]
+  },
+  {
+   "titre": "Choisir une équipe, une entreprise et un poste",
+   "fiches": [
+    876,
+    {
+     "ids": [
+      393,
+      2284
+     ],
+     "titre": "Évaluer le niveau d'énergie de l'entreprise qu'on rejoint, et le sien",
+     "detail": "Se demander combien d'énergie on a soi-même (et savoir qu'il faut parfois refaire le plein), puis combien en a l'employeur visé : dans un lieu à haute énergie, on va bien plus loin. Les entreprises finissent par perdre leur énergie ; Gergely prend l'exemple de Google, dépassé par OpenAI, même si des parties reviennent."
+    },
+    1762,
+    928,
+    1311,
+    2137,
+    1652,
+    1166,
+    1409,
+    2707,
+    2632,
+    2672,
+    1774,
+    919,
+    319,
+    787,
+    826,
+    309,
+    308,
+    994,
+    830,
+    2774,
+    836,
+    1017,
+    1018,
+    1310,
+    839,
+    2710
+   ]
+  },
+  {
+   "titre": "Salaire, stabilité et changement d'employeur",
+   "fiches": [
+    175,
+    80,
+    {
+     "ids": [
+      1309,
+      2063
+     ],
+     "titre": "Pourquoi Steve est resté si longtemps chez Amazon : on ne peut pas faire de test A/B de sa vie",
+     "detail": "Carrière et salaire sont liés mais distincts. Steve a optimisé la croissance et la stabilité plutôt que le salaire, en restant 18 ans chez Amazon. On ne saura jamais si changer tous les deux à quatre ans, ou bouger, aurait été plus rapide ou aurait rapporté plus. Il juge sur trois points : la progression voulue, la rémunération juste et la croissance souhaitée. Il a été promu quatre fois chez Amazon, l'action est partie d'environ 30 dollars à son arrivée et a pris près de 10 000 %, et il ne regrette rien. Il se dit la mauvaise personne pour conseiller sur l'optimisation salariale."
+    },
+    181,
+    1312,
+    2704,
+    494,
+    1475,
+    359,
+    1474,
+    1476
+   ]
+  },
+  {
+   "titre": "Choisir sa voie : contributeur individuel, manager et niveau visé",
+   "fiches": [
+    1353,
+    489,
+    236,
+    {
+     "ids": [
+      1011,
+      1435,
+      2255
+     ],
+     "titre": "Saisir l'occasion de devenir manager quand elle passe : on pourra revenir IC",
+     "detail": "Les occasions apparaissent brièvement et sont rares : on ne peut pas demander trois mois de réflexion, et l'offre ne reviendra pas forcément. Entre 5 et 10 ans d'expérience, la saisir. Gergely ne connaissait rien au management : il s'est dit qu'il verrait s'il aimait cela et s'il était bon, et qu'il pourrait toujours redevenir contributeur individuel. On peut revenir IC après un ou deux ans, puis postuler comme manager en disant qu'on l'a déjà été : assurance utile pour fonder une entreprise ou rejoindre une startup comme staff ou manager. Il tenait une liste de ce qu'il détestait chez ses managers ; dire non à l'occasion d'être le manager qu'on aurait voulu avoir ôte le droit de se plaindre des managers. Il a vu des seniors frustrés après 20 ans de ne plus pouvoir le devenir. Limite : depuis 2022 le marché est mauvais pour les managers et la stabilité moindre."
+    },
+    2257,
+    {
+     "ids": [
+      185,
+      2404
+     ],
+     "titre": "Revenir de manager à IC n'est pas un échec",
+     "detail": "Certains craignent le regard des autres en redevenant contributeur individuel ; c'est de l'ego, et le conseil est de ne pas trop s'en soucier. Dans la même équipe, la confiance et les relations existent déjà, ce qui permet de retrouver tout de suite une forte influence. Les gens en parlent une semaine puis passent à autre chose. Changer d'équipe aurait été plus dur."
+    },
+    1215,
+    1212,
+    1773,
+    2290,
+    2292,
+    1727,
+    878,
+    2256,
+    237,
+    {
+     "ids": [
+      1434,
+      2254
+     ],
+     "titre": "Gergely est passé manager quand sa courbe d'apprentissage d'ingénieur s'est aplatie",
+     "detail": "Avec environ 10 ans de développement : jeune diplômé, puis niveau intermédiaire chez Microsoft, principal chez Skyscanner où il se sentait sur-gradé, puis senior chez Uber. Il sentait qu'il apprenait peu, alors qu'en management il se savait débutant. Il était déjà tech lead quand l'équipe a eu besoin d'un manager. Uber réduisait le risque avec un programme d'apprenti manager de 6 à 12 mois avec retour possible au rôle de contributeur individuel."
+    },
+    1772,
+    1187,
+    2401,
+    2403,
+    873,
+    447,
+    672,
+    1214,
+    1487,
+    2225,
+    1563,
+    1564
+   ]
+  },
+  {
+   "titre": "Spécialisation, compétences et atout différenciant",
+   "fiches": [
+    1381,
+    1386,
+    1541,
+    605,
+    231,
+    {
+     "ids": [
+      441,
+      2200
+     ],
+     "titre": "Se spécialiser sans s'enfermer",
+     "detail": "Avoir une ou des spécialités où l'on va très loin, mais ne pas dire « je ne fais que X ». Dire par exemple « ingénieur front-end orienté sécurité » (ou accessibilité, analytics). Le front-end recouvre beaucoup de choses et en entretien on veut maximiser sa surface d'opportunités. Le conseil vaut avec ou sans IA."
+    },
+    2419,
+    322,
+    1968,
+    1984,
+    1987,
+    238,
+    1556
+   ]
+  },
+  {
+   "titre": "Licenciements, réorganisations et sécurité de l'emploi",
+   "fiches": [
+    1639,
+    1640,
+    1641,
+    {
+     "ids": [
+      368,
+      1650
+     ],
+     "titre": "Contre les licenciements, prendre le sale boulot critique que tout le monde fuit",
+     "detail": "Chaque équipe a un travail essentiel, pénible et chronophage dont personne ne veut. Être le seul à savoir comment marche un système critique rend difficile à licencier, même si la promotion peut devenir plus difficile. Quand le sujet tombe en réunion et que chacun se découvre occupé, prends-le, réussis-le, et ton manager aura un titre à citer. Méthode pour commencer par l'astreinte : être sur l'appel, limiter les dégâts (rollback, bascule), essayer les correctifs un à un en documentant chaque résultat, puis se porter volontaire pour le postmortem et remonter à la cause racine."
+    },
+    366,
+    1881,
+    761,
+    292,
+    {
+     "ids": [
+      1889,
+      2338
+     ],
+     "titre": "Une réorganisation ouvre des opportunités : ne pas partir juste parce que tout le monde part",
+     "detail": "Licenciements et réorganisations sont des séismes soudains et destructeurs, mais ouvrent une phase de reconstruction. Ceux qui cherchent les opportunités peuvent transformer la situation en quelque chose de positif. Avant de quitter, vérifier qu'on voit bien la situation : la reconstruction peut offrir une occasion qui ne se présenterait jamais autrement."
+    },
+    1888,
+    301,
+    1463,
+    1462
+   ]
+  },
+  {
+   "titre": "Le métier à l'ère de l'IA : avenir et paris",
+   "fiches": [
+    515,
+    519,
+    528,
+    360,
+    712,
+    714,
+    723,
+    698,
+    {
+     "ids": [
+      780,
+      1791
+     ],
+     "titre": "Toute entreprise qui n'évolue pas finit par être remplacée, IA ou non",
+     "detail": "Interrogé comme CTO de Linear sur la menace de l'IA et l'obsolescence, Tuomas répond que toute entreprise doit craindre l'obsolescence si elle ne change pas. Sans innovation ni nouvelles fonctionnalités, on se fait remplacer, par l'IA ou par un concurrent. Il faut évoluer avec son temps. Il reste enthousiaste pour l'avenir."
+    },
+    859,
+    {
+     "ids": [
+      1006,
+      2370
+     ],
+     "titre": "Le code reste un bon choix, avec de la profondeur et de la spécialisation",
+     "detail": "La tech et le code restent recommandés. Savoir coder et écrire des prompts ne suffira plus : il faut une expertise sur un sujet et de la spécialisation. La demande pour ceux qui comprennent ce qui se passe sous le capot reste forte, plus forte que jamais. Elle pense que le master deviendra la norme et que les doctorats prospéreront ; elle précise que c'est son ressenti."
+    },
+    1198,
+    675,
+    896,
+    911,
+    471,
+    2555,
+    2558,
+    1852,
+    517,
+    532,
+    484,
+    2552
+   ]
+  },
+  {
+   "titre": "Prendre les grandes décisions et les risques",
+   "fiches": [
+    399,
+    966,
+    405,
+    574,
+    1485,
+    400,
+    397
+   ]
+  },
+  {
+   "titre": "Quitter le salariat : startup, contenu, entrepreneuriat",
+   "fiches": [
+    1782,
+    1702,
+    {
+     "ids": [
+      1704,
+      2616
+     ],
+     "titre": "Sans certitude d'avoir la fibre entrepreneuriale, rester salarié",
+     "detail": "La fibre entrepreneuriale est dans le sang ou non ; si elle l'est, rien n'arrêtera la personne. Dans le doute, rester en entreprise est raisonnable et la voie la moins risquée pour atteindre le sommet (contributeur technique très senior ou VP) ; après 15 ans la question de l'argent est réglée. Sur les menottes dorées : beaucoup des camarades de Christophe devenus très riches l'ont été par une carrière salariée bien menée."
+    },
+    1693,
+    779,
+    2364,
+    350,
+    395,
+    2808,
+    2782,
+    1914,
+    985,
+    437,
+    1670,
+    1695,
+    2448
+   ]
+  },
+  {
+   "titre": "Parcours et débuts : trajectoires racontées",
+   "fiches": [
+    {
+     "ids": [
+      1729,
+      2795
+     ],
+     "titre": "L'industrie mûrit : mieux vaut désormais planifier un peu sa carrière",
+     "detail": "Certains font des plans, d'autres n'en ont pas besoin tant qu'ils s'amusent ; Chris appartient au second groupe et a suivi un parcours errant, en saisissant les occasions. Il ne recommande pas forcément ce parcours d'errance, surtout pas à qui a déjà un plan. Vu les évolutions récentes et la maturation de l'industrie, il pense que ceux qui avancent sans plan auront plus de mal et qu'un peu plus de planification est devenue nécessaire."
+    },
+    1770,
+    1823,
+    786,
+    240,
+    242,
+    2382,
+    1728,
+    1756,
+    1750,
+    321,
+    357,
+    406,
+    872,
+    {
+     "ids": [
+      1260,
+      1391
+     ],
+     "titre": "Seul d'astreinte au support, Steve a préparé sa sortie pour devenir développeur",
+     "detail": "Entré chez Amazon en 2006 comme ingénieur support pour maintenir le site, il pouvait recevoir plus de 100 alertes ou appels par semaine et a porté seul le pager pendant des mois après des départs. Ne voulant pas rester au support, il a tout misé sur la préparation à fond des entretiens de développeur malgré cette charge ; il est devenu principal (L7) et a mené 850 entretiens techniques."
+    },
+    764,
+    874,
+    875,
+    1471,
+    1768,
+    1769,
+    1851
+   ]
+  }
+ ]
+}

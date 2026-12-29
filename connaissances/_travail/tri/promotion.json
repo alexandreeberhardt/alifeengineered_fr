@@ -1,0 +1,344 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Ce que récompense une promotion et pourquoi elle est rare",
+   "fiches": [
+    {
+     "ids": [
+      191,
+      1432,
+      2105
+     ],
+     "titre": "On promeut ceux qui opèrent déjà au niveau supérieur, pas ceux qui excellent à leur niveau",
+     "detail": "Une promotion récompense la preuve du niveau suivant, pas la performance au niveau actuel : on y reste souvent bloqué au niveau intermédiaire car ce qui a mené là ne suffit plus. Les entreprises tech sont prudentes pour éviter le principe de Peter (la tech est « anti principe de Peter ») : on n'y rétrograde pas, il n'y a que le plan d'amélioration ou le licenciement. Elles exigent donc de travailler un temps au niveau suivant avant d'envisager la promotion, avec plusieurs preuves d'un périmètre plus large ; il faut démontrer clairement les traits du niveau suivant, même avec des lacunes. Quand ce niveau est un autre métier (prendre un rôle de leadership, pas seulement bien coder), on fait deux emplois à la fois, d'où l'épuisement et le blocage si on ne repense pas son travail. Certaines promotions tiennent aux circonstances ; se concentrer sur ce qu'on contrôle. Exemple : Lance, excellent codeur apprécié de tous, n'obtenait pas le soutien de ses relecteurs ; il a pris plus que prévu sur son projet suivant et a été promu 3 mois plus tard."
+    },
+    {
+     "ids": [
+      1109,
+      1005,
+      1607
+     ],
+     "titre": "Une promotion est l'argument qu'on mérite un périmètre plus large, pas la récompense du volume ou du bon travail",
+     "detail": "Être promu n'est pas la récompense d'un travail très bien fait : c'est la reconnaissance qu'on peut prendre plus de périmètre. On ne prouve pas qu'on excelle dans son périmètre actuel mais qu'on est prêt pour plus grand, ce qui suppose de progresser dans des domaines inconfortables. Passer de 2 à 3 projets n'élargit pas le périmètre. Un senior excelle à recevoir et finir un projet ; le niveau au-dessus crée les projets confiés à d'autres (« être en amont ») : pour chaque projet reçu, demander qui l'a cadré et comment il savait qu'il valait la peine. Comme l'ancien rôle semblerait des vacances une fois promu, agir comme si on venait de l'être : laisser tomber l'accessoire, faire très bien ce qui a de l'impact et accepter de ne pas faire le reste."
+    },
+    1361,
+    279,
+    2531,
+    107,
+    106,
+    2103
+   ]
+  },
+  {
+   "titre": "Ce qu'on attend à chaque niveau",
+   "fiches": [
+    195,
+    190,
+    111,
+    133,
+    1869,
+    562,
+    1216,
+    {
+     "ids": [
+      102,
+      1893,
+      2624
+     ],
+     "titre": "Faire grandir les autres est une preuve clé aux niveaux élevés",
+     "detail": "Aux niveaux élevés on attend qu'on fasse grandir son entourage : transmettre ses compétences montre qu'on devient un multiplicateur de force au lieu de simplement travailler plus, avec un retour démultiplié avec le temps ; on fait des « copies de soi ». Au niveau staff, il faut être très fort en contributeur individuel et faire monter les autres. Au niveau senior, répartir ou découper le travail ne suffit pas : « Steve crée des copies de lui-même » est une phrase forte dans un dossier. L'élève gagne une compétence, vous le crédit de sa progression et la satisfaction."
+    },
+    374,
+    2298,
+    2650,
+    2666,
+    2761,
+    2772,
+    2776,
+    {
+     "ids": [
+      504,
+      1294
+     ],
+     "titre": "Le senior se distingue par des décisions aux conséquences longues et dures à mesurer",
+     "detail": "Le travail junior est resserré : une fonctionnalité ou un groupe de bugs, avec un succès et un échec clairs, et une fois livré on n'y pense plus. En montant, les systèmes qu'on construit et surtout ceux qu'on choisit d'intégrer ou d'adopter ont des effets à long terme, plus difficiles à évaluer et à isoler (réécrire en Rust : le gain vient-il du langage, de la réécriture, de la charge ?). Là, l'intuition compte."
+    },
+    1301,
+    424,
+    1199,
+    486,
+    2130,
+    2132,
+    128
+   ]
+  },
+  {
+   "titre": "Parler à son manager et obtenir son soutien",
+   "fiches": [
+    {
+     "ids": [
+      634,
+      2017
+     ],
+     "titre": "Sans soutien du manager, aucune promotion : changer d'équipe",
+     "detail": "Quelqu'un dans la chaîne doit mettre sa réputation en jeu pour vous. Avec un manager qui ne vous soutiendra pas ou qui est incompétent (style, incompétence, manipulation), aucune stratégie de contournement ne marche : c'est un signal suffisant pour changer d'équipe, même si le projet en cours coche les cases du niveau supérieur."
+    },
+    1105,
+    997,
+    998,
+    {
+     "ids": [
+      2460,
+      2461
+     ],
+     "titre": "Demander « qu'est-ce qui devrait être vrai ? » et suivre la grille chaque trimestre, sans date ni ultimatum",
+     "detail": "Demander « quand serai-je promu ? » exige un engagement que le manager esquive (« les titres, ça viendra »). Nommer le niveau visé en one-on-one et dire : « Mon objectif est d'être senior un jour, qu'est-ce qui devrait être vrai pour que j'y arrive ? ». S'évaluer en privé sur chaque critère de la grille de niveaux, puis se faire noter par le manager et lui demander de valider ou non. Tout ce qui est sous la barre devient le focus du trimestre, suivi en one-on-one. N'imposer ni date ni ultimatum. Si le délai honnête est de deux ans ou plus, on a le temps de changer d'équipe ou d'entreprise."
+    },
+    1119,
+    95,
+    302,
+    639,
+    649,
+    614,
+    996
+   ]
+  },
+  {
+   "titre": "Construire son plan et mesurer l'écart",
+   "fiches": [
+    {
+     "ids": [
+      65,
+      2805
+     ],
+     "titre": "Partir du poste visé et remonter jusqu'à la première action",
+     "detail": "Travailler à rebours depuis le but. Exemple pour staff engineer : mener des initiatives inter-équipes, donc bâtir de l'influence hors de son équipe, donc écrire des design docs que d'autres équipes utilisent, donc chercher ce qui aurait de l'impact ce trimestre. Premier pas : étudier des documents influents et demander à leurs auteurs comment ils s'y sont pris."
+    },
+    1110,
+    1363,
+    313,
+    192,
+    1981,
+    346,
+    345,
+    1315,
+    1040,
+    68,
+    1111
+   ]
+  },
+  {
+   "titre": "Choisir les projets et l'équipe qui mènent à la promotion",
+   "fiches": [
+    {
+     "ids": [
+      394,
+      2147,
+      2150
+     ],
+     "titre": "Choisir un projet aligné sur ce que l'entreprise valorise et développer un flair pour l'impact",
+     "detail": "Le meilleur projet de promotion est celui aligné sur les besoins et valeurs de l'entreprise. Automatisation, architecture évolutive, économies ou nouveau framework ou plateforme semblent les plus méritants sur le papier (« dignes d'une promotion »), mais un travail qui n'est pas nécessaire peut faire reculer. Selon le contexte, ce sera une grosse automatisation, ou bien accumuler de la dette technique pour livrer des fonctionnalités ; automatiser les tests vaut le coup si l'équipe perd beaucoup de temps à tester à la main, pas en pleine échéance de livraison. Développer un flair pour l'impact et le trouver avant de s'engager, sinon on travaille beaucoup sans avancer. Si vous ignorez ce que votre entreprise valorise et ce dont elle a besoin, commencez par le découvrir."
+    },
+    957,
+    232,
+    1366,
+    2631,
+    312,
+    1808,
+    2406,
+    814,
+    2809,
+    2773,
+    2780,
+    412,
+    413,
+    414,
+    1882,
+    295,
+    2797,
+    606
+   ]
+  },
+  {
+   "titre": "Tenir son niveau actuel, travailler sur la bonne cible",
+   "fiches": [
+    {
+     "ids": [
+      318,
+      1364,
+      2151
+     ],
+     "titre": "Le « donut de promotion » : ne pas négliger son niveau actuel en visant le suivant",
+     "detail": "C'est le principal échec que Steve a vu, surtout à partir de senior et plus encore pour staff et principal, métiers souvent très différents de senior : 100 % de l'effort sur des projets de niveau supérieur, 0 % sur les attentes actuelles. Le projet transverse réussit et on vous félicite, mais on a peu codé, négligé maintenance et opérations et manqué les réunions d'équipe. La plupart des entreprises notent sur les attentes du niveau actuel mais promeuvent sur le travail du niveau suivant : note moyenne ou mauvaise évaluation, et promotion retardée ou refusée. Si les responsabilités actuelles glissent, on conclut que vous ne tenez pas plus de périmètre. Garder du temps pour ses responsabilités, qui demandent peu d'effort à un bon élément. Anecdote : au support, avec des centaines d'alertes par semaine, Steve préparait des entretiens et faisait de petites tâches de dev sans négliger son poste, car il postulait en interne."
+    },
+    2152,
+    1365,
+    2135,
+    2392,
+    1380,
+    2630,
+    1103,
+    1643
+   ]
+  },
+  {
+   "titre": "Prendre l'initiative et se comporter au niveau visé",
+   "fiches": [
+    1101,
+    1102,
+    1362,
+    1863,
+    2536,
+    1821,
+    2391,
+    2408,
+    347,
+    411,
+    1481,
+    1482,
+    1483,
+    1486,
+    1538,
+    1539,
+    {
+     "ids": [
+      1545,
+      2786
+     ],
+     "titre": "Sans prise de risque, on se fait dépasser",
+     "detail": "Certains de ceux qui prennent des risques échoueront, mais d'autres réussiront, par talent ou par chance, revendiqueront le talent et monteront plus vite que ceux restés sur la voie sûre. Vouloir être un haut performeur implique une part de pari."
+    },
+    {
+     "ids": [
+      2533,
+      2376,
+      2377
+     ],
+     "titre": "Le potentiel est la tendance de la performance dans le temps : progresser sans rechute",
+     "detail": "Alice livre toujours bien ; Bob est irrégulier et rejette la faute ailleurs (se trouve des excuses) ; Chad a très mal commencé (ses premiers projets ratés) mais progresse depuis cinq projets, sans encore atteindre leur niveau. La performance est la vitesse, le potentiel l'accélération : Alice est très performante mais à faible potentiel, Chad a le plus haut potentiel car les managers projettent la tendance dans le futur. En cas de licenciement forcé, Bob ou Chad seraient en balance, et Steve écarterait Bob. Un schéma d'amélioration sans régression fait classer « haut potentiel » même sans la meilleure performance absolue ; avec une performance irrégulière, personne ne peut tracer la courbe. Après une erreur, la considérer comme un point de départ, l'assumer et redresser la courbe."
+    },
+    {
+     "ids": [
+      2410,
+      2619
+     ],
+     "titre": "Quand un projet tourne tout seul, chercher un changement de palier",
+     "detail": "Beaucoup voient le chaos comme un défaut et rêvent d'eaux calmes. Kun Chen, lui, s'inquiète (panique) quand tout roule : si le projet avance avec ou sans lui, il n'apporte plus de valeur. Il cherche alors des changements par palier : pas plus de la même chose, mais repenser l'histoire et la stratégie pour amener le projet à un tout autre niveau, ou fait autre chose de plus utile."
+    },
+    {
+     "ids": [
+      1492,
+      2618
+     ],
+     "titre": "Mieux coder ne suffit pas : apprendre à influencer sans autorité",
+     "detail": "Carlos Arguelles croyait qu'écrire un meilleur code suffisait et négligeait le non-technique, ce qui l'a bloqué au niveau L5. Le logiciel est un sport d'équipe : il faut construire des relations. Le passage de L5 à L6 a demandé en bonne part d'apprendre à influencer sans autorité, puis à influencer des périmètres toujours plus grands en articulant des idées et en convainquant."
+    },
+    2387,
+    2405,
+    2409,
+    1490,
+    1494
+   ]
+  },
+  {
+   "titre": "Monter le dossier : preuves, récit et processus",
+   "fiches": [
+    1441,
+    2104,
+    2106,
+    2227,
+    2107,
+    2108,
+    1367,
+    1368,
+    1428,
+    {
+     "ids": [
+      755,
+      2279
+     ],
+     "titre": "Des conférences sans but pour l'équipe ne comptent pas pour la promotion",
+     "detail": "Chez Skype, Gergely Orosz avait donné deux conférences, plus que quiconque dans son équipe, comme le font des staff engineers, et s'est vu dire qu'il répondait simplement aux attentes. Devenu manager, il a compris que cela n'aidait ni l'équipe ni le business, alors que les staff engineers allaient en conférence avec un objectif précis convenu avec leur manager, par exemple recruter des ingénieurs platform seniors à Droidcon. Même logique pour les posts LinkedIn ou YouTube : cela ne pénalise pas mais ne sera pas pris en compte."
+    },
+    2280,
+    1099,
+    1128,
+    1130,
+    110,
+    112,
+    2231,
+    1775
+   ]
+  },
+  {
+   "titre": "Calendrier : ne pas attendre, sans pour autant brûler les étapes",
+   "fiches": [
+    91,
+    1113,
+    1114,
+    344,
+    {
+     "ids": [
+      429,
+      1444
+     ],
+     "titre": "Mieux vaut promouvoir un peu tôt que trop tard",
+     "detail": "Logique de Meta : promu trop tôt, on grandit dans le rôle ou on échoue, et le manager est sanctionné. Bien pire est le cas d'un fort potentiel promu trop tard : il aurait dû l'être un an plus tôt, rate cycle après cycle faute de cocher les bonnes cases, s'épuise à sauter des obstacles, se décourage et part. Dave Anderson juge le processus d'Amazon « stupide » et a vu beaucoup de gens à qui on demandait d'attendre encore 6 mois s'épuiser ou démissionner."
+    },
+    2134,
+    2141,
+    445,
+    446,
+    448,
+    176,
+    1172
+   ]
+  },
+  {
+   "titre": "Blocages, refus et stagnation : diagnostiquer ou partir",
+   "fiches": [
+    1314,
+    2146,
+    2142,
+    2075,
+    1108,
+    178,
+    {
+     "ids": [
+      417,
+      2055
+     ],
+     "titre": "Récompenser l'impact de niveau supérieur, même obtenu par des journées plus longues",
+     "detail": "Dave Anderson cherche à promouvoir ceux qui auront encore plus d'impact au niveau suivant : quelqu'un qui réussit un projet puis un autre, qu'il veut voir influencer comme L7 plutôt que L6. Si ce résultat vient de 12 heures de travail quand d'autres en font 8, il ne punit pas ces derniers mais récompense le premier, même si ce n'est pas juste et même si l'efficacité compte aussi."
+    },
+    416
+   ]
+  },
+  {
+   "titre": "Parcours et trajectoires racontés",
+   "fiches": [
+    {
+     "ids": [
+      98,
+      171,
+      1313,
+      1442,
+      1448,
+      2102,
+      2771
+     ],
+     "titre": "Le parcours de Steve : senior vite, puis cinq échecs et huit ans avant de devenir principal",
+     "detail": "Contractuel au support en 2006 chez Amazon (arrivé comme support engineer), développeur SDE1 en 2007 (fin 2007), promu SDE2 en avril 2009, senior en 2012, avec un diplôme d'arts libéraux obtenu en 2005, sans diplôme d'informatique. Du junior au senior, les versions divergent : « trois ans » ou « 3 ans et demi ». Il se croyait prêt pour L7 en 2016 ; la promotion à Principal est venue en 2020, huit ans (plus de huit ans) après le senior, après des échecs répétés en quatre ans (les versions divergent : « cinq tentatives » au total ou « cinq échecs » avant de réussir) ; il dit que la réussite lui a fait moins de bien qu'ils ne lui avaient fait de mal. Ce n'était pas un manque de profondeur technique : il avait avancé à l'instinct, ne savait pas se débloquer et lui a fallu huit ans pour comprendre les règles non écrites, auxquelles il attribue la percée. Mentors, livres et internet ne lui ont donné qu'une partie de ce qu'il fallait savoir ; il pense avoir perdu 3 à 4 ans. Il a raconté ce parcours long et pénible à quelqu'un bloqué 6 ans au même niveau. Rémunération approximative : 85 000 $ en 2008, 100 000 $ en 2009, 173 000 $ en 2012, 527 000 $ en 2020 ; il dit avoir ensuite gagné plus de 300 000 $ de plus par an. En 18 ans chez Amazon, il a formé des milliers de personnes à la progression de carrière, aux entretiens et à l'évaluation des talents, mené près de mille entretiens techniques et siégé à des comités de promotion, puis accompagné des ingénieurs avec son programme de promotion accélérée."
+    },
+    2781,
+    1173,
+    1488,
+    1552,
+    1207,
+    1208,
+    1213,
+    2044
+   ]
+  }
+ ]
+}

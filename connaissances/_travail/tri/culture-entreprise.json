@@ -1,0 +1,230 @@
+{
+ "sous_themes": [
+  {
+   "titre": "La culture d'Amazon et ses Leadership Principles",
+   "fiches": [
+    {
+     "ids": [
+      67,
+      2807
+     ],
+     "titre": "Pourquoi Amazon est intense et réussit : les Leadership Principles au cœur",
+     "detail": "Selon Steve, ownership, biais pour l'action (bias for action), obsession client et travail à rebours (working backwards) forment le noyau dont découlent les autres Leadership Principles ; l'ownership et l'agency sont au cœur d'Amazon. L'intensité, et la réputation d'entreprise stressante, viennent d'une entreprise entière dont les gens poursuivent leurs objectifs en refusant le « assez bon ». C'est aussi ce qui explique la réussite d'Amazon. Le comprendre aide en entretien, en évaluation et en promotion."
+    },
+    835,
+    838,
+    363,
+    146,
+    834,
+    837,
+    788,
+    1411,
+    877,
+    879,
+    1495
+   ]
+  },
+  {
+   "titre": "Évolution et différences internes chez Amazon",
+   "fiches": [
+    {
+     "ids": [
+      1718,
+      1719,
+      2071
+     ],
+     "titre": "Selon Chris Brown, ex-senior principal, Amazon est passé en « day two »",
+     "detail": "Parti récemment après avoir été senior principal, Chris Brown (nom déduit pour l'extrait) répond oui : Amazon est devenu une entreprise très différente, où presque tout prend bien plus de temps. Il croit observer une nouvelle stratification, qui n'existait pas avant, entre les managers et les ingénieurs IC très seniors (communauté des principal engineers). Il hésite sur la cause, peut-être l'arrivée de dirigeants extérieurs moins imprégnés des Leadership Principles. Steve rappelle qu'autrefois des VPs seniors disaient aux principals que leur porte était toujours ouverte pour tout leur dire."
+    },
+    409,
+    1720,
+    433,
+    1722,
+    1721,
+    1758,
+    1723,
+    1724
+   ]
+  },
+  {
+   "titre": "Comparer les entreprises : culture, vitesse et outillage",
+   "fiches": [
+    427,
+    324,
+    325,
+    469,
+    470,
+    {
+     "ids": [
+      850,
+      1897
+     ],
+     "titre": "NeetCode : en grande entreprise on polit et on revire, sur son propre produit on livre vite",
+     "detail": "Chez Google, il passait des semaines sur un travail jamais mis en production à cause d'un changement de direction. Chez Amazon, l'esprit « fais-le » lui plaisait davantage, avec de la conception et des tests unitaires. Sur sa propre application et ses projets simples, il y a très peu de bureaucratie : il déploie le plus vite possible, fait fonctionner, puis nettoie après coup ce qui est resté approximatif, et il n'écrit pas de tests unitaires."
+    },
+    1896,
+    1210
+   ]
+  },
+  {
+   "titre": "Titres, niveaux, promotions et organisation des équipes",
+   "fiches": [
+    1781,
+    {
+     "ids": [
+      428,
+      1443
+     ],
+     "titre": "Promotion : 45 secondes chez Facebook, un document de dizaines d'heures chez Amazon",
+     "detail": "Dave Anderson (nom déduit pour l'extrait), venu d'Amazon, raconte un cycle d'évaluation chez Facebook en Californie : un manager propose une promotion et cite les projets menés, quelques personnes (deux dans une version) posent des questions rapides, et c'est validé en environ 45 secondes. Chez Amazon, il fallait un document représentant des dizaines d'heures de travail. Il a été stupéfait par l'absence de processus formel."
+    },
+    1777,
+    1778,
+    1784,
+    {
+     "ids": [
+      435,
+      443
+     ],
+     "titre": "Comment Amazon a instauré le transfert libre entre équipes, validé par Bezos",
+     "detail": "Avant, il fallait passer un an (12 mois) dans une équipe avant de pouvoir bouger, et un directeur ou VP pouvait bloquer un transfert en déclarant la personne critique. Le seul moyen de fuir un problème d'organisation était de démissionner : forte attrition, certaines équipes dépassaient 100 % par an. Dave Anderson (nom déduit pour l'extrait) a d'abord demandé si d'autres trouvaient la règle mauvaise ; des bar raisers ont approuvé. Les RH et les bar raisers ont rédigé des documents (deux documents séparés), portés à Jeff Bezos et son équipe ; Jeff a approuvé et annoncé le changement. Le problème est passé de l'IC au manager, où il se règle vite."
+    }
+   ]
+  },
+  {
+   "titre": "Évaluation de performance, stack ranking et managers",
+   "fiches": [
+    2219,
+    1642,
+    1153,
+    1152,
+    1447,
+    1647,
+    925,
+    926
+   ]
+  },
+  {
+   "titre": "Licenciements : mécanismes et causes",
+   "fiches": [
+    293,
+    758,
+    {
+     "ids": [
+      294,
+      1809,
+      1810
+     ],
+     "titre": "Le licenciement est un algorithme récursif sur l'organigramme : savoir dans quel groupe on est",
+     "detail": "En partant du sommet, chaque dirigeant classe ses équipes directes en trois groupes : sous-arbre entièrement protégé (cœur de métier, paris stratégiques), sous-arbre entièrement supprimé (hors cœur, faciles à recruter plus tard), ou à trier avec des coupes plus fines. Pour le troisième groupe, on recommence au niveau inférieur jusqu'aux contributeurs individuels, qui finissent sur la liste gardés ou licenciés. Il faut savoir dans quel groupe on est : dans le premier, s'y maintenir ; dans le deuxième, rien n'aurait pu vous sauver ; on ne peut agir que dans le troisième, où certains restent et d'autres non, et où des actions améliorent ses chances."
+    },
+    296,
+    {
+     "ids": [
+      530,
+      663,
+      1332
+     ],
+     "titre": "Les licenciements font monter l'action et servent de couverture pour écarter des gens",
+     "detail": "Steve soupçonne une manœuvre financière : le cours monte à l'annonce de licenciements. Les vagues servent aussi de couverture pour se séparer de personnes peu performantes ou difficiles à licencier ou pousser dehors autrement. Chez Meta, avec des profits (bénéfices) records, il juge la coupe auto-infligée, une blessure qu'on s'inflige soi-même."
+    },
+    {
+     "ids": [
+      662,
+      1331
+     ],
+     "titre": "L'IA comme couverture, comme la conjoncture en 2007-2008",
+     "detail": "L'invité (Demetri Spanos) voit environ 50 % de ressemblance avec la tech et la finance d'avant de gros licenciements (2007-2008) : des courbes qui montent si vite qu'on se permet des choses risquées. À l'époque, on soupçonnait déjà les entreprises d'invoquer la conjoncture pour faire monter le cours ; aujourd'hui l'IA jouerait ce rôle : annoncer des licenciements fait grimper l'action."
+    },
+    661,
+    456,
+    759,
+    372,
+    654,
+    529,
+    527
+   ]
+  },
+  {
+   "titre": "Recruter : processus et limites des entretiens",
+   "fiches": [
+    35,
+    217,
+    259,
+    261,
+    262,
+    267,
+    544
+   ]
+  },
+  {
+   "titre": "Incidents, post-mortems et revues opérationnelles",
+   "fiches": [
+    767,
+    {
+     "ids": [
+      1232,
+      1738
+     ],
+     "titre": "Le COE d'Amazon : un post-mortem sans blâme qui transforme l'échec en apprentissage collectif et en correctif",
+     "detail": "Le COE (correction of errors) est l'analyse post-incident d'Amazon, qui vise une culture de l'échec sans blâme. Un gros ratage demande en général des défaillances sur plusieurs couches, comme les trous alignés d'un fromage suisse. Chaque grand COE a élevé le niveau collectif, à condition d'avoir cette culture. Steve cite Carlos, senior principal, alors SDET, qui avait oublié de tester en charge un service tombé un Black Friday : au lieu d'être renvoyé, on lui a demandé comment éviter que cela se reproduise, et chaque service a désormais un test de charge par défaut. Les pannes de Prime Day vers 2018-2019 ont généré environ 30 COE et de grands chantiers de découplage qui n'auraient jamais été priorisés autrement."
+    },
+    1467,
+    1740,
+    {
+     "ids": [
+      70,
+      1473
+     ],
+     "titre": "Monorepo Google contre micro-dépôts Amazon : deux cultures de test",
+     "detail": "Google fait travailler 120 000 ingénieurs dans un seul dépôt sans branches, ce qui exige d'excellents tests avant fusion et donne un rayon d'impact à l'échelle de l'entreprise. Amazon utilisait des micro-dépôts et des version sets, avec un rayon d'impact limité à l'équipe « two pizza », d'où une certaine complaisance. Carlos Arguelles veut rapprocher les tests de la boucle de développement, en restant efficace car c'est coûteux."
+    },
+    {
+     "ids": [
+      425,
+      1013
+     ],
+     "titre": "La réunion opérationnelle d'AWS : très exigeante, à environ 45 000 $ l'heure",
+     "detail": "Pour Dave Anderson (nom déduit), c'était sa meilleure réunion chez Amazon : environ 200 personnes (Charlie Bell, parfois Jassy, tous les distinguished, senior principals, principals et managers L7) passaient en revue les incidents de tout AWS, à un coût estimé autour de 45 000 dollars l'heure. Des ingénieurs distingués débattaient avec des VPs et quelqu'un de non technique s'y faisait démolir. Ailleurs, il n'y avait pas d'équivalent au niveau VP."
+    },
+    {
+     "ids": [
+      426,
+      1014
+     ],
+     "titre": "La roue d'AWS : présenter ses opérations devant toute la direction",
+     "detail": "La « roue » tirait au sort parmi toutes les équipes de développement d'AWS celle qui devait présenter ses opérations : il fallait être prêt, et sans maîtrise technique on se faisait démolir. Steve note que pour diriger AWS, c'est pourtant un profil business qui a été choisi plutôt que la personne technique qui animait cette réunion, partie ensuite ailleurs."
+    }
+   ]
+  },
+  {
+   "titre": "IA dans les entreprises : métriques, tokens et adoption",
+   "fiches": [
+    667,
+    2603,
+    2591,
+    2593,
+    2595,
+    2594,
+    1972,
+    2504,
+    2525
+   ]
+  },
+  {
+   "titre": "Diversité et place des femmes dans la tech",
+   "fiches": [
+    1429,
+    1425
+   ]
+  },
+  {
+   "titre": "Rapport entre l'employé et l'entreprise, rémunération et garde-fous",
+   "fiches": [
+    2073,
+    1247,
+    170
+   ]
+  }
+ ]
+}

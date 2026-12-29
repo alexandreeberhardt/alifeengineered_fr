@@ -1,0 +1,737 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Progrès de l'IA : où elle en est, ses limites et jusqu'où elle ira",
+   "fiches": [
+    92,
+    305,
+    306,
+    757,
+    2291,
+    882,
+    884,
+    885,
+    476,
+    455,
+    676,
+    677,
+    701,
+    1799,
+    679,
+    690,
+    691,
+    {
+     "ids": [
+      678,
+      1801,
+      2427,
+      2480,
+      2549
+     ],
+     "titre": "Steve a sans cesse déplacé la barre avant de se mettre à l'IA",
+     "detail": "Steve dit avoir été un « luddite » : il affirmait (vers 2023-2024) que l'IA ne saurait pas résoudre des questions LeetCode, ni des olympiades de maths, ni préciser les exigences, coder, traiter un ticket en écrivant le code, corriger un bug et le livrer, ou découper un document d'exigences métier et en traiter les points. À chaque fois elle y est arrivée. Il distingue désormais les limites temporaires des limites fondamentales et admet s'être chaque fois raccroché à la prochaine limite temporaire : le problème, c'était lui qui répétait qu'elle ne pouvait pas. Il aurait donné moins de 1 % de chances à une réponse de l'IA sur Navier-Stokes en 2026, ce qui est arrivé. Il a traversé une crise en voyant que son travail de carrière serait repris, puis a décidé de s'y investir et utilise beaucoup Claude Code et Codex ; une estimation de 3 mois pour changer un bouton devient immédiate. Les versions datent la bascule différemment : fin 2025 dans l'une, janvier-février dans l'autre."
+    },
+    {
+     "ids": [
+      1765,
+      1800
+     ],
+     "titre": "Les humains saisissent mal la croissance exponentielle de l'IA",
+     "detail": "L'esprit humain comprend mal l'exponentielle. Trois ans plus tôt, l'IA ne faisait presque rien et aucun agent n'écrivait une ligne de code ; aujourd'hui ils livrent des fonctionnalités et des compilateurs. Si le rythme se maintient trois ans de plus, on ne peut pas imaginer ce qu'ils feront."
+    },
+    506,
+    671,
+    2598,
+    2604,
+    {
+     "ids": [
+      2088,
+      2579
+     ],
+     "titre": "Passer le test de Turing : l'exploit le plus impressionnant, presque passé inaperçu",
+     "detail": "Pour Casey Muratori, franchir le test de Turing, barrière majeure restée sans aucune piste pendant des décennies, est le plus impressionnant : depuis GPT-4, on peut poser des devinettes absurdes sur une situation inventée (un dinosaure violet devant un miroir qui change le violet en noir) avec de bonnes chances de réponse juste. L'exploit est passé presque inaperçu, aussitôt remplacé par la question des emplois à supprimer ou remplacer, ce qu'il regrette. Il doute qu'une future prouesse de l'IA l'impressionne autant."
+    },
+    2578,
+    823,
+    2475,
+    2476,
+    2479,
+    2787,
+    2788,
+    2481,
+    2482,
+    2483,
+    553
+   ]
+  },
+  {
+   "titre": "Ce qui résiste à l'IA : responsabilité, goût, contexte et style maison",
+   "fiches": [
+    {
+     "ids": [
+      362,
+      680,
+      1736
+     ],
+     "titre": "L'IA ne peut pas répondre de ses actes : la responsabilité reste humaine",
+     "detail": "L'IA peut être chargée du travail mais ne peut pas en répondre : elle ne subit pas les conséquences (on ne peut pas la « virer » si elle gère mal ton argent), et l'humain reste redevable de ce qui est critique. Pour Steve, c'est par définition ce que les LLM ne remplaceront pas : on étend la responsabilité humaine à ce que la machine a créé, et c'est là que se situe la grande tension. Exemples : un incident public chez Amazon où l'IA a supprimé une base ou quelque chose d'approchant, après quoi un senior devait relire chaque code ; les radiologues, non remplacés malgré des données d'entraînement abondantes, en partie parce qu'un médecin engage son nom sur le diagnostic et assume l'erreur ; le logiciel spatial, testé un ordre de grandeur de plus par ligne de code que l'industrie courante, car il n'y a qu'un essai."
+    },
+    {
+     "ids": [
+      681,
+      1267
+     ],
+     "titre": "Droit, syndicats et statut juridique : la responsabilité des agents reste à trancher",
+     "detail": "La réglementation et les syndicats maintiennent des humains (ex. le métro télécommandé de Londres avec un conducteur inutile plus un accompagnant). Quelqu'un finira par causer un désastre avec un agent et les tribunaux devront juger : par exemple, si une Tesla louée de façon autonome comme robotaxi blesse quelqu'un, la faute revient-elle au propriétaire ou au constructeur ? Philip Su ne sait pas comment ce sera partagé. Il imagine qu'un statut juridique de personne pour l'IA, comme celui accordé aux entreprises, pourrait un jour rétablir la responsabilité."
+    },
+    2497,
+    2496,
+    252,
+    516,
+    864,
+    865,
+    1414,
+    2583,
+    2585,
+    {
+     "ids": [
+      379,
+      980
+     ],
+     "titre": "L'IA réussit le travail bien délimité, mal le style maison",
+     "detail": "Selon Steve, sur une tâche bien circonscrite dont la manière importe peu, les modèles sont très bons. Ils se conforment mal aux façons de faire propres à une entreprise, et quelqu'un doit retravailler le résultat pour l'adapter."
+    },
+    2493,
+    2494,
+    {
+     "ids": [
+      380,
+      981
+     ],
+     "titre": "Faire bien écrire l'IA est plus dur que la faire bien coder",
+     "detail": "Le code est (en partie) vérifiable, alors que l'écriture repose sur le goût. On peut construire des évaluations permettant au modèle de contrôler son travail, ce qui aide, mais cela reste difficile."
+    },
+    982,
+    979,
+    {
+     "ids": [
+      1412,
+      2032,
+      2033
+     ],
+     "titre": "LLM surestimés : il faut être bon soi-même pour en tirer quelque chose, et prendre les annonces avec recul",
+     "detail": "Sundas Khalid juge les LLM surestimés : capables de bon travail mais pas d'excellent travail, et on n'en tire quelque chose de bon que si l'on maîtrise soi-même la tâche. L'IA sert en partie de bouc émissaire à des décisions drastiques comme des licenciements. Une partie des opinions vient de ceux qui fabriquent l'IA, qui ont intérêt à entretenir le battage et dont le métier est de faire les gros titres. En praticienne qui utilise les LLM chaque jour, elle juge qu'ils progresseront mais ne remplaceront pas un humain de compétence équivalente."
+    },
+    1418,
+    1419,
+    719,
+    1229,
+    {
+     "ids": [
+      477,
+      609,
+      610
+     ],
+     "titre": "L'humour, signal qu'une IA nous comprend assez pour nous manipuler",
+     "detail": "Faire rire exige de la surprise et un modèle très fin (une théorie de l'esprit complète) de ce que pense l'auditeur. La personne (Philip Su) n'a encore jamais vu une blague drôle venant d'un LLM. Le jour où une IA fera vraiment rire, ce sera un signal d'alarme : elle pourrait nous faire faire bien d'autres choses. Il juge illusoire, et mal fondée, l'idée que des garde-fous ou notre intelligence suffiront à contenir une telle intelligence."
+    },
+    1796,
+    1798,
+    1956
+   ]
+  },
+  {
+   "titre": "Juger les promesses : productivité réelle, battage et preuves",
+   "fiches": [
+    {
+     "ids": [
+      1256,
+      1257,
+      2282
+     ],
+     "titre": "Se fier à ce qui marche déjà, pas aux démos truquées ni aux prédictions",
+     "detail": "Gergely Orosz déteste voir des entreprises simuler sciemment des capacités dans des démos truquées, avec l'IA et maintenant aussi le logiciel. Les projections à un, deux ou trois ans échouent souvent : depuis 2013, Musk annonce la conduite autonome à un ou deux ans (sans mentir selon lui) ; la loi de Moore n'était une loi qu'après coup ; Gartner prévoyait environ 70 % de logiciel no-code ou low-code en 2024. Le progrès s'envole parfois et parfois retombe. Il ne faut pas ignorer l'avenir, mais personne ne le prédit (comme pour le COVID) : l'ingénieur croit ce qu'il voit fonctionner."
+    },
+    453,
+    2551,
+    2564,
+    2561,
+    {
+     "ids": [
+      522,
+      2743
+     ],
+     "titre": "Deux tests sceptiques : une appli impossible sans IA, ou construite pour 10 % du coût",
+     "detail": "Premier test : existe-t-il une application excellente en elle-même qui n'aurait pas pu exister sans IA ? Second test : une très bonne application construite pour 10 % du coût, du temps ou du risque ? Demetri Spanos dit n'avoir vu ni l'un ni l'autre et demande qu'on lui montre des contre-exemples."
+    },
+    {
+     "ids": [
+      523,
+      669,
+      2744
+     ],
+     "titre": "Gain de valeur économique réel avec l'IA : environ 20 %, pas 10 fois",
+     "detail": "Demetri Spanos mesure la valeur économique produite par une équipe en 6 mois avec l'IA par rapport à ce qu'elle aurait produit sans, et non le nombre de PR générées : une métrique difficile à truquer. Pour des équipes matures et sophistiquées de 5 à 10 ingénieurs, d'après des études informelles chez des clients, il estime le gain à environ 20 % ; il n'a jamais vu de facteur 10. Limite : il voit trois à cinq entreprises par an, loin d'un large échantillon."
+    },
+    {
+     "ids": [
+      751,
+      2286
+     ],
+     "titre": "Coder n'est que 15 % de la journée : les gains sont surtout de la quantité",
+     "detail": "Le code ne représente qu'environ 15 % de la journée d'un développeur ; le reste consiste en tâches floues, aux entrées et sorties mal définies, où l'IA peine. Les recherches récentes montrent des gains surtout sous forme de pull requests plus nombreuses (quantité, pas qualité), et selon une étude d'Uplevel, le code écrit avec Copilot augmente les bugs de 41 %. Faire écrire des systèmes entiers qu'on ne comprend pas est plus risqué que le copier-coller. État des choses fin 2024."
+    },
+    2425,
+    199,
+    521,
+    525,
+    526,
+    2527,
+    2597,
+    2600,
+    2601,
+    2602,
+    2599,
+    2605,
+    2606,
+    2581,
+    2568,
+    2570,
+    2572,
+    2573,
+    2574,
+    2575,
+    2571,
+    2576,
+    2577,
+    2485,
+    2495,
+    1417,
+    2559,
+    2560
+   ]
+  },
+  {
+   "titre": "Emplois et marché : remplacement, augmentation et licenciements",
+   "fiches": [
+    {
+     "ids": [
+      670,
+      696
+     ],
+     "titre": "La seule prédiction sûrement fausse : que ton métier restera le même",
+     "detail": "Qu'on croie à l'augmentation ou au remplacement par l'IA, les métiers du logiciel changent plus vite que jamais. Il faut choisir explicitement un scénario et prendre des mesures actives ; penser que son métier sera identique dans un an est presque sûrement faux, et ne rien faire, pour l'un comme pour l'autre scénario, est la seule position perdante à coup sûr, car on se laisse distancer (formulation tirée de l'échange d'introduction avec Philip, janvier 2026)."
+    },
+    722,
+    704,
+    {
+     "ids": [
+      752,
+      805,
+      2288
+     ],
+     "titre": "La liste de tâches ne sera jamais vide : les emplois de développeur sont protégés",
+     "detail": "Le travail à faire recule comme l'horizon à mesure qu'on avance. En près de 20 ans chez Amazon, dont 5 comme principal, Steve n'a jamais vu un backlog qui ne s'étende pas à perte de vue ; aucun produit logiciel n'est jamais fini. Même si tout ce qui figure sur la liste est fait, la frontière des problèmes s'étend et il faudra encore prioriser, comme un ballon qu'on serre d'un côté (Aneesh Chopra répond que la priorisation remontera au niveau de l'ambition de l'entreprise entière). Quand ça casse, c'est un ingénieur compétent qui répare. Les LLM sont excellents pour le code répétitif et aident les débutants ; ils accéléreront le développement et élèveront les attentes envers un bon développeur."
+    },
+    2289,
+    {
+     "ids": [
+      1970,
+      2791
+     ],
+     "titre": "Les métiers de développeur changent mais ne disparaissent pas (paradoxe de Jevons)",
+     "detail": "Un logiciel moins cher et plus facile à créer crée plus de demande. Exemple d'Arjay McCandless : une application de pêche généraliste et rentable pour 50 millions de pêcheurs américains peut se doubler d'une version pour la Gen Z (5 millions) ou pour des anciens, variantes devenues rentables parce qu'une seule personne peut les faire au lieu de cinq. Il prévoit beaucoup de petites entreprises aux publics différents plutôt qu'une méga-entreprise de 100 000 développeurs."
+    },
+    2276,
+    2424,
+    812,
+    2615,
+    {
+     "ids": [
+      440,
+      2110
+     ],
+     "titre": "L'IA sert de prétexte commode aux licenciements, qui viennent surtout de la finance",
+     "detail": "Dave Anderson n'est pas convaincu que les licenciements viennent de l'IA : c'est une excuse commode à donner au public et aux investisseurs. Elle rend peut-être certains ingénieurs plus efficaces et accélère l'écriture du code, mais le temps gagné est souvent dépensé en aval, et l'idée d'une destruction massive des effectifs est très exagérée. Les embauches ont suivi les taux de la Fed : taux bas, recrutements massifs ; hausse des taux, licenciements. Il faut surveiller les taux."
+    },
+    358,
+    2272,
+    1415,
+    {
+     "ids": [
+      452,
+      592
+     ],
+     "titre": "Personne ne sait quels métiers résisteront à l'IA",
+     "detail": "Les listes de métiers « à l'abri » (plombier, machiniste, psychiatre) ne sont que des conjectures mal fondées : le go était jugé imbattable après la victoire de Deep Blue sur Kasparov, puis a été battu ; des jeunes disent préférer une thérapie par IA qui ne les juge pas ; la robotique pourrait n'avoir que quelques années de retard sur le langage. Même les chercheurs en IA sont surpris par leurs modèles, donc un journaliste ou une école de commerce ne peut pas prédire quels métiers sont sûrs. Il faut se méfier de quiconque recommande un domaine précis comme refuge."
+    },
+    1424,
+    682,
+    683,
+    684,
+    721,
+    720,
+    460,
+    461,
+    462
+   ]
+  },
+  {
+   "titre": "Juniors, intermédiaires et seniors : qui est exposé et comment former la relève",
+   "fiches": [
+    499,
+    500,
+    {
+     "ids": [
+      1634,
+      2268,
+      2589
+     ],
+     "titre": "Ne plus embaucher de juniors, c'est préparer une pénurie de seniors",
+     "detail": "Les seniors ont d'abord été juniors : en cessant d'embaucher des débutants, on coupe la filière et il pourrait manquer de seniors dans cinq ans, d'autant que Steve doute que l'IA remplace bientôt un senior. Problème démographique : avec des entrées très structurées et des critères de réussite précis, une IA peut livrer un travail de junior de 1 000 à 5 000 lignes (Casey précise que Dimitri, tests à l'appui, la juge proche d'un junior). Steve demande comment un junior ou un jeune diplômé devrait aborder le marché."
+    },
+    {
+     "ids": [
+      317,
+      1708
+     ],
+     "titre": "Qui formera les prochains seniors si l'IA fait le travail des juniors ?",
+     "detail": "Tant de code et de tâches autrefois confiés aux juniors sont désormais faits par l'IA que Christophe Bisciglia s'inquiète du renouvellement des ingénieurs seniors. Il ne croit pas pour autant que l'IA prendra complètement le relais ; il ne sait pas ce qui arrivera si elle fait aussi le travail des seniors, mais pense que tous les métiers vont changer."
+    },
+    1195,
+    1194,
+    1220,
+    1224,
+    1227,
+    {
+     "ids": [
+      1196,
+      1197
+     ],
+     "titre": "Petites cellules junior plus senior, comme un apprentissage",
+     "detail": "Selon The Pragmatic Engineer, les offres de développeurs ont augmenté depuis environ six mois (peut-être un paradoxe de Jevons), d'où un optimisme mesuré. Comme les résultats obtenus avec l'IA varient beaucoup selon l'expérience, Steve imagine des petites équipes (pods), même avec 20 à 50 rapports par manager, où le junior observe le senior piloter l'IA, comme l'apprentissage médiéval : on y transmet ce qui ne s'écrit pas. Aujourd'hui, des équipes nombreuses sur un même codebase communiquent mal."
+    },
+    2271,
+    2429,
+    {
+     "ids": [
+      2341,
+      2430
+     ],
+     "titre": "Juniors et intermédiaires : l'IA permet de dépasser des seniors sceptiques",
+     "detail": "Pour un junior ou un profil intermédiaire, c'est une occasion de doubler les seniors qui ont beaucoup d'expérience mais ne croient pas encore à l'IA : l'écart s'est beaucoup réduit. Les compétences liées à un langage ou framework précis (Java, C#) valent moins. Savoir exploiter la puissance de calcul des agents permet de faire bien plus que ceux qui s'appuient seulement sur leur expérience de mécaniques très précises."
+    },
+    1730,
+    1731,
+    2592,
+    2431,
+    2433,
+    2513,
+    1844
+   ]
+  },
+  {
+   "titre": "Rester employable : quoi faire dans sa carrière",
+   "fiches": [
+    320,
+    697,
+    459,
+    699,
+    {
+     "ids": [
+      863,
+      1666
+     ],
+     "titre": "La prise en main des outils d'IA est rapide : on en surestime l'importance",
+     "detail": "Les outils comme Cursor ou Claude Code sont parmi les plus intuitifs : un programmeur peut se mettre à niveau, et rattraper un an de nouveautés, en environ une journée, même après un long retard. Il reste quelques subtilités, comme demander d'abord un plan à l'outil avant de l'exécuter, ce qui n'est pas une courbe d'apprentissage pour un développeur. Les gens se focalisent beaucoup trop sur cet apprentissage ; NeetCode ne croit pas à la formule « quelqu'un qui utilise l'IA vous remplacera »."
+    },
+    1667,
+    {
+     "ids": [
+      725,
+      1420
+     ],
+     "titre": "Intégrer l'IA à son travail tout de suite, en restant sceptique et sélectif",
+     "detail": "L'IA ne prendra pas votre travail mais en fera partie : mieux vaut l'intégrer tôt au quotidien, pour qu'elle vous rende meilleur dans votre métier. Restez sceptique, n'en dépendez pas à 100 %, ne misez pas sur le vibe coding, et choisissez avec soin vos outils parmi les nombreux lancements."
+    },
+    796,
+    2426,
+    2428,
+    {
+     "ids": [
+      531,
+      664
+     ],
+     "titre": "Les entreprises gardent et récompensent ceux qui appliquent vraiment l'IA",
+     "detail": "Les gros contributeurs et hauts performeurs qui comprennent l'IA et savent piloter des agents sont plus récompensés que jamais, alors qu'on imaginait six mois plus tôt remplacer les équipes d'ingénieurs par des chefs de produit avec un abonnement Claude Code, ce qui ne s'est pas vérifié. D'après ce que Steve voit, ceux qui appliquent l'IA à leur travail sont retenus ; ceux qui ne contribuent pas clairement et ne s'y mettent pas risquent davantage d'être licenciés."
+    },
+    668,
+    665,
+    {
+     "ids": [
+      511,
+      1299
+     ],
+     "titre": "Faire en sorte que le directeur préfère passer par vous plutôt que par l'IA",
+     "detail": "Un directeur pourrait demander directement à un LLM « améliore la latence P95 » ; votre valeur est la compréhension et l'expertise qui permettent de le faire mieux que lui, pour qu'il continue à vous confier le travail. Il ne faut pas le faire de façon pathologique (rétention d'information, système obscur qui garantit l'emploi) mais de façon vertueuse. Demetri Spanos raisonne sur un horizon d'environ 5 ans (au moins) pour les juniors qu'il mentore."
+    },
+    {
+     "ids": [
+      512,
+      1300
+     ],
+     "titre": "Garder l'avantage sur le LLM en lisant le code et en connaissant l'architecture",
+     "detail": "Quand le directeur vous sollicite, pouvoir répondre que vous avez lu le code, que vous comprenez l'architecture et que vous saurez orienter le LLM à tel et tel endroit, ce qu'il ne saurait pas faire. Cet avantage vaut pour l'instant : le jugement d'ingénierie informel des IA s'améliore, on ne sait pas de combien, et il est difficile à quantifier."
+    },
+    1293,
+    501,
+    809,
+    1794,
+    1795,
+    2072,
+    2076,
+    {
+     "ids": [
+      1422,
+      2022
+     ],
+     "titre": "Automatisez agressivement ce qui n'a pas de valeur différenciante",
+     "detail": "Il n'y a rien de sacré dans un clic de souris : on devrait être récompensé d'automatiser. Confier à l'ordinateur et à l'IA tout le travail lourd non différenciant ; écrire ses scripts à la main serait absurde, comme se priver du copier-coller (un script lui prenait de nombreuses heures ; il en prend encore, mais délègue). À l'objection que la récompense est plus de travail, Steve répond : tant mieux si ce travail a plus de levier et un périmètre plus large ; si c'est le même type de travail, automatisez au niveau méta. Il ne croit pas qu'il faille protéger le travail actuel."
+    },
+    1180,
+    2201,
+    2202,
+    {
+     "ids": [
+      2054,
+      2281
+     ],
+     "titre": "Travail manuel et compréhension en profondeur sous-évalués, IA surévaluée",
+     "detail": "Selon Gergely Orosz, l'IA est surévaluée et le travail manuel sous-évalué : on a trop tendance à vouloir tout déléguer à Copilot. Il cite Chip Huyen, qui a suivi à la main 900 dépôts pour faire son schéma, sans outil d'IA. Comprendre chaque étape de ce que produit une IA ou un framework prend plus de temps mais rend expert, jusqu'au niveau senior ou staff que l'on appelle pour résoudre les problèmes."
+    },
+    {
+     "ids": [
+      2793,
+      2794
+     ],
+     "titre": "Faire un projet d'infrastructure difficile plutôt qu'un énième front-end",
+     "detail": "L'IA rend les projets bien plus rapides et on sous-estime ce qu'on peut créer. Étudiants : au lieu d'un front-end, cloner un service comme AWS Lambda, par exemple à partir d'un sujet vu en cours ; on y rencontre des problèmes intéressants. Un projet difficile sur le CV démarque facilement : les occasions abondent parce que les gens évitent ce qui est dur, comme les vidéos d'algorithmique en 2020. Si on y prend plaisir, cela fait sortir du lot."
+    },
+    {
+     "ids": [
+      1244,
+      1709
+     ],
+     "titre": "Les recruteurs veulent un signal sur votre capacité à produire avec l'IA",
+     "detail": "L'IA est devenue un outil quotidien, comme VS Code ou Stack Overflow, et influence fortement la productivité : le recrutement doit en capter un signal, même si les entreprises cherchent encore comment. Ordre de grandeur avancé par Michael Novati : à compétences égales, un candidat qui ne sait pas s'en servir pourrait produire 0 à 1x, contre 5x pour quelqu'un de très bon. Il pense que l'IA en entretien est là pour rester, même si le format continuera d'évoluer."
+    },
+    1633,
+    1253,
+    {
+     "ids": [
+      1582,
+      2588
+     ],
+     "titre": "Les plus précieux demain : de bons programmeurs pas attachés à l'acte de coder",
+     "detail": "Le métier pourrait devenir la surveillance d'IA : même de très bons programmeurs pourraient devoir relire et ramener au niveau attendu le code généré. Les plus précieux seraient ceux qui maîtrisent la programmation, aiment lire et vérifier, et voulaient surtout le résultat : ils ne s'épuiseront pas et sauront réparer les dégâts. Ceux qui, comme Casey, aiment avant tout écrire le code risquent de partir ; il se sent chanceux d'avoir vécu une époque où ce plaisir était bien payé."
+    },
+    1843,
+    2556,
+    2557,
+    2613,
+    2612,
+    2748,
+    2749
+   ]
+  },
+  {
+   "titre": "Le nouveau métier : chef d'équipe d'agents, rôles produit et généralistes",
+   "fiches": [
+    {
+     "ids": [
+      475,
+      1217
+     ],
+     "titre": "Le développeur devient chef d'une équipe d'agents",
+     "detail": "Les outils ont progressé des exercices bien définis à la lecture de toute une base de code avec planification avant d'écrire. Quand le volume de code ne distingue plus, l'ingénieur devient chef d'une équipe d'agents, comme des stagiaires très capables qu'il faut recadrer et empêcher de dérailler. L'expérience d'avoir vu des projets échouer de nombreuses façons permet de reconnaître les mêmes échecs quand on lâche des agents sur un projet. Steve demande si l'époque de la machine à coder touche à sa fin."
+    },
+    890,
+    673,
+    474,
+    886,
+    514,
+    1793,
+    2434,
+    233,
+    234,
+    219,
+    235,
+    801,
+    802,
+    803,
+    807,
+    2445,
+    2446,
+    2447,
+    906,
+    2439,
+    2440,
+    2441,
+    2436,
+    2435,
+    352,
+    798,
+    799,
+    2432,
+    880,
+    972,
+    1413
+   ]
+  },
+  {
+   "titre": "Travailler avec des agents de code : pratiques, contexte et garde-fous",
+   "fiches": [
+    473,
+    888,
+    2563,
+    883,
+    898,
+    1919,
+    1955,
+    1954,
+    1958,
+    1959,
+    1922,
+    1952,
+    1950,
+    2402,
+    1915,
+    1916,
+    1917,
+    1920,
+    1921,
+    1923,
+    1925,
+    1296,
+    1297,
+    {
+     "ids": [
+      1218,
+      2770
+     ],
+     "titre": "Avec l'IA, le volume de code n'impressionne plus et les règles de qualité se rediscutent",
+     "detail": "Comme l'IA permet de produire énormément et vite, même les juniors sont désormais censés produire beaucoup, et les hypothèses sur la manière d'écrire du code sont remises en question. Avant, copier une classe et changer trois lignes ne passait jamais la revue ; si des pipelines d'IA maintiennent une bibliothèque que personne ne lit, dupliquer un peu de code (entorse à DRY) pour gagner en performance peut devenir acceptable. Il vaut mieux observer ce qui se passe réellement que s'en tenir aux analogies, comme celle d'une équipe de stagiaires à gérer."
+    },
+    806,
+    1491,
+    2437,
+    1735,
+    2363,
+    1416,
+    689,
+    686,
+    1377,
+    901,
+    902,
+    1926,
+    1930,
+    1957,
+    1372,
+    1378,
+    {
+     "ids": [
+      22,
+      895
+     ],
+     "titre": "Gérer plusieurs agents pose des problèmes d'équipe, sans les problèmes humains",
+     "detail": "Même si l'on peut redonner 500 fois la même tâche à un agent, des périmètres qui se chevauchent les font se marcher dessus : merges, dépendances et séquencement (faire attendre un agent qu'un autre ait fini). Ces compétences de coordination, qu'on peut apprendre dès le lycée, diffèrent de la programmation mono-fil habituelle."
+    },
+    1927,
+    971,
+    2784,
+    2785,
+    547,
+    1792,
+    1951,
+    889,
+    1596,
+    1597,
+    897,
+    900,
+    1219,
+    550,
+    1938,
+    1939,
+    1935,
+    1932,
+    2505,
+    1960,
+    1961,
+    1973,
+    1975,
+    1947,
+    2508
+   ]
+  },
+  {
+   "titre": "Agents personnels, contenu et usages de l'IA au-delà du code",
+   "fiches": [
+    939,
+    940,
+    943,
+    944,
+    945,
+    946,
+    947,
+    948,
+    967,
+    969,
+    950,
+    962,
+    964,
+    968,
+    1204,
+    958,
+    {
+     "ids": [
+      976,
+      1290
+     ],
+     "titre": "Tous les grands modèles suffisent : bâtir son système de prompts et de contexte",
+     "detail": "Pour avancer son travail, tous les grands modèles (Grok, Claude, ChatGPT, Gemini) sont assez bons : on peut rester sur un seul outil sans avoir toujours la dernière version. Le meilleur modèle change d'une semaine à l'autre et passer sans cesse de l'un à l'autre coûte du temps. En construisant ses compétences (skills), prompts et documents de contexte (même dans Google Docs), on les emporte vers n'importe quel outil sans repartir de zéro."
+    },
+    {
+     "ids": [
+      84,
+      85,
+      983
+     ],
+     "titre": "Juger un nouveau modèle à son écriture et à sa fermeté quand on le contredit",
+     "detail": "Ignorer les démos 3D spectaculaires faites pour les clics. Peter Yang teste deux choses : la qualité d'écriture et la capacité à tenir une position (complaisance). À chaque nouveau modèle, il lance son skill de conseiller, débat avec lui, conteste le plan et observe à quel point il reste cohérent. Beaucoup cèdent au moindre désaccord (« vous avez tout à fait raison, j'avais tort »), ce qui ruine la confiance."
+    },
+    975,
+    356,
+    2023,
+    1627,
+    1628,
+    1629,
+    2498,
+    707,
+    703,
+    674,
+    1706,
+    1700,
+    2443,
+    1802,
+    824,
+    2524,
+    1965
+   ]
+  },
+  {
+   "titre": "Économie de l'IA : coûts, bulle, concurrence et avenir du logiciel",
+   "fiches": [
+    {
+     "ids": [
+      781,
+      1803
+     ],
+     "titre": "Les agents coûteront un temps plus cher qu'un ingénieur, puis presque rien",
+     "detail": "Si l'on apprend à faire coopérer les agents, on pourra en lancer des milliers, voire un million, sur un même problème, à un coût d'abord immense : certains agents coûteront plus qu'un ingénieur. Des pénuries de GPU et d'électricité sont possibles à court terme, mais à long terme, grâce à une meilleure efficacité, le coût doit baisser jusqu'à près de zéro."
+    },
+    535,
+    536,
+    537,
+    538,
+    827,
+    828,
+    821,
+    2565,
+    {
+     "ids": [
+      1258,
+      1747
+     ],
+     "titre": "Risque de bulle : investissements énormes et limites d'électricité, d'eau et de centres de données",
+     "detail": "Des milliards de contrats doivent être honorés pour que chacun continue à taper dans son terminal : les sommes dépensées supposent une industrie bien plus grande qu'aujourd'hui, alors qu'on bute déjà sur l'électricité, l'eau et la construction de centres de données. C'est une incertitude pour qui bâtit sa carrière en supposant que ces outils seront toujours là, meilleurs et en croissance."
+    },
+    1748,
+    1749,
+    1751,
+    2566,
+    2567,
+    2444,
+    822,
+    1732,
+    793,
+    794,
+    {
+     "ids": [
+      795,
+      1583
+     ],
+     "titre": "Un logiciel bien moins cher fera naître des formats inédits, comme YouTube",
+     "detail": "En 2005, on croyait avoir assez de télévision ; des formats natifs inconcevables il y a 20 ans (déballage de jouets, get ready with me) dépassent aujourd'hui la télé classique, et Twitch a surpris de même. Aneesh Chopra attend la même chose pour le logiciel, au-delà de la question de savoir si le monde a besoin de plus de logiciels, et ne prétend pas savoir quels seront ces formats."
+    },
+    813,
+    816,
+    695,
+    1746,
+    711,
+    2506,
+    {
+     "ids": [
+      2484,
+      2622,
+      2623
+     ],
+     "titre": "La décompilation par IA rend les binaires presque aussi ouverts que du JavaScript",
+     "detail": "L'IA décompile de mieux en mieux, car la tâche se vérifie automatiquement (compiler, décompiler, comparer au code source) ; des binaires Adobe et Microsoft auraient été décompilés puis recompilés. Tout binaire livré devient presque aussi lisible que du JavaScript côté client, avec une simple couche d'obfuscation, même si l'on n'y est pas encore à 100 %. Les éditeurs de logiciels commerciaux hors grandes entreprises se demandent déjà s'il faut vendre en SaaS plutôt qu'en binaire, ou, pour un jeu, passer au service en ligne (live service). Demetri Spanos pense que la situation empirera avant de s'améliorer."
+    }
+   ]
+  },
+  {
+   "titre": "Société : partage de la valeur, éducation, droits d'auteur et sécurité",
+   "fiches": [
+    454,
+    463,
+    {
+     "ids": [
+      702,
+      1608
+     ],
+     "titre": "On pourrait payer plus parce qu'un humain a fait la chose",
+     "detail": "Tapis faits main, café préparé par un barista plutôt que par une machine à un bouton : on accepte un produit moins régulier et plus cher parce qu'un humain y a participé ; la question est de savoir si l'on paiera plus, par principe, pour une oeuvre humaine. Philip Su envisage un monde où notre valeur ne viendrait plus de la capacité à battre les machines mais du fait de vouloir contribuer au monde. Steve objecte que c'est peut-être un luxe de riches et que les artistes ont des loyers à payer."
+    },
+    468,
+    465,
+    {
+     "ids": [
+      464,
+      869
+     ],
+     "titre": "Côté optimiste : éducation, santé, pauvreté",
+     "detail": "L'IA offre gratuitement un tuteur infiniment patient à un enfant que les parents ou l'école ne peuvent pas aider : le fils de Philip Su a beaucoup appris avec ChatGPT/GPT pendant ses deux dernières années de lycée, comme avec un Wikipédia qui parle. Il attend aussi des découvertes sur les protéines et la santé, et des progrès sur la pauvreté et les infrastructures, à condition que la technologie soit bien orientée. La question est la répartition de cette abondance."
+    },
+    {
+     "ids": [
+      685,
+      1358
+     ],
+     "titre": "L'IA sera adoptée d'abord là où l'alternative est rien",
+     "detail": "Pour des gens sans accès à un médecin ou à l'école, un outil juste deux fois sur trois vaut mieux que rien, même si les classes aisées ne voudraient pas d'un tel chatbot à la place de leur médecin. Philip Su trouverait dystopique que ses enfants soient éduqués uniquement par l'IA, mais pas pour ceux qui n'ont presque aucun accès à l'école. Les progrès viendront d'abord par ces marges, avant de concurrencer l'offre premium."
+    },
+    692,
+    1847,
+    1848,
+    1849,
+    1850,
+    353,
+    354,
+    2491,
+    466,
+    1477
+   ]
+  }
+ ]
+}

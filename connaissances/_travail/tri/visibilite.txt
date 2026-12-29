@@ -1,0 +1,186 @@
+#186 | Steve Huynh | conseil | 4fGHDelVqu8 0:00 (extrait de gZ2V5VtwrCw) | En stage, profiter de l'attention qu'on reçoit d'office
+À un stagiaire qui demande comment impressionner : on a l'attention de quelqu'un, ne pas la gaspiller à faire la fête. Amazon embauchait des centaines de stagiaires à Seattle. Pas besoin d'un style précis : être vraiment impressionnant dans ce qui vous distingue.
+#291 | Steve Huynh | conseil | 5s5e-CVfKDw 10:29 | Faire moins ne paie que si on le communique
+En partant à l'heure tout en livrant, on est vu comme prêt pour plus de périmètre, à condition de dire ce qu'on a fait d'une façon que ses chefs entendent.
+#298 | Steve Huynh | methode | 67SDQQipZJc 8:10 | Écrire ses 1 à 3 puces comme les verraient les décideurs
+Se demander quelles 1 à 3 puces son manager ou son skip diraient si la réunion avait lieu aujourd'hui : uniquement les grands succès, de leur point de vue. Si elles sont faibles ou absentes, la priorité absolue est la qualité de ce qu'on livre et la relation avec le manager.
+#364 | Steve Huynh | conseil | 7jKH8ROESz0 3:22 | Vérifier tout ce qui sort sous son nom et bâtir une réputation de qualité
+Avant de livrer, écrit par l'IA ou non, vérifier que l'intention est bien dans le changement. La réputation de produire beaucoup de code disparaît ; celle de construire solide sans casser la production sert. « C'est l'agent qui l'a fait » ne passe pas, et il ne donne pas de processus précis car il serait périmé en 3 mois.
+#369 | Steve Huynh | conseil | 7jKH8ROESz0 7:49 | S'approprier un système dont personne ne veut dans son équipe
+L'astreinte n'est qu'un exemple : prendre en charge un système orphelin, souvent les données, rend indispensable. Les tâches ennuyeuses et anciennes sont souvent les tâches critiques.
+#534 | Steve Huynh | conseil | DF5M5CJi9sM 48:38 | Se juger sur les résultats : utiliser l'IA pour livrer plus et plus vite
+Les lignes de code et les tokens brûlés sont de mauvaises mesures parce que ce sont des intrants, faciles à gonfler. Ce qui compte est ce qui a été produit. Comme assurance, il conseille d'utiliser l'IA pour livrer davantage, plus rapidement.
+#557 | David Markley (nom déduit) | methode | DFo_i4B3hLY 0:00 (extrait de RhGbvprFzGw) | Personne discrète : mettre en avant le travail de l'équipe
+Il faut apprendre à se mettre en valeur, même si cela paraît gênant. Astuce : le faire au nom du groupe, puisqu'on n'a pas tout fait seul, être celui qui communique « notre équipe a fait ceci » et citer les contributeurs par leur nom. C'est moins gênant.
+#558 | David Markley (nom déduit) | opinion | DFo_i4B3hLY 0:34 (extrait de RhGbvprFzGw) | Le vrai risque est d'être invisible
+Penser que le bon travail parle de lui-même est un piège : des ingénieurs avec plus de commits et de travail réussi se sont étonnés de ne pas être mieux évalués. Il ne faut pas rester silencieux.
+#612 | Ethan Evans | opinion | Gf0pR4_bv-o 3:20 | « Travailler dur et espérer être remarqué » est une mauvaise stratégie
+C'est l'approche par défaut de la plupart des ingénieurs. Elle ne différencie pas : dans beaucoup d'entreprises, plein de gens travaillent dur et espèrent aussi être remarqués. Les meilleurs projets, les présentations au CEO ou les voyages clés vont souvent à ceux qui pensent à leur positionnement.
+#754 | Gergely Orosz (nom déduit) | conseil | IH3lL6qxSSI 0:00 (extrait de o7Asyo9s2_M) | Pour être remarqué du management, d'abord exceller dans son travail
+Conseil d'un ancien manager aux juniors et mid-level : écraser le travail assigné, s'intégrer vite, demander du feedback, repérer les meilleurs ingénieurs et les imiter, livrer de façon fiable. Vouloir progresser, mais surtout aider l'équipe et l'entreprise.
+#792 | Aneesh Chopra | conseil | L4-sJcTr0YU 7:41 | Comportez-vous en fondateur dans la salle
+Supposez que vous avez le droit de donner votre avis et prenez la responsabilité d'avoir un point de vue : cela vous distingue. Sans être bavard au point de nuire, la timidité ne sert jamais en début de carrière : dites oui, dites la vérité, faites le travail en plus, menez ou suivez selon le cas.
+#881 | Steve Yegge | anecdote | MFsYKQdcdz0 15:23 | Son mémo fuité est devenu une légende qui a ouvert des portes et créé des attentes
+Le mémo critiquant Google+, écrit ivre et publié par accident, l'a placé au centre des médias. Sa réputation a gonflé au point que Grab attendait qu'il règle tout d'un coup de baguette, mais au bout du compte cela a été bon pour sa carrière.
+#973 | Steve Huynh | anecdote | OE4lIN235EQ 41:45 | Steve a raté une audience en ne promouvant pas son propre article
+Trung Phan a repartagé son article Substack et obtenu environ un demi-million d'impressions, alors que Steve ne l'avait pas promu lui-même sur X. S'il l'avait fait, il aurait été proche de la monétisation.
+#1081 | Steve Huynh | conseil | R4ZhSoZwiyk 0:00 | Avant de chercher la visibilité, faire un travail remarquable.
+La visibilité s'obtient d'abord par un travail notable, sinon elle attire l'attention sur un travail médiocre. Être plus bruyant et en faire plus est la mauvaise approche. Il a été principal engineer chez Amazon et coache des développeurs sur ce point.
+#1082 | Steve Huynh | anecdote | R4ZhSoZwiyk 1:06 | « Mets-toi devant des choses plus intéressantes » : la technique parfaite ne suffit pas.
+Un jeune photographe de National Geographic demande à un vieil éditeur si ses photos sont techniquement bonnes. Elles le sont (exposition, netteté, composition), mais il ne pointait l'appareil sur rien qui vaille la peine. Au travail, examiner la nature du travail avant de chercher des spectateurs : il doit avoir un impact significatif ou faire de vous une exception.
+#1083 | Steve Huynh | methode | R4ZhSoZwiyk 1:41 | L'impact significatif est un changement mesurable d'une métrique qui intéresse les gens.
+Le quantitatif est le meilleur, le qualitatif marche aussi. L'argent est la métrique la plus évidente (revenus ou coûts réduits), mais il peut s'agir de fonctionnalités livrées, d'adoption ou d'utilisateurs actifs mensuels, selon l'entreprise. Lui comptait ses entretiens menés alors que seul le nombre de bonnes embauches intéressait. Remplir la cafetière plus souvent ne comptera pas dans un dossier de promotion.
+#1084 | Steve Huynh | conseil | R4ZhSoZwiyk 2:45 | Ce qu'on ne peut pas mesurer ne donne pas de crédit, même si c'est utile.
+La productivité ou l'expérience développeur sont très difficiles à mesurer : on peut y avoir un impact réel et ne rien en retirer. C'est injuste, mais c'est ainsi. Avant de lancer un travail, se demander comment on mesurera son impact.
+#1085 | Steve Huynh | anecdote | R4ZhSoZwiyk 4:24 | Un test A/B a transformé une chaîne manquante en un gain d'environ 2 millions de dollars par an et une promotion.
+Un ami junior a vu qu'il manquait sur le site allemand d'Amazon le message « plus que quelques-uns en stock ». Au lieu de simplement l'ajouter, il a monté un test A/B (moins d'une heure chez Amazon) pour chiffrer le gain, environ 2 millions de dollars de ventes brutes par an. Il a reçu le prix Just Do It, serré la main de Jeff Bezos et a été promu aussitôt, sans écrire de code.
+#1087 | Steve Huynh | methode | R4ZhSoZwiyk 6:02 | Se différencier là où la concurrence est faible, par exemple en possédant le système dont personne ne veut.
+Amazon classe les gens les uns par rapport aux autres (les derniers en PIP puis licenciés), il faut être au moins dans le quart supérieur. Il a demandé à son manager à sortir de la rotation d'astreinte pour prendre en charge un rapprochement mensuel de transactions jugé urgent par la finance, et que tout le monde évitait. Il a corrigé tous les problèmes, a pris son temps pour revenir en astreinte et en a fait un travail très visible, devenu un jeu.
+#1088 | Steve Huynh | conseil | R4ZhSoZwiyk 6:36 | Quand les gens fuient une tâche, envisager de courir vers elle.
+On n'a pas besoin de faire un travail extraordinaire si on zigzague quand tout le monde va droit. Il note que des entreprises, dont Amazon, cherchent à réembaucher les seuls qui savaient comment marchaient certains systèmes.
+#1089 | Steve Huynh | conseil | R4ZhSoZwiyk 7:10 | Amplifier ses forces plutôt que combler ses faiblesses.
+Travailler ses points faibles ramène à la moyenne, et la moyenne ne se voit pas. Identifier ses forces et les amplifier. Chez Amazon, sa force était « Think Big », l'un des principes de leadership.
+#1090 | Steve Huynh | anecdote | R4ZhSoZwiyk 7:44 | Proposer sa force aux équipes sans forcer la vente l'a associé à des projets très visibles.
+Il disait simplement aux équipes qu'il était bon pour voir plus grand. Les équipes qui sentaient ne pas penser assez grand l'ont fait venir comme consultant, et il est devenu « le gars qu'on appelle pour penser plus grand ».
+#1091 | Steve Huynh | methode | R4ZhSoZwiyk 8:18 | Relier son travail à ce que la direction regarde déjà, au lieu de tirer son attention vers soi.
+Il n'y a que deux façons d'obtenir de l'attention : déplacer celle des gens vers son travail, ou relier son travail à ce qui les occupe déjà. La direction est concentrée sur le business, il faut donc aller la trouver là et expliquer ce que le travail apporte.
+#1093 | Steve Huynh | methode | R4ZhSoZwiyk 9:56 | Choisir son travail selon les objectifs de son équipe ou de son skip-manager.
+Les S-team goals d'Amazon (six à douze objectifs annuels des SVP) attiraient l'attention par définition. À défaut, remonter la hiérarchie : objectifs d'équipe, puis du manager du manager. Ceux qui jugent votre performance sont eux-mêmes mesurés, et contribuer à leurs objectifs rend très visible.
+#1096 | Steve Huynh | conseil | R4ZhSoZwiyk 11:33 | Sur-communiquer son travail à impact : le risque réel est d'être invisible, pas trop bruyant.
+Envoyer des points d'avancement par e-mail, Slack ou autre. Les gens filtrent ce qui ne les intéresse pas, et si on vous demande d'espacer, il suffit d'en envoyer moins. On décroche surtout parce que le message est mal écrit : liste de tâches pleine de jargon.
+#1098 | Steve Huynh | conseil | R4ZhSoZwiyk 12:40 | Écrire pour que les autres puissent répéter votre statut, et votre nom avec.
+Un lecteur interpellé dans le couloir doit pouvoir répondre « oui, c'est vert » sur le projet. Il se sent au courant et sait renvoyer vers vous pour la suite.
+#1125 | David Markley | conseil | RhGbvprFzGw 10:56 | Le travail ne parle pas tout seul
+Un ingénieur discret doit présenter ce qu'il a construit devant des groupes plus larges que le standup. Soit parler soi-même, soit trouver des avocats qui parlent plus fort. Une bonne première étape : présenter avec un partenaire plus à l'aise avec qui on a travaillé.
+#1126 | David Markley | methode | RhGbvprFzGw 11:29 | Écrire et diffuser l'impact de son travail
+Rédiger ce qu'on a fait et le partager : pourquoi c'était important, ce que ça a fait, l'effet sur l'entreprise. Plus on est senior, plus il faut montrer l'amélioration pour le business.
+#1127 | David Markley | methode | RhGbvprFzGw 13:06 | Créer soi-même le forum où parler de son travail
+S'il n'existe pas d'endroit pour être vu (le standup ne suffit pas), proposer une revue technique hebdomadaire ou mensuelle sur les problèmes complexes. David a vu un ingénieur discret, devenu principal chez Amazon, le faire. Pas besoin de l'animer soi-même.
+#1132 | Steve Huynh | conseil | RhGbvprFzGw 15:48 | Annoncer ses victoires dans autant de canaux que possible
+E-mails aux listes de diffusion, techniques ou non, canaux Slack, conversations avec les collègues. Chacun peut filtrer ce qui ne l'intéresse pas. Si on craint d'en faire trop, baisser le volume : le vrai risque est d'être invisible.
+#1133 | David Markley | methode | RhGbvprFzGw 17:30 | Présenter les réussites au nom de l'équipe pour éviter la gêne
+Pour quelqu'un que l'autopromotion gêne : être celui qui communique « notre équipe a fait ceci » et nommer les contributeurs. La limite dépend de la culture (certains dirigeants sanctionnent l'excès), mais mieux vaut la tester que renoncer.
+#1135 | David Markley | opinion | RhGbvprFzGw 19:08 | Les commits et métriques ne prouvent pas l'impact
+Des ingénieurs demandent pourquoi leurs nombreux commits ne donnent pas une meilleure évaluation. Le nombre de check-ins ne dit pas sur quoi on a travaillé, et le standup ne rend pas visible. Il faut expliquer le travail lui-même.
+#1286 | Steve Huynh | methode | UAzQZdttdsA 8:46 | Tenir un « brag book » de ses réalisations
+À chaque travail à fort impact, il crée une entrée à partir d'un modèle : résumé, contexte, impact documenté, avec captures d'écran et fichiers pour les détails. Pour refaire son CV ou préparer des histoires d'entretien comportemental, il part de ce carnet. Il pense la carrière en rétrospectif (ce qu'on a accompli) et prospectif (ce qu'on veut faire).
+#1359 | Steve Huynh | anecdote | XL-Tge8a2eg 1:38 | Un petit correctif mesuré a valu une promotion immédiate
+Un ami junior a ajouté un message manquant sur la page de résultats d'Amazon (« plus que trois en stock ») et, avant, monté un test A/B d'une heure : 2 millions de dollars de ventes annuelles en plus, le Just Do It Award et une promotion immédiate.
+#1360 | Steve Huynh | methode | XL-Tge8a2eg 1:38 | Définissez la mesure d'impact avant de commencer
+Demandez-vous quel graphique montera grâce à votre travail. Si ce n'est pas mesurable ou seulement indirectement, réfléchissez à l'utilité du projet tel que cadré. Ne cherchez pas les preuves après coup.
+#1387 | Steve Huynh | exemple | Xa0Dcxd-qA8 12:01 | Refactoring ignoré contre script salué
+Des semaines de refactoring d'un codebase : un poli « beau travail ». Deux heures d'un script Python économisant des heures hebdomadaires à la gestion de programme : remerciements en réunion et demandes d'autres équipes.
+#1388 | Steve Huynh | methode | Xa0Dcxd-qA8 12:36 | La boucle de valeur : résoudre, généraliser, annoncer
+1) Résoudre complètement le problème d'une seule personne. 2) En faire un outil ou processus réutilisable, documenté, dans un dépôt partagé. 3) L'annoncer (canal d'équipe, réunion, wiki) : problème, outil, mode d'emploi. Le script de Steve est passé en production et d'autres équipes l'ont forké.
+#1436 | Steve Huynh | opinion | Z9UrJdd2CFs 0:33 | Le choix n'est pas entre rester soi et se vanter, mais entre invisible et visible
+Beaucoup taisent leur travail par peur de passer pour un lèche-bottes, et leur bon travail reste invisible. Or être invisible est un problème.
+#1437 | Steve Huynh | exemple | Z9UrJdd2CFs 1:06 | Un courriel quotidien à des milliers de personnes a contribué à sa promotion principal
+Sur un projet de près de 100 équipes, à échéance fixe et des milliards en jeu, Steve envoyait en plus des rapports du TPM son propre point quotidien : avancement, besoins d'aide, blocages, suite. Pendant près de 4 mois chacun a vu qui pilotait ; ceux que cela gênait filtraient ou se désabonnaient, et au lancement à temps personne n'avait besoin qu'on rappelle son rôle.
+#1439 | Steve Huynh | methode | Z9UrJdd2CFs 2:10 | Commencer par mettre en avant les autres
+Saluer la contribution d'un collègue dans un canal public, en réunion, ou écrire à son manager « je voulais que tu saches que Raj a vraiment assuré sur ce projet ». Trente secondes, personne n'en est agacé, et l'on découvre que la visibilité n'a rien de sale.
+#1440 | Steve Huynh | exemple | Z9UrJdd2CFs 2:42 | Formulation pour s'inclure sans se vanter
+« L'équipe a livré à temps. Les tests de Raj ont été décisifs et je suis fier du travail d'intégration que j'ai apporté. » C'est un compte rendu exact. Puis prendre la dernière entrée de son brag book et la partager dans un canal d'équipe ou un point d'avancement.
+#1469 | Carlos Arguelles | methode | _ToZs0OVAUs 9:57 | Une histoire « panne, correction, panne évitée » fait adopter un outil
+Après la panne, il a construit un test de charge, qui a évité une autre panne. Ce récit concret lui a permis de le diffuser : une équipe, puis 2, 5, 10, puis partout ; contributions ouvertes ; c'est devenu l'outil de test de charge d'Amazon.
+#1480 | Carlos Arguelles | conseil | _ToZs0OVAUs 29:16 | Avoir un avis et défendre sa vision pour être remarqué
+Les uns attendent qu'on leur dise quoi faire ; les autres ont une opinion sur leur carrière et leur produit et cherchent à influencer. Les introvertis le peuvent aussi par mails, messages Slack ou documents ; certains des plus influents qu'il connaît sont très timides.
+#1535 | Ethan Evans | critere | aTshQwxKk4Q 1:39 | Ce qu'un VP retient d'un skip-level : des idées, de la profondeur, de l'enthousiasme et de la collaboration
+Comme VP chez Amazon, Ethan Evans poursuivait des skip-levels avec certaines personnes trois ou quatre niveaux plus bas et pas avec d'autres plus gradées. Il regardait : la personne discute-t-elle d'idées intéressantes, réfléchit-elle en profondeur, le surprend-elle, est-elle enthousiaste et collaborative ?
+#1537 | Ethan Evans | methode | aTshQwxKk4Q 2:48 | Venir à un skip-level avec quelque chose que le dirigeant ignore
+Demander « comment grandir ici ? » est ambitieux mais creux et ne marque pas. Ethan répondait aux demandes de skip-level : venez préparé à m'apprendre quelque chose que je ne sais pas. Certains y arrivaient mieux que d'autres ; la charge d'apporter de la valeur est sur le demandeur.
+#1619 | Brian Liu | opinion | ciMZ7tylBXs 10:33 | Le travail ne parle pas de lui-même
+Faire seulement du bon travail est le moyen sûr d'être invisible et de ne jamais réussir à négocier sa rémunération, d'autant plus que l'organisation est grande. Il faut faire un peu de bruit, sans en abuser.
+#1621 | Brian Liu | methode | ciMZ7tylBXs 12:15 | Envoyer un e-mail « état de moi » hebdomadaire et mensuel au manager et au skip
+Il contient ce qu'on a accompli, ce qui bloque et ses priorités. En asynchrone, il est difficile de trop communiquer, et cela rend visible un travail qui resterait invisible dans une grande organisation comme Amazon.
+#1622 | Steve Huynh | opinion | ciMZ7tylBXs 12:48 | Aucun manager ne peut voir tout ce qui se passe sur le terrain
+Sur une équipe de développement, il y a trop de choses pour que le manager ou l'évaluateur sache ce qui se passe réellement. Sur-communiquer n'est en fait que communiquer correctement, sans devenir celui qui relance sans cesse.
+#1623 | Steve Huynh | conseil | ciMZ7tylBXs 13:21 | Tenir un brag document et filtrer selon ce qui compte pour le manager
+Cataloguer ses réalisations de l'année et s'assurer que le manager les connaît (Brian complète ensuite : ne pas seulement résumer son travail, distiller ce qui compte pour le manager et le skip et ne faire remonter que l'information essentielle).
+#1624 | Steve Huynh | anecdote | cvhgWgHVJ58 0:00 | Un lancement oublié lui a coûté une meilleure évaluation
+Steve a livré un gros lancement fin janvier ; à la revue, un an après, ni lui ni son nouveau manager ne s'en souvenaient : note « meets expectations » alors qu'il pouvait viser « exceeds » et une bien meilleure augmentation.
+#1625 | Steve Huynh | methode | cvhgWgHVJ58 0:33 | Tenir un « brag book » de ses réussites
+La mémoire, la sienne et celle du manager, ne tient pas sur des mois et le travail est dispersé (Slack, réunions, docs, PR). Tenir un document continu des succès, de l'impact et des livraisons, pas une liste de tâches : environ une page par an.
+#1626 | Steve Huynh | conseil | cvhgWgHVJ58 1:39 | Garder ce document hors de l'ordinateur et des comptes de l'employeur
+En cas de licenciement on perd l'accès à la machine immédiatement ; il a vu des ingénieurs partir en laissant 10 ans de documentation. Le mettre dans son cloud personnel.
+#1630 | Steve Huynh | methode | cvhgWgHVJ58 6:04 | Réutiliser le brag book pour revue, CV, promotion et entretiens
+Faire rédiger le top 5 pour l'auto-évaluation (impact et leadership), ou des puces de CV commençant par l'action avec un impact mesurable. C'est la source de vérité de son récit de carrière.
+#1648 | Steve Huynh | methode | e2hf--WnJ-Y 8:14 | Écrire à son manager le titre qui résume sa contribution
+Un manager qui défend une note avec une liste de 15 éléments convainc moins que celui qui a un titre clair, du genre : grâce à elle, la migration des paiements a été livrée un trimestre plus tôt. La salle comprend aussitôt et valide, que ce soit pour défendre une bonne note ou éviter la case des faibles. Fournis donc toi-même ce titre à ton manager.
+#1649 | Steve Huynh | conseil | e2hf--WnJ-Y 8:14 | Faire connaître sa contribution aux autres managers et aux seniors
+Ta valeur doit être facile à défendre aussi par les autres managers et les contributeurs individuels un ou deux niveaux au-dessus. S'ils savent ce que tu apportes, ils peuvent plaider pour toi. C'était une grande partie du rôle de Steve dans ces réunions (corriger : cette personne a été décisive sur ce sujet), mais uniquement pour les gens dont il connaissait le travail.
+#1725 | Chris Brown | anecdote | frqiUkjxAOE 12:39 | Le succès a beaucoup de pères et les vrais contributeurs sont oubliés
+Beaucoup de gens revendiquent l'origine d'EC2, tandis que certains, comme Ben Black, coauteur du document d'origine et parti un ou deux ans après le début, reçoivent très peu de crédit. Chris cite la remarque de Werner : « le succès a beaucoup de pères ».
+#1805 | Steve Huynh | anecdote | gF_JUryYxe4 0:34 | Des semaines de refactoring ignorées, deux heures de script célébrées
+Après des semaines à améliorer objectivement une base de code, il n'a eu qu'un « nice work » en revue. Un script Python de 2 heures automatisant une tâche manuelle de l'équipe program management, qui lui économisait des heures chaque semaine, a fait de lui un héros. La différence : l'un résolvait son problème à lui, l'autre le leur.
+#1806 | Steve Huynh | methode | gF_JUryYxe4 0:34 | La boucle de valeur : résoudre pour une personne, généraliser, annoncer
+1) Trouver une personne avec un problème agaçant et le résoudre complètement (rapport manuel du manager, test instable). 2) En faire un outil, modèle ou processus réutilisable : site interne, configurable, documenté, dans un dépôt partagé. 3) L'annoncer : canal d'équipe, réunion, page wiki, sous la forme problème commun, outil, mode d'emploi.
+#1807 | Steve Huynh | conseil | gF_JUryYxe4 2:14 | Faire savoir qu'on résout une catégorie de problèmes
+C'est là que la plupart échouent : ils résolvent mais ne disent rien. Annoncer attire d'autres demandes, construit une réputation, des opportunités et la promotion. Son script est passé en production, d'autres équipes l'ont forké et à chaque usage on se rappelait son auteur.
+#1818 | Steve Huynh | conseil | gZ2V5VtwrCw 14:59 | Quand le hasard amène quelqu'un à vous regarder, il doit voir quelqu'un de passionné
+Rencontre fortuite, événement ou visiteur sur votre stream : il ne faut pas qu'à ce moment-là vous ne ressembliez pas à quelqu'un qui mérite une chance. Il n'est pas nécessaire d'être le meilleur au monde, seulement de montrer qu'on s'en soucie un peu plus que la plupart.
+#1819 | Steve Huynh | conseil | gZ2V5VtwrCw 15:31 | Stagiaire ou nouvel arrivant : exploiter l'attention qu'on reçoit par défaut
+À ceux qui demandent comment obtenir une offre de retour après un stage, Steve répond que vous avez déjà l'attention de quelqu'un et qu'il ne faut pas la gaspiller (par exemple en passant l'été à faire la fête). Peu importe l'équipe, le produit ou la stack : impressionnez avec ce qui vous est propre, que ce soit aller au fond des sujets ou très bien présenter son travail. Il suffit de montrer qu'on s'en soucie plus que la moyenne, pas d'être le meilleur au monde.
+#1864 | Steve Huynh | methode | gbkv8Asadh0 0:00 | Tenir un « brag document » de ses réalisations
+Un brag document consigne les réalisations pour les retrouver lors des évaluations de fin d'année, des dossiers de promotion ou de la mise à jour du CV ; l'alimenter prend 30 secondes. Utiliser un outil dans le cloud (Notion, Evernote, Google Docs) pour ne pas le perdre en cas de panne ou de changement d'emploi. Y mettre ce qui a eu de l'impact : être allé au-delà quand l'équipe en avait besoin, un nouveau processus qui économise de l'argent, des gardes reprises à un collègue. Garder juste assez de détail pour se souvenir de la situation plus tard.
+#1866 | Steve Huynh | opinion | gd_q_evF6QI 1:37 | La réputation se bâtit lentement et se perd très vite
+Le menteur finira par être pris et sa réputation s'effondrera : il ne sera pas choisi pour les beaux projets, ni bien évalué, encore moins promu.
+#1979 | Num | conseil | hQPrILnHlpQ 3:21 | Faire un maximum de bruit autour de son travail
+Montrer activement son travail et ses réussites et bâtir sa marque personnelle : publier sur LinkedIn à propos de ses projets, intervenir dans des fils Twitter avec son point de vue, écrire en message privé aux fondateurs d'entreprises qu'on admire. Surmonter la peur d'avoir l'air gênant : plus on s'expose, plus on a de chances d'obtenir ce qu'on veut.
+#1991 | Puja | conseil | hQPrILnHlpQ 17:48 | Résoudre les problèmes importants que personne ne veut toucher
+On se laisse absorber par ce qui est intéressant ; mieux vaut viser ce qui compte pour l'entreprise et que les autres évitent parce que c'est pénible à résoudre. Cela donne de la crédibilité auprès du manager, du skip level et de l'équipe. Ne pas attendre qu'on te dise quoi faire : trouver le problème, présenter ses constats au manager et pousser le changement.
+#1993 | Alex | methode | hQPrILnHlpQ 20:34 | Résoudre des problèmes qui touchent plusieurs personnes
+Clients, coéquipiers, partenaires : par exemple améliorer l'astreinte ou rendre un déploiement de fonctionnalité plus sûr apporte vite de la visibilité. Pour les trouver, écouter les conversations de l'équipe (plaintes sur les déploiements lents). Puis écrire un document (problème, pourquoi le résoudre, ébauche de solution), réunir tout le monde, obtenir l'accord et aller au bout.
+#1997 | Ryan Peterman | conseil | hQPrILnHlpQ 26:09 | Des écrits signés aident à l'évaluation et augmentent la chance
+Un document clair permet au manager de défendre plus facilement une bonne évaluation. Faire circuler des écrits à son nom bâtit sa réputation interne et élargit la « surface de chance » ; or passer au niveau staff et au-delà dépend beaucoup de la chance et des occasions.
+#2030 | Steve Huynh | methode | hmxrOkhUWZ4 14:42 | Verser chaque objectif atteint dans un « brag document »
+Quand un objectif est terminé, comme il représente un accomplissement, il le migre de son modèle d'objectifs vers son brag book, le recueil de ses réalisations.
+#2089 | Steve Huynh | conseil | jvxvPGz0RA4 0:34 | Soigner son apparence : elle influence le jugement de compétence au travail
+On juge les gens sur leur apparence, ce qui est injuste mais réel, y compris au travail : Steve juge plus compétents ceux qui mettent un peu d'intention dans leur allure. Il ne s'agit pas d'être tape-à-l'œil mais d'avoir l'air soigné. Il délègue à une styliste (quelques milliers de dollars, tri du placard compris) ; à défaut, demander à un ami qui s'y connaît et acheter ce qu'il dit.
+#2277 | Gergely Orosz | methode | o7Asyo9s2_M 33:27 | Pour attirer l'attention du management, d'abord exceller sur le travail assigné.
+Monter en compétence vite, demander des retours au manager et à l'entourage, se situer honnêtement dans l'équipe (features livrées, revues de code, retours donnés), on est d'abord bas. Puis observer ce que font les meilleurs et les imiter. Comprendre ce qui est « à impact » dépend du lieu : RFC et revues chez Uber, impact business au standup dans une startup.
+#2278 | Gergely Orosz | conseil | o7Asyo9s2_M 34:31 | Sans la capacité à livrer de façon fiable, rien d'autre ne compte.
+La priorité est d'être bon à faire avancer les choses de façon fiable. Ensuite seulement viennent les ambitions de progression, et la clé est de vouloir aider l'équipe et l'entreprise, pas seulement soi-même.
+#2294 | Steve Huynh | critere | oLzj67H-OHo 0:32 | Le manager ne voit qu'environ 10 % de ton travail
+Travailler dur, rester tard et tenir les délais peut donner un simple « répond aux attentes » : le manager ne voit que des fragments et instantanés, alors que toi tu vois 100 % de ton effort. Un travail sans visibilité est invisible et n'est pas récompensé.
+#2295 | Steve Huynh | anecdote | oLzj67H-OHo 1:38 | Un script de deux heures a plus marqué qu'une refonte de plusieurs semaines
+Il a refondu un système hérité chez Amazon (nuits et week-ends, aucun test, logique dupliquée) : un simple « looks good » en revue. Un script de deux heures automatisant un rapport hebdomadaire des program managers (environ 3 heures économisées) en a fait un héros, reconnu en réunion et sollicité par d'autres équipes. La refonte était plus difficile et plus utile à long terme, mais invisible.
+#2296 | Steve Huynh | methode | oLzj67H-OHo 2:12 | Deux questions avant d'investir des heures
+1) Ce que je fais résout-il un problème qui fait mal à quelqu'un qui a du pouvoir (manager, partenaires, équipe, clients), et non un problème que moi je trouve intéressant ? 2) Peuvent-ils le voir ? Sinon, autant ne pas le faire ; il faut diffuser son travail.
+#2299 | Steve Huynh | opinion | oLzj67H-OHo 6:02 | Se taire n'est pas de l'humilité mais de l'autosabotage
+Croire que la qualité parle d'elle-même et craindre de passer pour un vantard mène à l'invisibilité. Le manager est débordé par ses propres incendies : ce que tu ne fais pas remonter, il suppose que ça n'existe pas.
+#2300 | Steve Huynh | methode | oLzj67H-OHo 6:34 | Le mail de statut quotidien pendant un projet de 100 équipes
+Sur le projet qui a contribué à sa promotion au rang de principal (près de 100 équipes, échéance fixe, des milliards en jeu), il a envoyé chaque jour pendant près de 4 mois un mail à des milliers de personnes, du junior au VP : avancement, besoins d'aide, blocages, suite. Ceux qui le jugeaient inutile le filtraient ; au lancement à l'heure, tout le monde savait qui l'avait piloté.
+#2301 | Steve Huynh | conseil | oLzj67H-OHo 7:08 | Ne jamais obliger son manager à demander où on en est
+Donner son statut avant qu'on le demande : s'il doit demander, on a perdu. Steve propose d'en faire un jeu pour s'entraîner.
+#2302 | Steve Huynh | methode | oLzj67H-OHo 7:08 | Si s'auto-promouvoir gêne, commencer par valoriser les autres
+Saluer la contribution d'un collègue sur un canal public ou en réunion, ou écrire à son manager (« Kumar a vraiment assuré sur ce projet ») en 30 secondes. Personne ne trouve cela agaçant. Puis s'inclure : « L'équipe a livré à temps ; les tests de Kumar ont été cruciaux et je suis fier de l'intégration que j'ai apportée. » Ce n'est pas se vanter, c'est rapporter les faits.
+#2378 | Ethan Evans (nom déduit) | critere | pXZw6zyrKl0 0:00 (extrait de aTshQwxKk4Q) | Ce qu'un ancien VP d'Amazon et Twitch voit comme signe de talent
+Une bonne idée apportée avec arrogance (« j'ai tout compris, faites ça ») rebute ; mieux : « j'ai une idée intéressante, tu la trouves bonne aussi ? ». Le signal est l'attitude : regarder au-delà de sa case et chercher à améliorer le système, pas seulement travailler dedans.
+#2462 | Steve Huynh | opinion | qn4T9QciJ44 0:00 | Le travail ne parle pas de lui-même : le manager en voit environ 10 %
+Vous voyez 100 % de votre travail, votre manager peut-être 10 %. Cet écart explique que des gens talentueux aient des évaluations moyennes et ratent des promotions ; Steve l'a vu en siégeant à de nombreuses réunions de classement.
+#2463 | Steve Huynh | anecdote | qn4T9QciJ44 1:38 | Un gros lancement de mars oublié lui a valu « meets expectations »
+Vers 2015 chez Amazon, son équipe a livré en mi-mars un lancement à fort impact. En fin d'année, ni lui dans son auto-évaluation ni sa manager ne l'avaient mentionné ; elle a reconnu qu'il aurait dû compter, mais la note était figée. Le biais de récence écrase ce qui date de 10 mois.
+#2464 | Steve Huynh | methode | qn4T9QciJ44 2:43 | Tenir un « brag book » et le faire rédiger par un LLM avec les attentes du niveau
+Rassemblez commits, documents, e-mails, messages Slack et notes de réunion. Donnez au LLM le référentiel du niveau actuel et du suivant (ou, à défaut, l'offre d'emploi du niveau, ou les annonces de promotion) et faites rédiger les réalisations dans ce vocabulaire. Visez 4 à 6 grandes réalisations ; décembre est le bon moment.
+#2468 | Steve Huynh | anecdote | qn4T9QciJ44 8:51 | Un e-mail quotidien à des milliers de personnes a contribué à sa promotion au niveau principal
+Sur un projet impliquant près de 100 équipes, échéance ferme et milliards en jeu, un TPM envoyait des statuts formels ; Steve a envoyé chaque jour son propre point (avancement, besoins d'aide, suite), des juniors aux VP, pendant près de 4 mois. Ceux que ça gênait filtraient ; au lancement réussi, personne n'avait à se faire rappeler son rôle.
+#2469 | Steve Huynh | conseil | qn4T9QciJ44 9:58 | Ne jamais obliger le manager à demander où vous en êtes
+S'il doit demander, vous avez perdu. Cela ne veut pas dire remplir les one-on-ones de points d'avancement : diffusez l'information de vous-même.
+#2470 | Steve Huynh | methode | qn4T9QciJ44 9:58 | Si l'autopromotion gêne, commencer par mettre les autres en avant
+Citez la contribution d'un collègue dans un canal public ou une réunion, ou écrivez à son manager (30 secondes) : personne ne trouve ça agaçant. Puis incluez-vous factuellement : « l'équipe a livré à temps, les tests de Roger ont été cruciaux, et je suis fier de l'intégration que j'ai apportée ».
+#2653 | Aaron | anecdote | v3Pn71WQmOI 19:59 | Un document réutilisé est une preuve d'impact durable
+Après le transfert du service à une autre équipe, Aaron a fait un partage de connaissances ; il voit que son document est beaucoup lu et que la nouvelle équipe a ajouté de nombreux clients sans modifier son abstraction.
+#2664 | Steve Huynh | conseil | v3Pn71WQmOI 32:31 | Tant qu'on est en poste, écrire sa future histoire d'entretien par ses actes
+Un problème en cours peut devenir une excellente histoire : on peut agir pour la construire, par exemple en résolvant soi-même un blocage inter-équipes.
+#2752 | Steve Huynh | conseil | wc9gBBybgLw 1:40 | Documenter ses réalisations et leur impact
+Un travail à fort impact non consigné est comme s'il n'avait jamais eu lieu. Sinon, au bilan annuel, au CV ou au dossier de promotion, on ne se souvient plus de rien, même d'années très chargées.
+#2753 | Steve Huynh | methode | wc9gBBybgLw 2:46 | Le « brag document »
+Créer un simple fichier texte accessible de partout, un par année (Notion, Evernote, Google Docs, Notes). Il doit surtout être durable et survivre à une panne ou à un changement d'emploi. À chaque chose marquante, écrire un paragraphe : quand, quoi, avec qui.
+#2754 | Steve Huynh | exemple | wc9gBBybgLw 3:20 | Exemple d'entrée de brag document : une campagne de brevets
+Steve note qu'en avril il a mené une campagne de brevets pour son organisation : présentation de lancement avec un collègue du juridique, équipes encadrées chacune par une personne expérimentée, nombre d'idées soumises, de brevets déposés (dont les siens) et de personnes déposant leur premier. Cela lui a pris environ 30 secondes.
+#2755 | Steve Huynh | conseil | wc9gBBybgLw 3:52 | Le brag document nourrit bilans, promotion, CV et entretiens
+Tenu sur toute une carrière, c'est un florilège réutilisable pour les évaluations annuelles, les dossiers de promotion, le CV, les bios et la préparation d'histoires d'entretien.
+#2757 | Steve Huynh | conseil | wc9gBBybgLw 4:57 | Ne consigner que le notable
+Ne pas enregistrer ce qui est sans impact ou facile à retrouver, comme ses commits. En revanche, pour un morceau de code dont on est fier, prendre deux minutes pour le noter.
+#2775 | Steve Huynh | critere | xV6j2Dxvoxw 3:54 | Avoir été indispensable à un grand projet ne prouve pas l'impact : montrer ce qu'on apporte de plus que la moyenne
+L'erreur est de raconter ce qui se serait passé sans soi et sans remplaçant ; en réalité quelqu'un d'autre l'aurait fait. Comme le « wins above replacement » au baseball, prouver l'écart avec un remplaçant moyen.

@@ -1,0 +1,270 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Agentivité : agir et payer le prix de ce qu'on veut",
+   "fiches": [
+    2796,
+    2798,
+    2800,
+    2802,
+    {
+     "ids": [
+      66,
+      2806,
+      2083
+     ],
+     "titre": "On ne marchande pas avec la réalité : accepter le prix entier de ce qu'on veut",
+     "detail": "Les gens échouent en négociant le prix : changer de poste sans préparer les entretiens, créer une entreprise sans risquer l'échec, vouloir le périmètre sans la conversation gênante, la promotion sans risquer un changement d'équipe, la grande carrière sans quitter une équipe aimée ou déménager. Le prix de la croissance est l'action inconfortable. C'est marchander avec l'univers, qui ne négocie pas. La haute agentivité (« agency »), c'est accepter le coût entier et le payer volontiers parce qu'on sait ce qu'on achète ; si on n'est pas prêt à payer, c'est qu'on ne voulait pas vraiment la chose."
+    },
+    570,
+    1100,
+    1771
+   ]
+  },
+  {
+   "titre": "Syndrome de l'imposteur et comparaison aux autres",
+   "fiches": [
+    2035,
+    2036,
+    2038,
+    2041,
+    1459,
+    1460,
+    342,
+    {
+     "ids": [
+      492,
+      2133
+     ],
+     "titre": "Ne pas comparer son intérieur à la vitrine des autres sur les réseaux",
+     "detail": "Sur les réseaux, les gens ne montrent que le bon et les profils sont soigneusement fabriqués : comparer son intérieur à leur extérieur est malsain et vous dévalorise, en particulier quand on se sent imposteur face aux ingénieurs FAANG. Il y a d'aussi bons ingénieurs hors des grandes entreprises. Si quelqu'un de votre âge réussit, ne pas le jalouser et, si vous le connaissez, lui demander comment il a fait."
+    },
+    913,
+    493,
+    2034,
+    2037,
+    783,
+    343,
+    {
+     "ids": [
+      1402,
+      1445
+     ],
+     "titre": "Seule femme chez Amazon : « ai-je juste eu de la chance ? »",
+     "detail": "À son premier poste en entreprise, chez Amazon, Sundas Khalid, première femme de sa famille diplômée de l'université et à travailler en entreprise, ne voyait personne qui lui ressemblait à son étage. Isolée, avec un syndrome de l'imposteur très fort en début de carrière, elle se demandait si elle avait sa place et si elle avait juste eu de la chance. Elle a commencé à célébrer ses petites victoires sur Instagram (conférences, projets) et a rencontré d'autres femmes de la tech au parcours similaire."
+    },
+    1426
+   ]
+  },
+  {
+   "titre": "Échec, erreurs, refus et peur",
+   "fiches": [
+    2532,
+    2534,
+    {
+     "ids": [
+      213,
+      442
+     ],
+     "titre": "La recherche d'emploi peut durer : contrôler ses efforts et son attitude",
+     "detail": "Le numérique nous a habitués à l'immédiat : on imagine trouver en un ou deux mois alors que cela peut prendre 6 mois, un an ou plus. On ne contrôle ni le marché, ni l'économie, ni l'embauche, ni le calendrier, seulement ses efforts et son attitude. La plupart des tentatives échoueront (concurrence, erreur en entretien). On ne perd que si l'on ne donne pas son meilleur, si l'on n'apprend pas de ses erreurs ou si l'on abandonne."
+    },
+    212,
+    331,
+    87,
+    86,
+    832,
+    1742,
+    935,
+    833,
+    1547
+   ]
+  },
+  {
+   "titre": "Réguler ses émotions, gérer la pression, se faire aider",
+   "fiches": [
+    571,
+    602,
+    2694,
+    2683,
+    2718,
+    2206,
+    2207,
+    174,
+    {
+     "ids": [
+      1884,
+      2530
+     ],
+     "titre": "Envisager une thérapie quand le même problème se répète",
+     "detail": "Les développeurs veulent tout résoudre seuls, mais la cause peut être invisible pour eux, ce qui rend l'arrêt impossible : sans changement, cela se reproduira. Une thérapie aide à voir ce qu'on ne voit pas. Steve a consulté des thérapeutes pendant de nombreuses années et dit qu'ils l'ont énormément aidé."
+    },
+    {
+     "ids": [
+      1883,
+      2529
+     ],
+     "titre": "Corriger un comportement conflictuel avec ses supérieurs avant de recommencer",
+     "detail": "Question de quelqu'un licencié plusieurs fois pour la même attitude envers ses supérieurs. D'abord prendre conscience : lister les interactions critiques où l'on a été insubordonné, se demander ce qu'on aurait pu dire ou faire autrement et comment d'autres réagissent. Chercher les mêmes déclencheurs dans sa vie privée. Puis se surprendre en situation, se rattraper sur le moment et dévier de la réaction par défaut."
+    },
+    1895,
+    {
+     "ids": [
+      841,
+      2086
+     ],
+     "titre": "La thérapie cognitivo-comportementale lui a changé la vie, travail compris",
+     "detail": "NeetCode dit avoir besoin d'apprendre explicitement ce que d'autres lisent entre les lignes. Il a longtemps repoussé la TCC en la jugeant inutile. Aujourd'hui, il estime que l'aide sur la santé mentale est la plus précieuse qu'il aurait pu donner à son lui plus jeune, au travail comme ailleurs. Des développeurs bons en code finissent par bloquer dans leur carrière faute de savoir travailler avec les gens et exercer un leadership."
+    },
+    843,
+    844,
+    1020
+   ]
+  },
+  {
+   "titre": "Burnout : causes et protections",
+   "fiches": [
+    1878,
+    {
+     "ids": [
+      1879,
+      1913
+     ],
+     "titre": "Avant de démissionner d'épuisement, dire à son manager que la charge n'est pas tenable",
+     "detail": "Question d'un solution architect senior épuisé par un portefeuille de clients Fortune 100. La solution au burnout n'est pas l'absence de travail mais un équilibre soutenable. D'abord dire clairement au manager que la charge actuelle est insoutenable : s'il le sait et que rien ne change, donner son préavis ; sinon il pourra peut-être retirer les aspects les plus pénibles du poste. Quand on aime son entreprise, cela vaut la peine d'essayer de sauver la situation. En partant, ne pas échanger un problème contre un autre."
+    },
+    1862,
+    800,
+    246,
+    249,
+    {
+     "ids": [
+      247,
+      248,
+      1654
+     ],
+     "titre": "Se protéger du burnout : une identité hors du travail et un plan de sortie",
+     "detail": "Le pire du burnout est de ne pas voir le bout du tunnel, notamment quand on est coincé dans un travail pénible qu'on n'aime pas. Première défense : ne pas y engager toute son identité (quand travail et identité se confondent, c'est très sombre), se dire que c'est une période passagère et garder en tête qui l'on est en dehors. C'est une défense partielle : on ne peut pas tenir longtemps dans un travail qu'on déteste. Seconde défense : avoir une stratégie concrète pour s'en sortir, ce qui peut suffire à tenir jusqu'à l'autre rive. Stefan a lui-même renoncé à des actions non acquises plutôt que de rester en faisant le minimum."
+    },
+    {
+     "ids": [
+      1338,
+      2538
+     ],
+     "titre": "Faire son travail avec soin protège contre le burnout",
+     "detail": "Rien n'épuise plus vite qu'être forcé de faire un travail qu'on ne veut pas faire : on en vient à en vouloir à son travail et à ceux qui l'imposent. Mettre du soin et de l'attention au détail dans ce qu'on fait déjà (image de Steve : mettre le journal dans le sac) rend la vie plus agréable à tous."
+    },
+    580,
+    193,
+    1003,
+    351,
+    708,
+    244,
+    245
+   ]
+  },
+  {
+   "titre": "Arbitrer travail, famille et temps de vie",
+   "fiches": [
+    1555,
+    1559,
+    1558,
+    1004,
+    415,
+    1560,
+    {
+     "ids": [
+      1407,
+      1899,
+      1900
+     ],
+     "titre": "Le coût caché d'une activité en plus de l'emploi : sept jours sur sept et plus de vie sociale",
+     "detail": "Sundas Khalid affirme qu'on ne peut pas tout avoir, même si les réseaux le laissent croire. Entre l'emploi et la création de contenu, elle travaille sept jours sur sept et n'a aucun ami qu'elle voit régulièrement, faute de temps : un dîner organisé lui coûte une journée entière pendant laquelle elle pourrait faire beaucoup d'autres choses. Sa parade contre les dégâts sur les relations : des limites très strictes, le téléphone posé ou rangé quand elle est avec sa famille."
+    },
+    575,
+    2070,
+    778,
+    402,
+    776,
+    310,
+    2473,
+    1002,
+    1557,
+    410,
+    1277
+   ]
+  },
+  {
+   "titre": "Corps, sommeil et repos",
+   "fiches": [
+    572,
+    2090,
+    1288,
+    590,
+    1033
+   ]
+  },
+  {
+   "titre": "Argent, comparaison et valeur personnelle",
+   "fiches": [
+    {
+     "ids": [
+      72,
+      167
+     ],
+     "titre": "La valeur nette n'est pas la valeur personnelle",
+     "detail": "On ne se définit ni par son métier ni par son revenu. La comparaison vole la joie et il est facile de douter de soi devant la réussite des autres, méritée ou non ; le succès n'est pas un jeu à somme nulle. Ce qui compte bien plus que l'argent : ce qu'on fait avec ce qu'on a, ses valeurs, la façon de traiter autrui, et les actes qui impressionnent Steve : créer, s'exprimer, rendre le monde meilleur, être intéressant, faire que les gens se sentent mieux. Steve se réjouit que d'autres gagnent plus, sans que cela le diminue."
+    },
+    591,
+    148,
+    1329,
+    1251,
+    1252
+   ]
+  },
+  {
+   "titre": "Sens, identité et plaisir sur la durée",
+   "fiches": [
+    449,
+    1178,
+    2416,
+    1478,
+    1464,
+    586,
+    1176,
+    2411,
+    1698,
+    1760,
+    1759,
+    588,
+    1035,
+    1179,
+    {
+     "ids": [
+      1399,
+      1255
+     ],
+     "titre": "Une hospitalisation a déclenché sa reprise d'études après avoir quitté le lycée",
+     "detail": "Gravement malade à la naissance de son second enfant et sans certitude de survivre, Sundas Khalid, qui avait abandonné le lycée, a décidé de reprendre ses études et de se construire une identité. Sans ce choc, elle pense qu'elle n'aurait rien changé, car quand tout va bien on n'a pas cette poussée. Elle est devenue principal analytical lead chez Google Search Ads."
+    }
+   ]
+  },
+  {
+   "titre": "Traverser les secousses : licenciements, PIP, productivité et IA",
+   "fiches": [
+    2337,
+    1147,
+    1151,
+    706,
+    709,
+    713,
+    444,
+    811,
+    899,
+    2550,
+    2553,
+    2610
+   ]
+  }
+ ]
+}

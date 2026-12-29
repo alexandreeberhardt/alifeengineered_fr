@@ -1,0 +1,232 @@
+{
+ "sous_themes": [
+  {
+   "titre": "À quoi servent les entretiens, et leurs limites",
+   "fiches": [
+    {
+     "ids": [
+      1263,
+      1394
+     ],
+     "titre": "Les entretiens servent à éviter les mauvaises embauches, pas à tester le métier",
+     "detail": "Faute de pouvoir donner un vrai travail à faire en une heure, les entreprises utilisent des questions de substitution (proxy) et optimisent pour le moins de faux positifs : elles préfèrent écarter des gens qui auraient réussi plutôt que risquer une mauvaise embauche. Les compétences pour réussir au travail diffèrent de celles pour réussir l'entretien. Ne pas le prendre personnellement : se préparer à la réalité telle qu'elle est et jouer au jeu tel qu'il est."
+    },
+    {
+     "ids": [
+      848,
+      1282,
+      1832
+     ],
+     "titre": "Les compétences d'entretien ne sont pas celles du poste",
+     "detail": "Le portail d'entrée ne ressemble pas au club : les questions LeetCode servent à entrer mais plus une fois en poste, où il faut prouver sa valeur autrement (NeetCode confirme qu'elles ne sont pas utiles au travail). Réussir les questions d'entretien ne rend pas meilleur ingénieur : le travail quotidien prend bien plus d'une heure, alors qu'on demande en entretien des problèmes compliqués, avec une astuce ou une intuition clé, résolubles vite. Steve n'a presque jamais utilisé la récursion et la programmation dynamique professionnellement, et inverser une liste chaînée ou un arbre binaire n'a rien à voir avec le quotidien. L'entretien de system design non plus : on ne conçoit pas le fil Twitter en 30 minutes avec un inconnu, cela demande bien plus d'efforts, de détails et de coordination."
+    },
+    37,
+    264,
+    263,
+    1233,
+    1234,
+    1828,
+    1829,
+    1240,
+    260,
+    849
+   ]
+  },
+  {
+   "titre": "Ce qui est évalué, selon le niveau visé",
+   "fiches": [
+    2203,
+    34,
+    38,
+    44,
+    45,
+    1371,
+    1375,
+    1376,
+    1235,
+    {
+     "ids": [
+      1237,
+      1238
+     ],
+     "titre": "Un intervieweur calibré ajoute des rebondissements pour sonder le jugement senior",
+     "detail": "Novati part d'un problème (par exemple sur les arbres) et ajoute des variantes pour voir votre aisance réelle et évaluer surtout ce qui est entre les lignes : comment vous raisonnez, de haut en bas ou bloc par bloc. En system design, il regarde si vous identifiez les frontières entre les composants (les boîtes) et savez redécouper et les reconnecter comme des Lego."
+    },
+    1239,
+    221,
+    {
+     "ids": [
+      2327,
+      2675
+     ],
+     "titre": "Apprendre quelque chose à l'intervieweur rend un entretien exceptionnel",
+     "detail": "Ce qui fait passer un entretien de bon à exceptionnel est d'apprendre à l'intervieweur quelque chose sur un sujet qu'il connaît pourtant bien. Exemple : un candidat au poste d'ingénieur système (system development engineer) avait répondu à toutes les questions de code, puis enseigné à Steve beaucoup de choses sur les systèmes ; il a été embauché et a progressé très vite. Même chose pour le poste de responsable YouTube que Steve recrute ; c'est facile et peu probant si le recruteur ne connaît pas le domaine (la vente pour Steve)."
+    }
+   ]
+  },
+  {
+   "titre": "Planifier et doser sa préparation",
+   "fiches": [
+    7,
+    9,
+    8,
+    13,
+    11,
+    209,
+    1458,
+    {
+     "ids": [
+      184,
+      340
+     ],
+     "titre": "Former un groupe d'étude avec entretiens blancs",
+     "detail": "Préparer en poste est une tâche géante : la découper en sous-tâches la rend réaliste. S'entourer d'amis ou de collègues qui cherchent aussi un poste, organiser des séances d'étude et se faire passer des entretiens blancs. L'engagement envers quelqu'un force à tenir ses objectifs et rend la préparation moins solitaire."
+    },
+    169,
+    341,
+    2323
+   ]
+  },
+  {
+   "titre": "S'entraîner en conditions réelles et garder ses compétences chaudes",
+   "fiches": [
+    1980,
+    12,
+    2208,
+    {
+     "ids": [
+      987,
+      1717
+     ],
+     "titre": "Réviser un peu chaque jour pour exploiter la courbe de l'oubli",
+     "detail": "D'après la courbe d'Ebbinghaus, réapprendre ce qu'on a déjà appris coûte bien moins que partir de zéro, et se retient plus longtemps à mesure qu'on le revoit. Réserver chaque jour du temps pour revoir ce qu'on devrait déjà savoir : quelques exercices LeetCode au hasard, et un entretien blanc environ par mois avec des amis en recherche. Selon Steve, cet entretien des acquis coûte 5 à 10 % du temps d'apprentissage initial."
+    },
+    2758,
+    2762,
+    1283,
+    {
+     "ids": [
+      986,
+      1716
+     ],
+     "titre": "Un candidat très qualifié a raté tout son loop faute de préparation",
+     "detail": "Steve s'attendait à un entretien facile : candidat recommandé, venant d'une entreprise respectée, même niveau et même pile technique. La personne avait quitté une grosse base de code bancale pour souffler 6 mois et voyager. Elle savait clairement coder mais n'avait rien préparé, ce qui se voyait dans tous les entretiens : elle a complètement échoué. Chez Amazon, tout SDE doit démontrer qu'il sait coder. Il faut garder ses compétences d'entretien chaudes même sans rappels, car il y a deux phases : obtenir l'entretien et le réussir."
+    },
+    2763
+   ]
+  },
+  {
+   "titre": "Préparer le code : quels problèmes et comment",
+   "fiches": [
+    765,
+    24,
+    33,
+    2205,
+    847,
+    337,
+    336,
+    23,
+    25,
+    28,
+    26,
+    31,
+    29,
+    30,
+    32
+   ]
+  },
+  {
+   "titre": "Se comporter pendant l'entretien",
+   "fiches": [
+    27,
+    2204,
+    2217,
+    729,
+    1396,
+    726,
+    727,
+    2328,
+    {
+     "ids": [
+      1264,
+      1395
+     ],
+     "titre": "Il a raté un system design sur un système qu'il avait lui-même construit",
+     "detail": "Interrogé sur un système qu'il avait construit et dans le domaine duquel il avait déposé des brevets, Steve a parlé de la réalité de la mise en production alors que l'intervieweur voulait aller ailleurs, et a échoué. L'intervieweur cherche une conversation sur les sujets qu'il choisit : écouter et se laisser guider."
+    },
+    329,
+    367
+   ]
+  },
+  {
+   "titre": "System design : ce qui est jugé et comment le préparer",
+   "fiches": [
+    {
+     "ids": [
+      737,
+      1241,
+      2211
+     ],
+     "titre": "Un entretien de system design est une discussion de conception, pas la conception réelle du système",
+     "detail": "Concevoir Instagram, Amazon, Prime Video ou un fil Twitter qu'on mettrait en production est impossible en 30 à 45 minutes (des centaines de personnes, des années d'évolution) et il n'y a pas de bonne réponse. La vraie question est « cette personne pourrait-elle contribuer à notre conception ? » : on évalue la capacité à mener une discussion solide et utile sur des systèmes existants, la qualité de la conversation (écoute active, esprit critique, apport). Aucun manuel crédible ne couvre vraiment l'ingénierie des grandes entreprises, au-delà de livres comme DDIA. Sur un désaccord, on vérifie surtout que les divergences ne tournent pas à la bagarre. Même en code, on peut réussir sans trouver tout de suite la solution optimale."
+    },
+    39,
+    254,
+    257,
+    222,
+    265,
+    258,
+    1918,
+    2212,
+    2213,
+    1672,
+    918,
+    256,
+    1964,
+    338,
+    2324
+   ]
+  },
+  {
+   "titre": "Creuser le travail passé du candidat (drill down de Casey Muratori)",
+   "fiches": [
+    {
+     "ids": [
+      1830,
+      1831
+     ],
+     "titre": "Le « drill down » : faire enseigner au candidat son propre code, sur un sujet choisi par l'intervieweur",
+     "detail": "Méthode apprise de Chris Hecker : discuter, lire le CV, désigner soi-même un travail passé du candidat (pour qu'il ne puisse pas amener son sujet préparé, tout en restant sur quelque chose qu'il a réellement fait), descendre jusqu'à un détail d'implémentation littéral et lui demander de vous l'enseigner. Un bon programmeur y arrive toujours, un faible non, et Muratori dit ne l'avoir jamais vue échouer. Elle fonctionne mieux quand l'intervieweur est du même domaine et peut orienter vers ce qu'il connaît."
+    },
+    1833,
+    1834,
+    1835,
+    1840,
+    1836,
+    1838,
+    1837
+   ]
+  },
+  {
+   "titre": "L'IA dans les entretiens et la triche",
+   "fiches": [
+    1236,
+    {
+     "ids": [
+      855,
+      2742
+     ],
+     "titre": "Face à la triche par IA : retour au tableau blanc ou IA autorisée avec une barre bien plus haute",
+     "detail": "La triche avec GPT s'est généralisée, y compris aux entretiens de code. Deux réponses possibles : faire revenir les candidats sur place devant un tableau blanc, ou autoriser explicitement l'IA, relever fortement l'exigence et évaluer les 5 ou 10 % qu'elle ne sait pas faire."
+    },
+    218,
+    220,
+    223,
+    216,
+    1243,
+    1245,
+    1242
+   ]
+  }
+ ]
+}

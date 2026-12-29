@@ -1,0 +1,366 @@
+#65 | Steve Huynh | methode | 0y6ausItcx4 1:40 | Travailler à rebours depuis le poste visé jusqu'à la première action
+Exemple staff : mener des initiatives inter-équipes, donc bâtir de l'influence hors de l'équipe, donc écrire des design docs que d'autres équipes utilisent, donc chercher ce qui aurait de l'impact ce trimestre. Premier pas : étudier des documents influents et demander à leurs auteurs comment ils s'y sont pris.
+#68 | Steve Huynh | opinion | 0y6ausItcx4 3:54 | Les compétences durables protègent : choisir le travail, influencer, juger, raconter son impact
+Trouver le bon travail, bâtir de l'influence, faire preuve de jugement quand ça se complique, raconter son impact et survivre aux réorganisations. Rien de nouveau depuis 15 ans, et l'IA creusera l'écart avec ceux qui ne les ont pas.
+#91 | Steve Huynh | chiffre | 24zp6pabmrk 4:21 | Repère pour un débutant : promotion en un an, senior en cinq ans
+Il propose à un ingénieur d'entrée de viser une première promotion en un an et le niveau senior en cinq ans ; au-delà de dix ans, c'est à chacun de voir.
+#95 | Steve Huynh | methode | 24zp6pabmrk 8:44 | Refuser les reports sans fin, après avoir vérifié qu'on remplit son niveau
+Il faut satisfaire les attentes avant de les dépasser : obtenir un signal sur sa performance actuelle. Si elle est bonne et que la promotion est prioritaire, dire clairement et professionnellement qu'on ira voir ailleurs si le périmètre ne s'ouvre pas. Malgré un marché difficile, une mutation interne reste possible dans une grande entreprise.
+#98 | Steve Huynh | anecdote | 2TqAC_VGRAc 0:33 | Steve est passé senior chez Amazon en trois ans sans diplôme d'informatique
+En 18 ans chez Amazon, il a formé des milliers de personnes à la progression de carrière, aux entretiens et à l'évaluation des talents. Il a ensuite accompagné des ingénieurs avec son programme de promotion accélérée.
+#102 | Steve Huynh | critere | 2TqAC_VGRAc 3:53 | « Steve crée des copies de lui-même » est une phrase forte dans un dossier
+Ce qu'on veut montrer au niveau senior est qu'on fait monter en compétence les gens autour de soi ; répartir ou découper le travail ne suffit pas.
+#106 | Steve Huynh | chiffre | 2TqAC_VGRAc 6:41 | La promotion interne est préférée à l'embauche externe de seniors
+La demande de seniors reste forte, et à qualité égale un promu interne est préféré : historique de performance, connaissance de la maison, pas de montée en régime, moins de risque. Les managers sont aussi bien vus quand ils font promouvoir, surtout au niveau senior et plus.
+#107 | Steve Huynh | critere | 2TqAC_VGRAc 7:15 | Les promotions sont rares parce qu'une promotion ratée coûte très cher
+Promu trop tôt, un haut performeur devient un faible performeur qu'il faudra peut-être écarter puis remplacer, au discrédit du manager. L'entreprise préfère obtenir un travail de senior d'un intermédiaire plutôt que de prendre ce risque.
+#110 | Steve Huynh | exemple | 2TqAC_VGRAc 9:59 | Cocher toutes les cases techniques ne suffit pas : le cas de David
+David, senior visant staff, maîtrise toute la pile, code énormément, mentore, mène des projets transverses dans les délais et donne des conférences. Il signale au skip-level des utilisateurs actifs sous la cible, des défauts en hausse et une attrition due à la charge opérationnelle, en demandant ce que ce dernier compte faire. Son dossier est refusé : « montrer plus d'influence ».
+#111 | Steve Huynh | critere | 2TqAC_VGRAc 11:06 | Senior : être un leader, c'est-à-dire posséder les problèmes
+Senior est le premier rôle où l'on est considéré comme leader, en général au niveau d'une équipe ; staff au niveau d'au moins deux équipes. Pour être promu, il faut prendre à son compte les problèmes de son équipe.
+#112 | Steve Huynh | exemple | 2TqAC_VGRAc 12:11 | La bonne façon de remonter un problème : avec des solutions
+David aurait dû agir en conseiller technique : adoption en baisse, reprioriser des fonctionnalités ; défauts, chercher s'ils viennent du même endroit et en informer les équipes ou monter une formation ; attrition, créer un groupe qui analyse les points de douleur et recommande des actions.
+#128 | Steve Huynh | critere | 2_HxguGi3Ek 20:23 | Une histoire de niveau senior : remarquer un problème, aider sans que ce soit son rôle, et laisser une méthode réutilisable.
+Steve juge l'histoire de niveau senior parce que Drew a remarqué que quelqu'un peinait et l'a aidé alors que ce n'était pas son travail. S'y ajoute que sa technique d'intégration était assez bonne pour resservir avec un ingénieur senior sans aucune expérience en machine learning. L'histoire demande seulement d'être resserrée.
+#133 | Steve Huynh | critere | 2_HxguGi3Ek 25:49 | On attend d'un senior qu'il remarque les collègues en difficulté et les aide.
+Dans des entreprises chaotiques avec de nombreux sous-domaines complexes, des gens vont forcément peiner. La question « aidé un collègue en difficulté » vérifie qu'on peut embaucher un senior qui le voit et agit.
+#171 | Steve Huynh | anecdote | 3gk93625r-o 8:17 | Le parcours de promotion de Steve : SDE2 en 2009, senior en 2012, Principal en 2020
+Contractuel au support en 2006, développeur en 2007, promu SDE2 en avril 2009 puis senior en 2012, avec un diplôme d'arts libéraux obtenu en 2005. La promotion à Principal est venue en 2020, huit ans après le senior. Rémunération approximative : 85 000 $ en 2008, 100 000 $ en 2009, 173 000 $ en 2012, 527 000 $ en 2020.
+#176 | Steve Huynh | conseil | 3gk93625r-o 15:01 | Atteindre staff et au-delà demande généralement de rester plusieurs années
+Sauf exceptions, les profils LinkedIn des contributeurs individuels de haut niveau montrent un long passage dans l'entreprise où ils ont obtenu la promotion clé. Changer d'entreprise oblige à se refaire une réputation. Steve pensait que ses dix ans lui ouvraient la porte du Principal ; il lui a fallu quatre ans de plus.
+#178 | Steve Huynh | anecdote | 3gk93625r-o 17:13 | Frustration : recalé à la promotion Principal pendant des années au sommet de sa performance
+En 2019, cela faisait trois ans qu'il se croyait prêt, il se faisait toujours écarter et gagnait 40 000 $ de moins qu'en 2018 alors qu'il n'avait jamais aussi bien performé. La promotion est arrivée en 2020.
+#190 | Steve Huynh | critere | 4i5iFlP01mQ 5:58 | Test : des inconnus vous prennent pour le lead en réunion
+Si des ingénieurs qui ne vous connaissent pas supposent que vous êtes team lead à votre façon de parler, vous y êtes ; s'ils découvrent après coup que vous n'êtes pas senior, vous êtes prêt à l'être. On y montre qu'on pense aux conséquences à long terme et à un état stable sain, sans aggraver la dette.
+#191 | Steve Huynh | critere | 4i5iFlP01mQ 6:30 | On promeut ceux qui opèrent déjà au niveau supérieur
+En tech on ne rétrograde pas (seulement plan d'amélioration ou licenciement), donc les entreprises sont prudentes (principe de Peter). Il faut démontrer clairement les traits du niveau suivant, même avec des lacunes. Certaines promotions tiennent aux circonstances ; se concentrer sur ce qu'on contrôle.
+#192 | Steve Huynh | conseil | 4i5iFlP01mQ 7:34 | Penser à 12 mois plutôt qu'aux deux prochains sprints
+Rejeter l'actualisation hyperbolique (préférer le gain immédiat à un gain futur plus grand). Se demander comment un horizon d'un an changerait les choix d'aujourd'hui. Les idées doivent être approfondies : une réarchitecture qui ne paie pas détruit la crédibilité.
+#195 | Steve Huynh | critere | 4i5iFlP01mQ 9:47 | Les quatre traits universels d'un senior
+1) Profondeur technique et livraison à l'heure (nécessaire, mais souvent surinvesti). 2) Leadership et horizon d'environ un an, sans gain immédiat au détriment du futur. 3) Créer du temps. 4) Faire grandir les autres, ce qui est le bon moyen de créer ce temps.
+#232 | Stefan Mai | critere | 58mpmDJkFI8 21:00 | Ceux qui progressent relient la technique à l'objectif business
+Hormis quelques technologues hors norme, les ingénieurs qui avancent savent mêler la raison pour laquelle on les paie et la technologie. L'IA déplace encore plus de poids vers le métier et le produit.
+#279 | Steve Huynh | opinion | 5s5e-CVfKDw 0:00 | Livrer toujours plus ne suffit plus
+Un principal de SpaceX AI a livré 2 000 pull requests en un mois : une telle production devient la norme. Selon Steve, les comportements des gens promus le plus vite comptent davantage que travailler plus, et ce sont souvent ceux qui ont l'air les plus paresseux qui les maîtrisent.
+#295 | Steve Huynh | conseil | 67SDQQipZJc 6:01 | En crise, ne pas chercher à élargir son périmètre
+Une promotion demande de faire le travail du niveau supérieur, ce qui disperse au mauvais moment. On peut être promu en crise, et du périmètre viendra naturellement quand des gens partent, mais il ne faut pas le chercher.
+#302 | Steve Huynh | methode | 6SVg2qtRKc4 0:00 | Être le favori de son manager en le déchargeant
+Une promotion exige que le manager prenne un risque pour vous, et augmentations sont à sa discrétion. En 1:1, demander : « Y a-t-il quelque chose que je peux faire pour que tu n'aies pas à le faire ? », puis le faire très bien. Livrer vite et bien ce qu'on reçoit et redemander du travail : la confiance grandit, puis on peut demander un travail qui mène à la promotion et une augmentation à l'évaluation annuelle.
+#312 | Steve Huynh | conseil | 6cxK0CCnfy8 6:35 | Ne pas lier sa promotion à l'attribution du projet parfait
+Un projet de taille idéale est rare : trop gros, votre part se voit mal ; il peut sortir un an trop tard, être annulé ou vous échapper après une réorganisation. La façon de livrer prouve aussi le niveau : améliorer un processus pour livrer plus vite, proposer un refactoring utile au code en production, faire monter des collègues sur une technologie qu'on maîtrise.
+#313 | Steve Huynh | methode | 6cxK0CCnfy8 7:08 | Se demander ce que ferait un senior avec son travail, puis le faire
+Prenez les tâches qu'on vous a confiées, imaginez comment un ingénieur senior les traiterait et faites-le. Cela mène plus vite à la promotion que d'attendre un grand projet. Si vous ignorez ce qu'il ferait, votre travail est de le découvrir.
+#318 | Steve Huynh | critere | 76ezA79C7GY 0:00 | Le « donut de promotion » : négliger son niveau actuel en visant le suivant
+C'est le principal échec qu'il a vu, surtout à partir de senior : 100 % de l'effort sur des projets de niveau supérieur, 0 % sur les attentes actuelles. La plupart des entreprises notent sur les attentes du niveau actuel mais promeuvent sur le travail du niveau suivant : on peut recevoir une mauvaise évaluation qui retarde la promotion. Garder un peu de temps pour ses responsabilités, qui demandent peu d'effort à un bon élément.
+#344 | Maddy Zhang | anecdote | 7FKNmNYAP-4 29:41 | Sa manager l'a poussée à se présenter à la promotion plus tôt que prévu
+Maddy visait le cycle suivant ; sa manager jugeait le dossier assez solide et disait qu'un échec serait sans gravité puisqu'on réessaierait. Maddy en retient qu'elle était trop dure avec elle-même et veut désormais saisir ces occasions même sans se sentir prête.
+#345 | Maddy Zhang | methode | 7FKNmNYAP-4 30:46 | Vérifier qu'on est prêt en comparant avec les dossiers de collègues promus
+Les dossiers de promotion chez Google sont détaillés (artefacts, échantillons de code). Elle a demandé à des collègues promus de partager les leurs et a cherché les écarts avec le sien, pour ne pas se fier à sa seule impression.
+#346 | Maddy Zhang | methode | 7FKNmNYAP-4 31:19 | Faire une analyse d'écarts avec son manager, critère par critère
+Chez Google, un modèle liste les catégories requises (leadership, complexité technique, contributions à la communauté, etc.). On écrit ce qu'on a fait pour chacune, puis on identifie avec le manager les écarts et les projets à mener pour atteindre le niveau suivant.
+#347 | Steve Huynh | conseil | 7FKNmNYAP-4 32:26 | Pousser et laisser le système refuser
+Même sans certitude, avancez vers la promotion ou la candidature : s'il y a un non, vous avez votre réponse. Se dire qu'on ne mérite pas d'être là devient souvent une prophétie autoréalisatrice.
+#374 | Steve Huynh | critere | 7jKH8ROESz0 12:11 | Plus on monte, plus le travail se réduit à quelques jugements à fort enjeu
+Chez Amazon, décider de lancer Prime ou les vendeurs tiers pouvait prendre des mois. La valeur des niveaux élevés est dans ces décisions, que même les entreprises d'IA de pointe gardent humaines.
+#394 | Steve Huynh | conseil | 9Xl7LIzJM5c 0:00 | Choisir son projet de promotion selon ce que l'entreprise valorise
+Ne pas créer un framework ou une plateforme juste parce que cela semble « digne d'une promotion ». Selon le contexte, ce sera une grosse automatisation, ou bien accumuler de la dette technique pour livrer des fonctionnalités. Développer un flair pour l'impact et le trouver avant de s'engager, sinon on travaille beaucoup sans avancer vers la promotion.
+#411 | Dave Anderson | methode | AJq-bo9tSCs 9:56 | Dire oui aux opportunités quand les pairs se disent trop occupés
+Quand son manager demandait un volontaire (par exemple organiser une formation technique pour le VP et ses pairs), Dave levait la main immédiatement, même sans avoir le temps, pendant que les autres se disaient occupés. Il dit n'avoir presque jamais refusé pendant sa forte croissance, tout en recommandant aux autres de savoir dire non.
+#412 | Dave Anderson | methode | AJq-bo9tSCs 11:02 | Choisir un « escalator » qui monte vite
+Pour ses postes L7 et L8, il a choisi des équipes dont la croissance mènerait presque inévitablement à sa promotion. Il a interrogé les managers sur le périmètre qu'il aurait, la croissance de l'activité et l'évolution des effectifs, pour s'assurer que ses effectifs dépasseraient le seuil de promotion en un ou deux ans environ.
+#413 | Steve Huynh | methode | AJq-bo9tSCs 12:07 | La croissance rapide vient de l'effort multiplié par le bon choix d'équipe
+Steve résume : même sans forcer, Dave aurait sans doute bien réussi dans une équipe en croissance ; travailler dur et choisir l'escalator qui monte le plus vite revient à multiplier deux grands nombres. Dave confirme qu'en restant 12 ans dans la même équipe des paiements, il aurait probablement fini directeur.
+#414 | Dave Anderson | critere | AJq-bo9tSCs 12:39 | Pour un manager, la taille de l'organisation conditionne la promotion
+Malgré la phrase officielle disant qu'on ne récompense pas la construction d'empires, la taille de l'organisation figure en tête du document de promotion manager. On lui avait donné un chiffre précis : en dessous, pas de promotion ; très au-dessus, promotion quasi assurée. Pour les ingénieurs, rien n'est automatique et on peut stagner 12 ans.
+#416 | Steve Huynh | opinion | AJq-bo9tSCs 15:28 | Les entreprises récompensent celui qui se consume, même si c'est injuste
+Dans un monde idéal, on aurait une famille et on monterait quand même. En pratique, entre quelqu'un qui a des limites saines et quelqu'un qui y laisse sa vie faute d'obligations, on choisit celui qui a fait des choix malsains.
+#417 | Dave Anderson | critere | AJq-bo9tSCs 16:00 | Un manager promeut celui qui montre déjà un impact de niveau supérieur, souvent celui qui fait plus d'heures
+Dave cherche à promouvoir ceux qui auront encore plus d'impact au niveau suivant : quelqu'un qui réussit sur un projet puis sur un autre, qu'il veut voir influencer comme L7 plutôt que L6. Il ne punit pas celui qui fait 8 heures, il récompense celui qui en fait 12, même si ce n'est pas juste.
+#424 | Dave Anderson | critere | AJq-bo9tSCs 26:02 | Plus on monte, moins la compétence technique départage les candidats
+Entre trois VPs pour un poste, on regarde qui le dirigera le mieux, pas qui est le plus technique. La communication et la gestion de la hiérarchie comptent davantage. Des directeurs et VPs techniques voyaient leur progression freinée parce qu'ils s'impliquaient dans des décisions techniques dont ils auraient dû se retirer.
+#429 | Dave Anderson | opinion | AJq-bo9tSCs 32:38 | Mieux vaut promouvoir un peu tôt que trop tard
+La logique de Meta : promu trop tôt, on grandit dans le rôle ou on échoue et le manager est sanctionné ; promu trop tard, un potentiel élevé s'épuise à sauter des obstacles et part. Dave juge le processus d'Amazon « stupide » et a vu beaucoup de gens s'épuiser ou démissionner à qui on demandait d'attendre encore 6 mois.
+#445 | Philip Su | chiffre | BgE6yfblex0 1:44 | Il n'y a que six promotions entre IC3 et distinguished engineer pour 45 ans de carrière
+Chez Meta, un diplômé entre IC3 et le plafond est IC9 : six niveaux pour environ 45 ans, soit une promotion tous les sept ans en moyenne. Atteindre E6 trois ans après le diplôme serait exceptionnel, mais il ne reste alors que trois promotions entre 26 et 66 ans, une tous les douze ans environ. Il conseille de faire ce calcul avant de foncer.
+#446 | Philip Su | conseil | BgE6yfblex0 3:23 | Garder du mouvement pour les années suivantes au lieu de sprinter vers son niveau terminal
+Une carrière satisfaisante donne un sentiment de progression ; consommer la moitié de ses promotions dans les premières années rend les 40 suivantes difficiles. Il ne dit pas de ralentir exprès, mais de se demander ce qu'on fera une fois arrivé et si on veut vivre ainsi plus de 20 ans. Sinon, laisser un peu de marge de progression.
+#448 | Steve Huynh | opinion | BgE6yfblex0 3:55 | Vouloir attraper la voiture reste légitime
+Steve répond à Philip Su qu'un chien poursuit la voiture parce qu'il en a envie : quelqu'un qui veut courir après une promotion doit pouvoir essayer. Philip Su acquiesce, à condition d'être enthousiaste et d'avoir ses priorités en ordre.
+#486 | Steve Huynh | opinion | BpD4PXAUAtI 0:32 | « Senior » dans un titre ne dit rien à lui seul sur le system design
+À qui doute d'être vraiment senior faute d'expérience en conception : si c'est votre titre, vous l'êtes. Mais si vous visez une entreprise qui attend du system design à ce niveau, retravaillez-le avant d'y passer des entretiens.
+#504 | Demetri Spanos | critere | DF5M5CJi9sM 8:47 | Le senior se distingue par des décisions aux conséquences longues et dures à mesurer
+Le travail junior est resserré : une fonctionnalité ou un groupe de bugs, avec un succès et un échec clairs, et une fois livré on n'y pense plus. En montant, les systèmes qu'on construit et surtout ceux qu'on choisit d'intégrer ou d'adopter ont des effets à long terme, plus difficiles à évaluer.
+#562 | Steve Huynh | critere | DtSDaD4L3p0 0:00 | Au-delà de senior, on juge la multiplication par les autres
+Ce qui fait passer senior et plus n'est pas la technique mais la capacité de multiplier son impact à travers les autres sans être leur manager. Comme principal, Steve était évalué sur son influence sur 400 développeurs qui ne lui reportaient pas.
+#606 | Steve Huynh | anecdote | FCdFTStzmi8 9:28 | Ses curiosités passées (catalogue, recherche, diffusion) lui ont valu le projet qui l'a fait promouvoir
+Chez Kindle, Steve s'est passionné pour le catalogue d'Amazon, la recherche dans les livres et la livraison de contenu, puis pour la recherche de produits. Des années plus tard, Prime Video avait un gros problème de catalogue qui recoupait ces sujets. Sans cette curiosité, il n'aurait probablement pas été choisi pour le projet qui lui a valu sa promotion, et rien n'était planifié.
+#614 | Ethan Evans | critere | Gf0pR4_bv-o 5:01 | Un ingénieur brillant mais difficile est toléré, pas promu
+Se croire autorisé à être froid, épineux ou diva parce qu'on est bon conduit le manager à vous garder sans jamais chercher à vous faire monter. Ne vous mettez pas dans la situation où il ne vous promeut que s'il n'a pas le choix. La relation colore, consciemment ou non, la façon dont vous êtes traité.
+#634 | Steve Huynh | critere | Gf0pR4_bv-o 36:18 | Aucune promotion ne passe sans le soutien du manager
+Quelqu'un dans la chaîne doit mettre sa réputation en jeu pour vous. Si votre manager ne vous soutiendra pas (style, incompétence, manipulation), c'est un signal suffisant pour changer, même si le projet en cours coche les cases du niveau supérieur.
+#639 | Ethan Evans | methode | Gf0pR4_bv-o 42:27 | La boucle magique : traiter des besoins que le manager ignorait
+Le niveau le plus élevé d'aide consiste à dire : « j'ai vu que C, D et E devaient être faits, je les ai traités ». Le manager, qui a peu de ces personnes, cherchera à vous satisfaire. L'inverse : arriver vendredi en disant qu'on est bloqué depuis mardi par une autre équipe et qu'on attendait le one-on-one.
+#649 | Ethan Evans | critere | Gf0pR4_bv-o 57:33 | Les offres d'aide sont rares et vous distinguent
+D'après des milliers de managers sondés, chacun a en tête une liste de soucis (personnes et projets). Offrez-lui un espace sûr pour les exprimer et prenez-en un en charge : il est alors dans son propre intérêt de vous donner information, permission, encouragement ou compétences, même sans affinité.
+#755 | Gergely Orosz (nom déduit) | anecdote | IH3lL6qxSSI 0:41 (extrait de o7Asyo9s2_M) | Ses conférences n'ont pas compté pour la promotion
+Il avait donné deux conférences, plus que quiconque dans son équipe, comme le font des staff engineers, et son manager a seulement jugé qu'il répondait aux attentes. Devenu manager, il a compris que cela n'aidait ni l'équipe ni le business, alors que les staff engineers parlaient en conférence avec un but précis, par exemple le recrutement.
+#814 | Aneesh Chopra | critere | L4-sJcTr0YU 29:10 | On est promu en livrant du neuf, pas des économies
+Dans une organisation comme Amazon, on obtient généralement une promotion en livrant de nouvelles choses, pas des versions légèrement moins coûteuses de l'existant. C'est un argument contre la reconstruction interne d'outils achetés.
+#957 | Steve Huynh | opinion | OE4lIN235EQ 20:29 | L'effort et l'impact ne sont pas corrélés, le choix des projets prime
+Steve soutient qu'avec l'IA qui fait plus de travail, les projets choisis comptent plus que tout pour la carrière. Beaucoup travaillent plus que leurs pairs sans que cela apparaisse dans leur évaluation, parce qu'ils laissent choisir leurs projets pour eux. De bons projets règlent en grande partie la visibilité.
+#996 | Steve Huynh | anecdote | Ocr0bdB1d9M 7:41 | Les managers investissent sur ceux qui disent vouloir grandir
+Devenu manager, Gergely Orosz (The Pragmatic Engineer) a fait un plan de développement pour chaque subordonné : 75 % étaient contents où ils étaient. Il a donc, comme la plupart, concentré son effort sur ceux qui demandent. Des clients de Steve ont été promus dans le mois après l'avoir dit : « je pensais à te promouvoir, je ne savais pas que tu le voulais ».
+#997 | Steve Huynh | exemple | Ocr0bdB1d9M 8:47 | La bonne façon d'ouvrir la discussion de promotion
+Mauvais : à 3 minutes de la fin, « que dois-je faire pour être promu ? », un gros devoir sans préavis qui donne « continue comme ça ». Bon : « J'aimerais parler de comment progresser ici, sans te prendre au dépourvu. Puis-je venir au prochain one-on-one avec des idées sur ce que je pourrais mieux faire, pour les regarder ensemble ? ». Dix secondes, et la réponse est toujours oui.
+#998 | Steve Huynh | methode | Ocr0bdB1d9M 9:20 | Apporter un plan d'une page que le manager n'a qu'à corriger
+Comparez votre travail aux critères du niveau suivant, notez ce qui vous freine et deux ou trois choses à prendre en charge. Mettez-le en premier à l'ordre du jour, puis revenez-y chaque mois, 10 minutes en début de one-on-one. Corriger prend 5 minutes, rédiger des heures ; si la liste est fausse, vous apprenez ce qui compte vraiment pour lui.
+#1005 | Steve Huynh | critere | Ocr0bdB1d9M 17:04 | Une promotion argumente pour un périmètre plus large, pas plus de volume
+Passer de 2 à 3 projets n'élargit pas le périmètre. Un senior excelle à recevoir et finir un projet ; le niveau au-dessus crée les projets confiés à d'autres (« être en amont »). Pour chaque projet reçu, demandez qui l'a cadré et comment il savait qu'il valait la peine.
+#1040 | Steve Huynh | conseil | QItzhtTQO9g 1:39 | Développer et montrer les compétences qui manquent cruellement à l'organisation, et couper le reste
+C'est son exemple de conseil utile pour progresser : repérer les compétences et expertises que ton organisation n'a pas assez ou valorise fortement, les acquérir et le démontrer. Il faut écarter agressivement le reste pour ne pas perdre de temps.
+#1099 | Steve Huynh | anecdote | R4ZhSoZwiyk 13:47 | Un e-mail quotidien à près de 1000 personnes a contribué à sa promotion principal.
+Projet Prime Video impliquant près de 100 équipes et une échéance fixe : en plus des points hebdomadaires du TPM, il a envoyé pendant près de trois mois un e-mail quotidien technique, qui remontait vite les blocages, mettait les gens en relation et expliquait l'architecture. Ces e-mails donnaient confiance, et au lancement à temps tout le monde connaissait son rôle. La fréquence doit s'adapter à l'enjeu.
+#1101 | Steve Huynh | opinion | RUlvn0dbA0k 0:00 | La promotion ne tient presque pas à la compétence technique
+Après avoir accompagné près de 500 personnes en un an, Steve dit qu'un seul trait sépare ceux qui progressent de ceux qui bloquent, et que ce n'est ni la technique, ni le leadership, ni la communication : c'est d'agir au lieu d'attendre.
+#1102 | Steve Huynh | conseil | RUlvn0dbA0k 3:20 | Prendre sa promotion au lieu d'attendre son tour
+Il compare l'attente à un covoiturage qui passe sans cesse devant chez vous : on peut descendre et prendre sa propre voiture. Ceux qui obtiennent leur promotion la prennent ; ceux qui attendent attendent toujours plus que nécessaire.
+#1103 | Steve Huynh | conseil | RUlvn0dbA0k 3:52 | Ni les heures tardives ni les réparations silencieuses ne suffisent
+Prendre le volant n'est pas attendre que le manager remarque l'effort ou les nuits, ni corriger en silence ce qui casse. Dire « on m'a donné une promotion » est passif et sert l'employeur ; les promotions surprises sont rares et surtout aux bas niveaux.
+#1105 | Steve Huynh | methode | RUlvn0dbA0k 6:41 | Annoncer clairement à son manager qu'on veut être promu
+Au prochain one-on-one, dire : je veux être promu, aidez-moi à comprendre où j'en suis et ce qu'il faudrait. Trois issues : soutien actif, réserves mais volonté d'aider (exploitable), ou résistance et report. Le bon travail ne parle pas de lui-même, il chuchote.
+#1108 | Steve Huynh | anecdote | RUlvn0dbA0k 11:12 | Ben, excellent codeur bloqué 6 ans en senior, jouait un autre jeu
+En l'invitant à des revues de conception entre principals (choix de bases distribuées, stratégie de cache, 100x de trafic, capacité, impact produit), Ben a compris qu'être un meilleur senior ne mène pas au niveau suivant. Il devait montrer architecture large, projets transverses et impact business.
+#1109 | Steve Huynh | critere | RUlvn0dbA0k 11:44 | Une promotion est l'argument qu'on mérite un périmètre plus large
+On ne prouve pas qu'on excelle dans son périmètre actuel, mais qu'on est prêt pour plus grand. Cela suppose de progresser dans des domaines inconfortables.
+#1110 | Steve Huynh | methode | RUlvn0dbA0k 12:18 | Passer les critères du niveau suivant en revue et traiter les lacunes
+Prendre les attentes par niveau de l'entreprise, les revoir avec son manager, s'attendre à des éléments manquants ou demandant beaucoup de travail, et ne pas les ignorer pour refaire ce qu'on sait déjà. Faire plus du même ne comble pas un écart.
+#1111 | Steve Huynh | opinion | RUlvn0dbA0k 13:57 | Vouloir être promu et devenir meilleur sont compatibles
+Le conseil « ne vise pas la promotion, deviens meilleur » (contre le développement guidé par la promotion) vient souvent de gens déjà promus, comme le riche qui dit que l'argent ne fait pas le bonheur.
+#1113 | Steve Huynh | conseil | RUlvn0dbA0k 15:04 | Attendre coûte de plus en plus cher
+Comme la tarification dynamique : les exigences ne baissent pas, la concurrence non plus, et la fenêtre des réalisations prises en compte avance, donc vos succès d'il y a un an s'effacent.
+#1114 | Steve Huynh | anecdote | RUlvn0dbA0k 16:12 | Déposer son dossier sans attendre le prochain lancement
+Un senior d'Amazon attendait les métriques d'un projet, puis le projet a été annulé, réorg, nouveau manager. Steve l'a harcelé pour qu'il dépose : promu au premier essai, à l'un des niveaux les plus durs. Sans risque : un refus confirme au moins la direction. Steve estime qu'il avait perdu environ un million de dollars à attendre.
+#1119 | David Markley | methode | RhGbvprFzGw 4:25 | Vérifier d'abord qu'on performe avant de parler de niveau
+Si le manager dit de ne pas penser aux niveaux pour l'instant, clarifier : suis-je au niveau ou au-dessus des attentes ? Beaucoup croient bien faire à tort. Une fois confirmé, proposer des axes ou projets et demander s'ils ont de la valeur pour lui, car le pire est de travailler sur ce qu'il juge inutile.
+#1128 | David Markley | conseil | RhGbvprFzGw 13:39 | Demander tôt une revue par un principal engineer
+Pour un L6 ou un L5 senior (Amazon, mais valable ailleurs), solliciter une revue de design par un ingénieur plus senior, le plus tôt possible. Même si ça se passe mal, vous devenez visible auprès des principals et obtenez du feedback ; un design relu puis livré est un bon argument auprès du manager.
+#1130 | Steve Huynh | anecdote | RhGbvprFzGw 15:15 | Fermer la boucle avec le principal qui a relu votre travail
+Steve, ex-principal chez Amazon : beaucoup demandaient sa relecture pour cocher la case, puis silence, et lui réclamaient ensuite un feedback de fin d'année. Revenir partager les résultats après avoir reçu des conseils, sinon le principal n'a rien à dire de vous.
+#1172 | David Markley | opinion | RhGbvprFzGw 1:11:19 | Rester mid-level heureux est acceptable, stagner sans y penser non
+Le débat existe chez Amazon sur le SDE2 comme poste terminal. Si la personne livre et a choisi de mettre son énergie ailleurs, très bien ; David a fait l'erreur de supposer qu'un SDE voulait monter. Mais n'avoir jamais évalué pourquoi on fait ce qu'on fait est un signal d'alarme.
+#1173 | Steve Huynh | anecdote | RhGbvprFzGw 1:12:23 | Principal engineer est un autre métier que senior
+Steve, senior, s'est dit qu'il devait devenir principal ; c'est un métier complètement différent, qu'il a eu la chance de préférer. David ajoute qu'il demande de parler, communiquer et entraîner davantage, plus dur pour les discrets.
+#1199 | Michael Novati (nom déduit) | opinion | Rit15Cc9h_Q 0:00 (extrait de S9ioPP-n-iI) | Les meilleurs ingénieurs sont recrutés par relations, pas via LinkedIn
+Les cinq meilleurs ingénieurs du monde ne sont pas sur LinkedIn. Des recruteurs très seniors et très bien payés des grandes entreprises entretiennent avec eux des relations personnelles de long terme.
+#1207 | Michael Novati | anecdote | S9ioPP-n-iI 0:33 | Sa montée d'intern à E7 chez Meta venait d'un investissement total tiré par la vision, pas par la rémunération
+Michael Novati est passé d'intern à E7 chez Meta en 6 ans en donnant presque tout à l'entreprise, au point de quasiment vivre au bureau. Il ne cherchait ni à cocher des cases ni à gagner plus, mais à contribuer le plus possible à la vision. L'impact visible créait un effet boule de neige qui entretenait l'effort.
+#1208 | Michael Novati | critere | S9ioPP-n-iI 1:41 | Le passage E6 vers E7 est le plus dur, avec environ 1 % de l'entreprise à ce niveau ou au-dessus
+Chez Facebook, E5 (senior) est un niveau terminal où l'on peut rester, et atteindre E6 demande déjà un effort. E7 avait des archétypes attendus, comme le spécialiste ou le « fixer » qui écrit très peu de code mais fait économiser des centaines de millions. N'entrant dans aucun archétype, Novati n'avait pas de modèle de comparaison : il lui a fallu un impact plus large qu'un E6 typique et le soutien des dirigeants.
+#1213 | Michael Novati | anecdote | S9ioPP-n-iI 7:48 | Sa première évaluation en dessous des attentes l'a poussé à chercher de l'influence, avec un sommet technique
+Vers 2016, il a reçu pour la première fois moins que « meets all » : on voulait qu'il dépasse le code et ait plus d'influence pour viser E8. Il a organisé un « code health summit » en présentiel, réunissant 10 à 12 personnes menant des migrations et projets d'infrastructure. Au semestre suivant il a eu « exceeds expectations » avec une trajectoire E8.
+#1216 | Michael Novati | critere | S9ioPP-n-iI 11:41 | Au plus haut niveau IC, on est reconnu pour rendre les autres meilleurs plus que pour son volume de code
+Les quelques IC de niveau VP que connaît Novati codent encore, en quantités variables. Lui est connu pour son volume de code, eux pour le fait qu'une conversation avec eux vous rend meilleur. Certains écrivent quelques lignes par an après avoir démêlé des problèmes à nombreuses dépendances et trouvé le point unique à toucher.
+#1294 | Demetri Spanos | critere | UqXg5l-8VZY 1:39 (extrait de DF5M5CJi9sM) | Les décisions senior ont des conséquences longues et difficiles à mesurer
+Une tâche junior (une fonctionnalité, des bugs) a un succès clair. Plus senior, on choisit des systèmes à adopter dont l'effet est dur à isoler (réécrire en Rust : gain dû au langage, à la réécriture, à la charge ?). Là, l'intuition compte.
+#1301 | Demetri Spanos | critere | UqXg5l-8VZY 12:07 (extrait de DF5M5CJi9sM) | On délègue aux humains de confiance qui proposent des options
+Un senior dit par exemple : « il faut améliorer le P95 » et attend cinq pistes d'un plus junior, pour arbitrer l'impact business (coût cloud compris). Rester utile à ceux qui veulent déléguer.
+#1313 | Steve Huynh | anecdote | UxgGrO9GBvY 12:43 | Il lui a fallu cinq tentatives et 8 ans pour atteindre L7 chez Amazon
+Il raconte un parcours long et pénible pour répondre à quelqu'un bloqué 6 ans au même niveau.
+#1314 | Steve Huynh | conseil | UxgGrO9GBvY 13:16 | Ne changez pas d'équipe si le changement nécessaire est en vous
+Un ingénieur qu'il a connu, solide techniquement, livrant à temps et à l'aise avec l'ambiguïté, mais condescendant, a changé d'équipes et d'entreprises sans être promu, toujours pour la même raison. On emporte ses défauts avec soi. Si les retours se répètent d'une entreprise à l'autre, c'est peut-être vous.
+#1315 | Steve Huynh | methode | UxgGrO9GBvY 13:49 | Traiter un refus de promotion comme une carte et bâtir un plan dessus
+Les grandes entreprises disent généralement pourquoi on a échoué. Une fois remis, construisez un plan qui cible exactement ce retour ; l'échec suivant donnera un retour plus précis et actionnable. Sa propre promotion n'a avancé qu'après qu'il a traité ses retours de façon structurée. Les hautes promotions sont difficiles : échouer d'abord est normal.
+#1361 | Steve Huynh | critere | XL-Tge8a2eg 1:38 | Les promotions passent sur des preuves, pas sur l'effort
+Les dossiers qui passent sans peine montrent un impact clair et indéniable ; ceux qui bloquent mettent en avant combien la personne a travaillé. Bien performer à votre niveau prouve seulement que vous êtes bon à ce niveau.
+#1362 | Steve Huynh | anecdote | XL-Tge8a2eg 2:45 | Pas besoin de permission pour agir au niveau supérieur
+Bloqué par un ingénieur d'une autre équipe et d'un niveau au-dessus qu'il n'osait pas déranger, Steve lui a écrit sur le conseil de son manager un long courriel avec le contexte et l'échéance de lundi ; réponse : « Okay ». Très peu de choses sont interdites par votre niveau.
+#1363 | Steve Huynh | question | XL-Tge8a2eg 3:18 | Comment quelqu'un deux niveaux au-dessus ferait-il votre travail ?
+Exercice de coaching : comparez avec la façon dont le niveau suivant, puis deux niveaux au-dessus, ferait le même travail. Presque aucune différence ne demande une autorisation.
+#1364 | Steve Huynh | conseil | XL-Tge8a2eg 4:57 | Restez performant à votre niveau tout en visant plus haut
+Si vos responsabilités actuelles glissent, on conclut que vous ne tenez pas plus de périmètre. Au support, avec des centaines d'alertes par semaine, Steve préparait des entretiens et faisait de petites tâches de dev sans négliger son poste, car il postulait en interne.
+#1365 | Steve Huynh | methode | XL-Tge8a2eg 5:31 | Réduisez le travail de votre niveau au minimum requis
+Les seniors qui ne font que du travail de principal (hors code) ont des notes faibles, car on les évalue sur le travail senior. Refusez tout l'optionnel, trouvez les seuils minimaux et ne faites que cela, avec des preuves d'impact, pour libérer du temps pour le niveau suivant.
+#1366 | Steve Huynh | methode | XL-Tge8a2eg 6:35 | Choisissez peu de gros projets visibles
+Réorganisé dans Prime Video, senior, Steve a préféré un gros projet très visible à délai intenable à une équipe au périmètre principal fait de nombreux projets moyens et de legacy. Un comité additionne facilement les contributions d'un même projet ; des projets disparates se comparent mal et la solution facile est de refuser pour « impact peu clair ».
+#1367 | Steve Huynh | exemple | XL-Tge8a2eg 7:41 | Ayez un titre percutant pour votre promotion
+Le titre d'un senior principal : premier service vraiment mondial d'Amazon, Prime Video de 4 à près de 200 pays en un an, méthode copiée par d'autres branches. Celui de Steve : lancer le direct sportif à plusieurs milliards en refondant l'architecture de Prime Video, des centaines de systèmes, échéance fixe. On passe de « le mérite-t-il ? » à vérifier les détails.
+#1368 | Steve Huynh | methode | XL-Tge8a2eg 8:47 | Condensez vos réalisations en s'inspirant des annonces de promotion
+Lisez les courriels d'annonce des promotions passées de votre entreprise, qui résument les contributions en un court paragraphe, et transformez les vôtres en une ou deux phrases.
+#1380 | Steve Huynh | opinion | Xa0Dcxd-qA8 0:32 | Travailler plus dur sur la mauvaise cible ne fait pas avancer
+Seule la valeur créée compte, pas l'effort. Travailler davantage aux mêmes choses revient à toucher toujours le même point à côté du centre de la cible. Les évaluations moyennes d'un gros travailleur viennent souvent de là.
+#1428 | Sundas Khalid | critere | XvtuW0UN4aA 41:42 | Le travail hors de son rôle ne compte pas pour la promotion
+Elle a réalisé que son travail bénévole pour les femmes dans la tech n'entrait pas dans son dossier de promotion, qui ne retient que le travail lié au rôle. Chez Google, elle a apprécié que la diversité soit portée par tout le monde et non par les seules femmes.
+#1432 | Steve Huynh | critere | Y-q6IP0_Gbg 0:00 | Il faut opérer au niveau supérieur avant d'être promu
+La plupart restent bloqués au niveau intermédiaire car ce qui les a menés là ne suffit plus. Pour éviter le principe de Peter, les entreprises exigent de travailler un temps au niveau suivant avant d'envisager la promotion. Quand ce niveau est un autre métier (prendre un rôle de leadership, pas seulement bien coder), on fait deux emplois à la fois, d'où l'épuisement et le blocage si on ne repense pas son travail.
+#1441 | Steve Huynh | critere | Z9UrJdd2CFs 2:42 | Au-dessus de senior, comptent les projets, qui sait, et le récit en votre absence
+Ce n'est pas l'ingénieur le plus profond qui est promu : c'est le choix des projets, qui connaît votre travail et comment votre histoire est reçue dans une salle où vous n'êtes pas.
+#1442 | Steve Huynh | anecdote | Z9UrJdd2CFs 2:42 | Steve est resté senior huit ans
+Ce n'était pas un manque de profondeur technique ; il lui a fallu huit ans pour comprendre ces règles.
+#1444 | Dave Anderson (nom déduit) | opinion | ZjwmnXzfKHs 0:38 (extrait de AJq-bo9tSCs) | Mieux vaut promouvoir un peu tôt que trop tard
+Un promu trop tôt grandit dans le rôle ou échoue. Bien pire : un fort potentiel qui aurait dû être promu un an plus tôt, rate cycle après cycle faute de cocher les bonnes cases, se décourage et part.
+#1448 | Steve Huynh | anecdote | _HUqK9LaP0w 1:19 | Junior à senior en 3 ans et demi, puis 8 ans pour devenir principal
+Il a ensuite gagné plus de 300 000 dollars de plus par an, et attribue la percée à la maîtrise des règles non écrites plutôt qu'à la technique. Il dit avoir mené près de mille entretiens techniques et siégé à des comités de promotion chez Amazon.
+#1481 | Carlos Arguelles | methode | _ToZs0OVAUs 30:21 | Le volant d'inertie : livrer, gagner la confiance, voir grand, agir
+Avec les Leadership Principles : d'abord livrer ce qu'on attend, à la date prévue, ce qui gagne la confiance, un capital social à dépenser avec prudence. Ensuite penser grand, puis agir vite (bias for action), ce qui produit plus de résultats. Si on se trompe, être autocritique à voix haute, ce qui regagne la confiance. Sa carrière tient en environ six tours.
+#1482 | Carlos Arguelles | critere | _ToZs0OVAUs 30:52 | Sans confiance accumulée, une grande idée ne passe pas
+Il voit des gens aux bonnes idées qui n'ont pas encore le capital pour les faire accepter, et d'autres qui ne passent jamais à l'action.
+#1483 | Carlos Arguelles | critere | _ToZs0OVAUs 31:25 | De bonnes idées sans passage à l'action bloquent
+Il voit des gens coincés parce qu'ils ont de grandes idées mais ne font pas le travail pour les réaliser.
+#1486 | Carlos Arguelles | critere | _ToZs0OVAUs 34:45 | Viser 70 % de réussite : 100 % montre qu'on n'a pas visé assez haut
+Chez Amazon on attend environ 30 % d'objectifs manqués. Si une équipe livre tout, on demande si elle a visé assez haut. Il ne s'agit pas de chercher l'échec mais d'accepter qu'il arrive.
+#1488 | Carlos Arguelles | anecdote | _ToZs0OVAUs 38:02 | Douze ans au niveau SDE2 puis de senior à principal en 2 ans et demi
+Il n'a pas voulu rester SDE2 : il faisait des choses qui ne l'aidaient pas. Il a aussi raté sa première candidature principal avant de l'obtenir. Les carrières ne sont pas linéaires, même si LinkedIn le laisse croire.
+#1490 | Carlos Arguelles | anecdote | _ToZs0OVAUs 39:41 | Faire profiter les autres de ses leçons l'a mené à principal
+Ce qui a changé son niveau d'action : passer de corriger son propre service à aider les autres équipes à ne pas refaire la même erreur.
+#1492 | Carlos Arguelles | anecdote | _ToZs0OVAUs 42:25 | Ne travailler que sa technique l'a bloqué au niveau L5
+Il croyait qu'écrire un meilleur code suffisait. Passer de L5 à L6 a demandé d'apprendre à influencer sans autorité ; ensuite, influencer des périmètres toujours plus grands en articulant des idées et en convainquant.
+#1494 | Steve Huynh | anecdote | _ToZs0OVAUs 44:38 | L'obsession client a suffi à Steve pour passer senior
+Steve a d'abord cru que l'ingénierie était une affaire de connaissances. Il est passé de mid à senior surtout en insistant sur le client et en amenant ses coéquipiers à le servir.
+#1538 | Ethan Evans | critere | aTshQwxKk4Q 3:57 | Les signes de haut potentiel : curiosité, créativité et ambition
+Au-delà de l'intelligence, répandue, il repérait ceux qui regardent au-delà de ce qu'on leur a demandé, poussés par la passion d'approfondir ou de créer. Ils construisent, testent ou posent des questions, à la différence de ceux qui font leur travail et rentrent (ce qui n'a rien de mal). Le signal est qu'ils veulent faire ce que d'autres appelleraient du travail sans qu'on les y oblige (4:34 et 5:09).
+#1539 | Ethan Evans | critere | aTshQwxKk4Q 5:09 | Repousser les limites sans forcément enfreindre les règles
+Les hauts potentiels questionnent les limites : ils ne violent pas forcément une règle mais insistent et trouvent des voies permises pour avancer. Ethan cite « l'homme raisonnable s'adapte à son environnement, donc tout progrès vient des hommes déraisonnables » : une insatisfaction envers le statu quo, là où « c'est comme ça » mène rarement à une percée.
+#1545 | Ethan Evans | opinion | aTshQwxKk4Q 13:31 | Sans prendre de risques, on se fait dépasser
+Certains qui prennent des risques échoueront, mais d'autres réussiront, par talent ou chance, et revendiqueront le talent ; ils monteront plus vite que ceux restés sur la voie sûre. Être un haut performeur implique une part de pari.
+#1552 | Ethan Evans | anecdote | aTshQwxKk4Q 24:43 | Ethan a été promu VP après avoir raté un lancement
+La lettre de Bezos n'a jamais été publiée, mais il a ensuite promu Ethan VP (Bezos approuvait toutes les promotions de VP) parce qu'il avait montré savoir gérer une crise et gérer Bezos lui-même, sans fuir ni être un béni-oui-oui. Les grands dirigeants manquent de gens qui ne disent pas toujours oui.
+#1607 | Steve Huynh | critere | c3pzcV9yi24 6:41 | La promotion reconnaît la capacité à gérer un périmètre plus large, pas le bon travail
+Être promu n'est pas la récompense d'un travail très bien fait : c'est la reconnaissance que tu peux prendre plus de périmètre. Comme ton ancien rôle te semblerait des vacances, agis comme si tu venais d'être promu : laisse tomber l'accessoire, fais très bien ce qui a de l'impact et accepte de ne pas faire le reste.
+#1643 | Steve Huynh | conseil | e2hf--WnJ-Y 3:50 | La meilleure assurance contre les licenciements est d'être parmi les meilleurs
+Courir juste un peu plus vite que le plus lent de l'équipe ne suffit plus. Les meilleurs sont rarement licenciés, et même quand toute une division est coupée, ils sont souvent prévenus à l'avance pour retrouver un point de chute.
+#1775 | Tuomas Artman | opinion | g8iO2Z-oJDY 13:22 | Dans les grandes entreprises, le jeu de la promotion détourne du produit
+Au-delà d'environ mille ingénieurs, chacun sent que sa contribution pèse peu et se concentre sur sa promotion et son salaire. On suit la grille et on invente des projets inutiles à l'entreprise mais impressionnants sur le papier pour être promu.
+#1808 | Steve Huynh | opinion | gF_JUryYxe4 2:14 | Les promus trouvent leur « product market fit » interne
+Ce ne sont pas toujours les plus travailleurs ni les plus doués, mais ceux qui relient ce qu'ils savent faire de particulier à des problèmes que les gens veulent absolument résoudre. Interroger sur les douleurs, pas sur la performance, et développer les compétences qui résolvent des problèmes coûteux.
+#1821 | Steve Huynh | critere | gZ2V5VtwrCw 19:56 | Se soucier réellement de son travail (ownership) finit par se voir
+Steve relie ce qu'attend Muratori au Leadership Principle Ownership d'Amazon : agir en propriétaire, et les actions reçues sont censées l'encourager. On n'entretient pas ce dont on ne se soucie pas, même si on prétend le contraire, et la dette de maintenance s'accumule. Quel que soit le domaine, si vous vous souciez vraiment de quelque chose, quelqu'un le remarquera.
+#1863 | Steve Huynh | critere | gZv6QSUZNQg 9:55 | Passer d'attendre à provoquer donne une réputation de « bias for action »
+Avancer le travail vous fait livrer plus et vous donne la réputation d'agir. Recevoir plus de travail que vos pairs signifie que vous opérez à un niveau supérieur, tenable si le rythme est durable. Il rappelle que tout cela ne sert à rien si votre travail n'est pas visible.
+#1869 | Steve Huynh | critere | gd_q_evF6QI 4:23 | Vers le niveau senior, le frein devient souvent le comportement
+Au début le goulot est le savoir technique et les connaissances propres à l'équipe, pendant plusieurs années. Vers senior, ce qui retient est souvent la communication écrite et orale, une réputation non cultivée, l'absence d'analyse des causes racines, le refus de mentorer et de faire monter les autres. La technique reste importante, mais ignorer le reste parce qu'on est « un codeur » freine la carrière.
+#1882 | Steve Huynh | conseil | gd_q_evF6QI 13:11 | Les réorganisations et fusions ouvrent des opportunités
+Après des départs il y a plus de périmètre ; une fusion crée des projets pour supprimer les doublons, et il leur faut des leaders. C'est un tremblement de terre qui ouvre aussi une phase de reconstruction, précieuse si le manque de périmètre bloquait la promotion.
+#1893 | Steve Huynh | critere | gd_q_evF6QI 20:51 | Faire grandir les autres est un critère de promotion car on démultiplie sa portée
+Le niveau staff demande d'être très fort en contributeur individuel et de faire monter les autres. En se multipliant, on fait des copies de soi, avec un retour démultiplié avec le temps.
+#1981 | Utsav | methode | hQPrILnHlpQ 5:30 | Une feuille de route à 1, 3 et 5 ans revue chaque trimestre
+Écrire où l'on se voit dans un, trois et cinq ans, puis bâtir avec son manager et son mentor la route : jalons, soutiens nécessaires, types de projets et de défis, compétences techniques et relationnelles à améliorer. Faire un point chaque trimestre avec le manager, chercher la cause des écarts et ajuster. Après chaque promotion, adapter la feuille aux nouvelles attentes.
+#2017 | Steve Huynh | conseil | hc8X6RDh4ns 0:00 | On ne contourne pas un manager non coopératif pour une promotion : changer d'équipe
+Avec un manager qui ne soutient pas ou qui est incompétent, aucune stratégie de contournement ne marche. Il faut trouver une autre équipe.
+#2044 | Michael Novati | anecdote | i8xSpSwm-90 3:17 | La production individuelle a un plafond : passer par les autres
+Passé de stagiaire à principal chez Meta en 6 ans en étant la « machine à coder », il a heurté un mur ; le retour était d'élargir son influence, pas de coder plus. Il a organisé un sommet sur la santé du code réunissant une douzaine de personnes chargées de migrations difficiles, ce qui lui a valu de monter.
+#2055 | Incertain | critere | iRij6nd1DgI 0:00 (extrait de AJq-bo9tSCs) | Récompenser les résultats, y compris ceux dus aux longues journées
+Quelqu'un qui enchaîne les projets avec succès mérite un niveau supérieur. Si c'est en faisant 12 heures quand d'autres en font 8, on ne punit pas ces derniers mais on récompense le premier, même si l'efficacité compte aussi.
+#2075 | Steve Huynh | anecdote | jSleBySk9sI 3:18 | Senior chez Amazon, bien noté mais à l'arrêt
+Il avait de bonnes évaluations mais était enseveli sous des projets qu'il savait déjà faire. Quand il a enfin demandé du périmètre, la première réaction de son manager fut : mais tu réussis si bien là où tu es. C'est, selon lui, la voix d'une entreprise qui profite de ta stagnation.
+#2102 | Steve Huynh | anecdote | k65UW0gjsgU 0:00 | Promu principal en 2020 après cinq échecs en quatre ans
+Entré chez Amazon en 2006 comme support engineer, SDE1 fin 2007, SDE2 en 2009, senior en 2012, il se croyait prêt pour L7 en 2016. Il avait avancé à l'instinct et ne savait pas se débloquer ; la réussite lui a fait moins de bien que les cinq échecs ne lui avaient fait de mal.
+#2103 | Steve Huynh | opinion | k65UW0gjsgU 2:13 | Les promotions ne sont pas une méritocratie mais un processus
+Russell travaille les soirs et aide tout le monde en espérant être remarqué ; Matt, moyen et désagréable, connaît le processus de promotion à fond : on ne peut pas dire qui passera en premier. Un processus est imparfait, mais peut être décomposé et optimisé.
+#2104 | Steve Huynh | methode | k65UW0gjsgU 2:46 | Apprendre les règles de promotion et suivre leurs changements
+Demandez au manager, à des collègues promus ou au RH partenaire. Le processus L7 a changé trois fois pendant sa tentative ; ignorant qu'une étape était passée à son manager, ils l'ont manquée, ce qui lui a coûté un cycle de 6 mois. Votre carrière est votre responsabilité.
+#2105 | Steve Huynh | critere | k65UW0gjsgU 3:53 | Une promotion récompense la preuve du niveau suivant, pas la performance au niveau actuel
+Lance, excellent codeur apprécié de tous, n'obtenait pas le soutien de ses relecteurs. La tech est « anti principe de Peter » : il faut démontrer la compétence du niveau supérieur avant le titre, par plusieurs preuves d'un périmètre plus large. Il a pris plus que prévu sur son projet suivant et a été promu 3 mois plus tard.
+#2106 | Steve Huynh | critere | k65UW0gjsgU 5:29 | Des preuves concrètes l'emportent sur les éloges
+Comme un chirurgien à 95 % de réussite face à un autre qui n'a que de bons avis, des données précises battent les recommandations. Steve a vu des dossiers renvoyés parce qu'ils n'étaient remplis que d'appréciations qualitatives.
+#2107 | Steve Huynh | exemple | k65UW0gjsgU 6:02 | Mauvais et bon retour de pairs dans un dossier de promotion
+Mauvais : « Steve est un excellent ingénieur », « sans lui le projet aurait été en retard » : la contribution n'est pas isolée ni reliée au niveau suivant. Bon : « il a conçu, codé et livré un composant critique devant répondre en moins de 10 ms contre 100 ms auparavant, grâce à l'idée que beaucoup de réponses pouvaient être précalculées ».
+#2108 | Steve Huynh | methode | k65UW0gjsgU 6:35 | Écrire à l'avance le retour qu'on veut recevoir, puis travailler en conséquence
+Vous savez en général qui vous évaluera. Rédigez ce que vous aimeriez qu'ils écrivent, même avant la livraison, agissez pour le mériter, et rappelez-leur le moment venu ce qu'ils ont vu. Il fait pareil avec les commentaires voulus sous ses vidéos.
+#2130 | Steve Huynh | critere | kmnG5Fy8kEs 6:33 | Attentes début de carrière : une contribution utile en stage, l'autonomie en un à deux ans
+On n'attend pas de connaissances préalables mais de passer de zéro à un et de participer au cycle de développement. Stagiaire : une contribution significative avant la fin du stage. Junior : participer à tous les aspects et devenir autonome en un an ou deux, selon les équipes.
+#2132 | Steve Huynh | critere | kmnG5Fy8kEs 7:39 | Ce qui distingue en début de carrière, c'est la vitesse à laquelle on devient autonome
+Ce qui distingue plus que le contenu livré, c'est la rapidité à contribuer au cycle de développement de façon indépendante, car les tâches confiées aux débutants sont volontairement réduites.
+#2134 | Steve Huynh | opinion | kmnG5Fy8kEs 8:44 | Être promu trop vite est un risque
+Le périmètre monte avec le niveau ; non préparé, on tombe en difficulté de performance et on peine à retrouver un poste à ce niveau. Un stagiaire promu senior aurait un réveil brutal à la revue suivante. On maîtrise ses compétences, pas la chance.
+#2135 | Steve Huynh | conseil | kmnG5Fy8kEs 10:22 | Pour viser principal, d'abord exceller à son niveau actuel
+On ne saute pas les étapes, comme les ceintures en arts martiaux ; l'expérience fait partie des critères. Viser deux niveaux au-dessus sans remplir les attentes du présent coûte de l'énergie, bloque la promotion et expose à des problèmes de performance. Dépasser les attentes en SDE1, passer SDE2, recommencer.
+#2141 | Steve Huynh | opinion | kpK1YHq2iUg 0:00 | Devenir senior vite est la meilleure assurance contre les licenciements
+En 2023, 250 000 personnes de la tech ont été licenciées, 50 000 en 2024 à la date de la vidéo ; hors fermeture d'activités entières, les moins performants et les bas niveaux partent d'abord, et on recrute surtout des seniors. « Senior est le nouveau junior. »
+#2142 | Steve Huynh | anecdote | kpK1YHq2iUg 2:49 | Un mauvais manager lui a fait rater sa promotion principal en oubliant un simple clic
+En 2016, senior depuis environ 4 ans et meilleur ingénieur des 4 équipes de son organisation, il a relancé son manager « Bob » un mois, une semaine, la veille et le jour de l'échéance ; la demande d'évaluation n'a jamais été soumise. Il n'a plus trouvé son travail épanouissant.
+#2146 | Steve Huynh | opinion | kpK1YHq2iUg 6:06 | Ne rien faire, c'est choisir de ne pas être promu
+Il aimait son produit et ses collègues et croyait pouvoir contourner un manager qui ne le soutenait pas. L'inaction est un choix avec un coût ; bouger est pénible mais c'est le prix.
+#2147 | Steve Huynh | critere | kpK1YHq2iUg 7:14 | Le meilleur projet de promotion est celui aligné sur les besoins et valeurs de l'entreprise
+Automatisation, architecture évolutive et économies semblent toujours les plus méritantes sur le papier, mais un travail qui n'est pas nécessaire peut faire reculer. Ex : automatiser les tests vaut le coup si l'équipe perd beaucoup de temps à tester à la main, pas en pleine échéance de livraison.
+#2150 | Steve Huynh | conseil | kpK1YHq2iUg 9:56 | Développer un flair pour l'impact en identifiant ce que l'entreprise valorise
+Si vous ignorez ce que votre entreprise valorise et ce dont elle a besoin, commencez par le découvrir.
+#2151 | Steve Huynh | exemple | kpK1YHq2iUg 11:02 | L'erreur classique : tout mettre sur le projet de niveau supérieur et négliger son poste
+Le projet transverse réussit et on vous félicite, mais on a peu codé, négligé maintenance et opérations et manqué les réunions d'équipe : note moyenne et pas de promotion. Surtout vrai pour staff et principal, métiers souvent très différents de senior.
+#2152 | Steve Huynh | methode | kpK1YHq2iUg 11:35 | Mettre environ 75 % de sa capacité sur le projet de promotion et garder le reste pour son niveau
+Avant de viser plus haut, être devenu très efficace à son niveau pour que le travail courant coûte peu. Les évaluations annuelles portent d'abord sur les attentes du niveau actuel ; il faut faire les deux.
+#2227 | Steve Huynh | methode | lbhnKnzb3I4 7:38 | Pour être promu, être le pire criminel du monde : laisser des preuves partout
+La promotion est l'argument qu'on peut assumer plus que le périmètre de son niveau. La réputation (« j'appelle Steve, il fera ce qu'il faut ») est qualitative et pourrait décrire n'importe qui. Il faut des artefacts : documents de conception et commits pour une solution complexe, tickets de cause racine et correctifs pour l'exploitation.
+#2231 | Steve Huynh | conseil | lbhnKnzb3I4 10:56 | Revenir avec une promotion : passer l'entretien comme un inconnu
+On devait déjà être sur la voie de la promotion avant de partir, et avoir depuis des exemples solides montrant qu'on opère au niveau supérieur. Les évaluateurs cherchent les progrès réels, pas un résumé des performances déjà connues.
+#2279 | Gergely Orosz | anecdote | o7Asyo9s2_M 35:36 | Des conférences qui n'aident pas l'équipe ne comptent pas pour la promotion.
+Chez Skype, il avait donné plus de conférences que son équipe et s'est vu dire qu'il remplissait les attentes. Les staff engineers, eux, allaient en conférence avec un objectif convenu avec leur manager : par exemple recruter des ingénieurs platform seniors à Droidcon. Même logique pour les posts LinkedIn ou YouTube : cela ne pénalise pas mais ne sera pas pris en compte.
+#2280 | Gergely Orosz | critere | o7Asyo9s2_M 36:10 | Grandir professionnellement n'est pas la même chose qu'apporter de la valeur à l'entreprise.
+Ne pas confondre la production (un talk) avec la valeur visée. L'entreprise ne peut récompenser que ce qui l'aide, puisqu'on est payé parce qu'on rapporte plus qu'on ne coûte. Il est acceptable de faire des choses utiles seulement pour soi, en sachant qu'elles ne seront pas récompensées.
+#2298 | Steve Huynh | critere | oLzj67H-OHo 4:56 | Au niveau senior et au-delà, l'impact se mesure à ce que tu rends possible chez les autres
+Au-delà d'un seuil, la compétence technique n'est plus le frein. Se demander si les gens veulent de toi dans la pièce ou sont soulagés que tu n'y sois pas, si une question de base fait se sentir intelligent ou bête, et si un désaccord en PR vise à faire comprendre ou à avoir raison.
+#2376 | Steve Huynh | critere | pURzxK34hP8 0:36 (extrait de s0h3nkvx-cQ) | Le potentiel, c'est la tendance, pas le niveau absolu
+Alice livre toujours bien ; Bob est irrégulier et rejette la faute ailleurs ; Chad a raté ses premiers projets mais ses cinq derniers montent. Chad est jugé à plus haut potentiel car les managers projettent la tendance dans le futur. Après une erreur, la considérer comme un point de départ, l'assumer et redresser la courbe.
+#2377 | Steve Huynh | conseil | pURzxK34hP8 1:19 (extrait de s0h3nkvx-cQ) | Montrer une progression sans rechute
+Un schéma d'amélioration sans régression fait classer « haut potentiel » même sans la meilleure performance absolue. Avec une performance irrégulière, personne ne peut tracer la courbe.
+#2387 | Kun Chen | exemple | q3ca41YIZjc 13:12 | Construire sans qu'on le demande un outil utile à l'équipe
+Chez Bing, l'équipe produit recevait des plaintes sur de mauvais résultats mais ne pouvait pas facilement voir où les gens cliquaient pour une requête. Kun, ingénieur débutant (niveau 59), a construit l'outil, qui est devenu très populaire. Cette autonomie et cette initiative lui ont valu ses premières promotions rapides.
+#2391 | Kun Chen | conseil | q3ca41YIZjc 17:07 | Faire seulement ce qu'on vous assigne ne justifie pas une promotion
+Un débutant ne doit pas supposer qu'il ne doit faire que ce qu'on lui confie. Identifier des problèmes des utilisateurs, de l'équipe ou de l'entreprise et s'y attaquer ; si on apporte de la valeur, le travail trouve sa place et on grandit. Steve dit que beaucoup lui demandent quoi faire quand leur manager n'attribue pas de périmètre.
+#2392 | Kun Chen | conseil | q3ca41YIZjc 18:13 | Assurer d'abord les fondamentaux, puis dégager du temps
+Bien faire les attentes de base est le minimum ; c'est parce qu'il finissait vite qu'il avait du temps libre. Selon lui, il est très rare qu'un junior soit pris à 100 % par des échéances.
+#2405 | Kun Chen | exemple | q3ca41YIZjc 39:59 | De senior à staff : impact produit et influence stratégique
+Il a fait décoller la plateforme de jeux sur Messenger jusqu'à l'adéquation produit-marché, en allant voir des studios et en participant aux décisions produit, au-delà d'un rôle de senior.
+#2406 | Kun Chen | critere | q3ca41YIZjc 41:42 | Aller au goulot d'étranglement du business, même hors de la fiche de poste
+Prendre des décisions produit n'était pas attendu dans son équipe, mais l'adéquation produit-marché était le goulot. Sans cela le projet aurait moins réussi et il n'aurait pas été promu.
+#2408 | Kun Chen | opinion | q3ca41YIZjc 43:21 | Le titre ne change pas ce qu'on doit faire
+Depuis ce projet, qu'il soit ingénieur ou autre, il fait toujours la chose la plus utile au succès de l'activité, en se voyant comme une personne intelligente pouvant jouer un grand rôle.
+#2409 | Kun Chen | exemple | q3ca41YIZjc 44:28 | De staff à E7 : faire évoluer la stratégie d'une plateforme
+Il a joué un grand rôle dans le passage d'une plateforme de jeux au tour par tour dans Messenger à un écosystème à l'échelle de Facebook (fil d'actualité, streaming de jeux) et dans la rationalisation de la stratégie.
+#2410 | Kun Chen | methode | q3ca41YIZjc 45:02 | Se demander sans cesse comment passer au niveau supérieur
+Quand un projet tourne tout seul, il s'inquiète de ne plus ajouter de valeur. Il cherche alors des changements par palier : pas plus de la même chose, mais repenser l'histoire et la stratégie (45:35).
+#2460 | Steve Huynh | exemple | q5oD3hxNTn8 12:02 | Remplacer « quand serai-je promu ? » par « que faudrait-il qui soit vrai ? »
+Demander une date exige un engagement que le manager esquive (« les titres, ça viendra »). Dites : « Mon objectif est d'être senior un jour, qu'est-ce qui devrait être vrai pour que j'y arrive ? ». Puis notez-vous sur chaque critère de la grille de niveaux et demandez-lui de valider ou non.
+#2461 | Steve Huynh | methode | q5oD3hxNTn8 12:36 | Grille, notation croisée, focus trimestriel, sans date ni ultimatum
+Nommez le niveau visé en one-on-one, évaluez-vous en privé sur la grille, faites-vous noter par le manager ; tout ce qui est sous la barre devient le focus du trimestre, suivi en one-on-one. N'imposez ni date ni ultimatum. Si le délai honnête est de deux ans ou plus, vous avez le temps de changer d'équipe ou d'entreprise.
+#2531 | Steve Huynh | critere | s0h3nkvx-cQ 0:33 | Dans les réunions de classement, on discute rarement de qui a travaillé le plus dur.
+Il a passé des années dans les salles où les managers débattaient des promotions et des départs pour performance. On y cherche des signaux subtils, que l'on ignore tant qu'on n'y est pas entré. On est jugé en permanence au travail.
+#2533 | Steve Huynh | critere | s0h3nkvx-cQ 3:20 | Le potentiel est la tendance de la performance dans le temps.
+Alice livre toujours bien, Bob est irrégulier et se trouve des excuses, Chad a très mal commencé mais progresse depuis cinq projets sans atteindre leur niveau. En cas de licenciement forcé, Bob ou Chad seraient en balance, et Steve écarterait Bob. La performance est la vitesse, le potentiel est l'accélération : Alice est très performante mais à faible potentiel.
+#2536 | Steve Huynh | critere | s0h3nkvx-cQ 7:10 | Ceux qui prennent la responsabilité sont vus comme de hauts performeurs.
+Il ne s'agit pas de travailler plus mais de montrer qu'on se soucie de son travail au lieu de faire le strict minimum.
+#2618 | Carlos Arguelles (nom déduit) | conseil | tQJ33dY8xiY 0:00 (extrait de _ToZs0OVAUs) | Mieux coder ne suffit pas pour progresser
+La personne croyait qu'écrire un meilleur code suffirait et négligeait le non-technique. Le logiciel est un sport d'équipe : il faut construire des relations. Une bonne part de son passage de L5 à L6 a consisté à apprendre à influencer des périmètres de plus en plus grands.
+#2619 | Kun Chen (nom déduit) | opinion | tvHMMIDMnHE 0:00 (extrait de q3ca41YIZjc) | Quand un projet tourne tout seul, chercher comment ajouter de la valeur
+Beaucoup voient le chaos comme un défaut et rêvent d'eaux calmes. La personne, elle, panique quand tout roule : si le projet avance avec ou sans elle, elle n'apporte plus de valeur. Elle cherche alors comment l'amener à un tout autre niveau, ou fait autre chose de plus utile.
+#2624 | Steve Huynh | critere | uUKAVfIahCY 0:32 | Faire grandir les autres est une preuve clé pour une promotion
+Aux niveaux élevés on attend qu'on fasse grandir son entourage : transmettre ses compétences montre qu'on devient un multiplicateur de force au lieu de simplement travailler plus. L'élève gagne une compétence, toi le crédit de sa progression et la satisfaction.
+#2630 | Steve Huynh | anecdote | uX719LQBLXw 3:53 | Erreur 2 : il a confondu volume de travail et performance
+Ses premières années, il se croyait performant en prenant le plus de bugs, de code et de tickets. Mais sans lui quelqu'un d'autre l'aurait fait. Il faut faire sa part, mais fermer 45 ou 60 tickets par an ne change rien, surtout au prix de sacrifices.
+#2631 | Steve Huynh | critere | uX719LQBLXw 3:53 | Les promotions rapides viennent d'un flair pour l'impact différencié
+Ceux qui obtiennent les meilleures notes ont un impact disproportionné par rapport à leur niveau (« nose for impact », expression de Rahul Pandey). Exemples : un refactoring qui évite des défauts, ou chercher la cause racine d'une famille de tickets qui réveillent l'équipe.
+#2650 | Steve Huynh | critere | v3Pn71WQmOI 16:04 | Un problème est de niveau supérieur si on ne le confierait pas à un junior
+Les solutions sont souvent sans éclat, mais savoir quoi surveiller en production et anticiper les problèmes opérationnels demande de l'expérience. Un service interne reste un enjeu élevé.
+#2666 | Steve Huynh | critere | v3Pn71WQmOI 38:03 | Résoudre à son niveau un blocage entre équipes prouve le niveau senior
+Quand une équipe a sa feuille de route et qu'on a des objectifs en conflit avec elle, obtenir qu'elle bouge soi-même montre qu'on est au moins senior. Passer par son product manager ou sa hiérarchie donne un exemple d'influence plus faible qu'un contact direct avec son homologue.
+#2761 | Steve Huynh | chiffre | wc9gBBybgLw 7:41 | Plus de 99 % des ingénieurs d'Amazon tiennent en quatre niveaux
+SDE 1 (sortie d'école), SDE 2 (quelques années), SDE 3 (senior) et principal comme lui. Faire des entretiens entretient le calibrage des niveaux, utile aussi pour les retours lors des évaluations et promotions.
+#2771 | Steve Huynh | anecdote | xV6j2Dxvoxw 0:00 | Plus de huit ans senior avant de passer principal ; il pense avoir perdu 3 à 4 ans
+Mentors, livres et internet ne lui ont donné qu'une partie de ce qu'il fallait savoir.
+#2772 | Steve Huynh | critere | xV6j2Dxvoxw 1:10 | Staff ou principal : un leader technique dont la portée couvre plusieurs équipes
+Son influence touche environ 50 à 150 ingénieurs, et ces niveaux représentent selon lui le top 1 à 2 % des ingénieurs des FAANG. Certains endroits appellent « principal » un bon senior.
+#2773 | Steve Huynh | critere | xV6j2Dxvoxw 1:43 | Sans besoin d'un principal dans l'organisation, la promotion est quasi impossible
+Le CTO d'une start-up joue peut-être déjà ce rôle, ou des principals couvrent déjà l'équipe. Deux équipes sur un projet qui va bien soutiennent 1 à 3 seniors et aucun principal. Ne pas dépendre d'un départ ou d'une extension de périmètre : changer de place.
+#2776 | Steve Huynh | critere | xV6j2Dxvoxw 4:26 | Être un excellent senior est nécessaire mais pas suffisant
+Il faut une influence technique sur plusieurs équipes et des dizaines d'ingénieurs : un impact limité à une équipe de 10 ne montre pas qu'on est dans le top 1 %.
+#2780 | Steve Huynh | methode | xV6j2Dxvoxw 7:11 | La séquence pour passer principal
+Être là où il manque un principal, sous un manager à portée multi-équipes qui en a déjà promu et vous soutient ; être un senior nettement au-dessus de la moyenne ; puis planifier avec lui un impact inter-équipes très visible. Sinon, changer d'équipe ou d'entreprise.
+#2781 | Steve Huynh | anecdote | xV6j2Dxvoxw 7:43 | Il regrette son titre, pas ses années d'expérience
+Réunir les bonnes conditions lui a pris plusieurs années sans qu'elles soient perdues : il se dit à peine plus fort qu'ingénieur quatre ans plus tôt.
+#2786 | Ethan Evans (nom déduit) | conseil | xsDgipDQhUM 0:00 (extrait de aTshQwxKk4Q) | Sans prise de risque, on se fait dépasser
+Certains qui osent échouent ; d'autres réussissent, par talent ou chance, revendiquent le talent et montent plus vite que ceux restés prudents. Vouloir être haut performeur implique une part de pari.
+#2797 | Steve Huynh | exemple | zSEgcrsrgUk 2:49 | Un collègue a tous les bons projets : que faire
+Mauvaise réaction : se plaindre du favoritisme, attendre qu'on vous remarque. Bonne : demander à suivre le projet (« puis-je rejoindre les réunions de planification ? »), dire au manager « je veux mener la prochaine initiative, que devez-vous voir de moi ? », repérer un problème ignoré, prototyper et rédiger pour créer votre projet visible. Si rien ne change, CV, entretiens et départ.
+#2805 | Steve Huynh | methode | zSEgcrsrgUk 12:17 | Partez du but et remontez à la première action
+Pour staff engineer : mener des initiatives inter-équipes, donc étendre son influence, donc écrire des design docs utilisés ailleurs, donc chercher des sujets à impact ce trimestre ; première étape : étudier les documents influents et demander à leurs auteurs comment ils ont procédé.
+#2809 | Incertain | critere | zmGcJRYc03w 0:00 | Première cause de non-promotion : sa force n'est pas valorisée là
+Souvent, votre point fort n'est pas valorisé par cette équipe, ce projet et ce manager à ce moment. Se battre n'y changera rien : attendre un changement de manager, ou aller sur un projet ou dans une équipe qui valorise ce talent.

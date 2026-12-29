@@ -1,0 +1,152 @@
+#78 | Steve Huynh | chiffre | 1QF-3dchcL8 8:14 | Rémunération 2021 d'un principal Amazon : 535 533 dollars, dont 160 000 de base
+Le reste, environ 375 533 dollars, est en actions restreintes (RSU). La rémunération dépend fortement du cours : il prévoit environ 100 000 dollars de moins en 2022.
+#79 | Steve Huynh | anecdote | 1QF-3dchcL8 9:56 | Les RSU attribuées en pleine crise ont fait exploser ses revenus ensuite
+D'octobre 2007 à décembre 2008 l'action a chuté d'environ 75 % et sa rémunération a été ajustée l'année suivante. Les attributions de 2008 ont ensuite profité d'une hausse de 500 % en trois ans et de 5 000 % en dix ans. Avec un horizon long et sans besoin immédiat de l'argent, les creux se lissent ; il n'attend pas la même chose à nouveau.
+#166 | Steve Huynh | opinion | 3gk93625r-o 1:38 | Parler de son salaire profite aux employés : le tabou sert les employeurs
+L'asymétrie d'information sur les salaires ne bénéficie qu'aux employeurs, et ce sont les salariés qui y perdent. Steve encourage à être transparent sur sa rémunération pour rééquilibrer le rapport de force.
+#607 | Colin Lernout (nom déduit) | methode | FJU5ndGIrRs 0:00 (extrait de v87stFQMFNY) | Ouvrir un canal direct avec le futur manager
+Obtenir un contact avec le hiring manager par LinkedIn, e-mail ou SMS, et après chaque étape écrire qu'on a eu un bon échange, avec une question de suivi. Ce lien départage les candidats au « syndrome de la médaille d'argent », toujours deuxièmes non parce qu'ils sont moins bons mais parce qu'un autre a un petit avantage.
+#608 | Colin Lernout (nom déduit) | conseil | FJU5ndGIrRs 0:41 (extrait de v87stFQMFNY) | La peur de perdre un collègue pousse le manager à se battre pour vous
+Les gens redoutent davantage de perdre qu'ils ne désirent gagner. Grâce aux échanges en aparté, le manager vous voit déjà comme un collègue et se battra plus dans la négociation pour ne pas vous perdre.
+#618 | Ethan Evans | exemple | Gf0pR4_bv-o 12:48 | Proposer un marché ouvert à son manager : un effort contre un soutien en calibration
+Bonne formule : « j'annule mes vacances pour livrer ce projet en retard ; en échange, je veux l'assurance que si je réussis, tu te battras en calibration pour que ce soit reconnu ». C'est de l'influence, car les deux gagnent et tout est explicite ; le manager devra ensuite défendre votre note face aux autres équipes. La version non éthique : gonfler la complexité d'un projet pour que le manager obtienne des embauches, ou montrer les bugs d'un collègue pour être mieux noté que lui.
+#650 | Ethan Evans | chiffre | Gf0pR4_bv-o 58:38 | Demander une augmentation paie : 70 % de ceux qui demandent obtiennent quelque chose
+Seuls 30 % des gens demandent une augmentation ; parmi eux, 70 % obtiennent quelque chose, pas forcément tout ce qu'ils voulaient. Le calcul est donc favorable à la demande.
+#651 | Ethan Evans | methode | Gf0pR4_bv-o 59:13 | Ne pas ouvrir par « je veux une augmentation » : donner des raisons
+Pour l'entreprise, payer plus pour le même travail n'a pas de sens. Apportez la performance, une raison qui humanise si elle est vraie (famille, dépense), et des comparaisons externes et internes. Le cas le plus facile : bon travail et bas de la bande salariale ; si vous êtes déjà très bien payé, il faut s'appuyer bien plus sur la performance.
+#652 | Ethan Evans | exemple | Gf0pR4_bv-o 1:00:22 | Formuler la demande d'augmentation comme un travail commun
+Mauvais, car conflictuel : « il faut m'augmenter » ou « pourquoi ne veux-tu pas m'augmenter ? ». Bon : « j'aimerais gagner plus pour mieux m'occuper de ma famille ; comment travailler ensemble pour que ce soit un cas évident que tu puisses m'aider à défendre ? ». Le but est d'enrôler le manager.
+#1249 | Michael Novati | chiffre | S9ioPP-n-iI 58:38 | Une entreprise vise à vous payer juste un peu plus que ce que vous pensez valoir
+Un responsable RH a expliqué à Novati que la philosophie était de payer un ingénieur 1 dollar de plus que ce qu'il croit valoir. C'est efficace pour l'entreprise et le salarié se sent bien payé. Celui qui se sent sous-payé a une raison d'aller chercher sa valeur sur le marché.
+#1308 | Steve Huynh | methode | UxgGrO9GBvY 7:45 | Pour connaître sa valeur de marché, éviter d'abord les entretiens et passer par les données
+Les entretiens demandent LeetCode, system design, comportemental, simulations et étude des entreprises, sans garantie d'offre. Consultez Glassdoor, levels.fyi ou Blind, et partagez votre rémunération avec un collègue de confiance. Si vous êtes sous-payé, parlez-en au manager ; ne préparez des entretiens que si l'écart est significatif et qu'il ne bouge pas.
+#1609 | Brian Liu | methode | ciMZ7tylBXs 2:12 | Négocier sans paraître avide : présenter une alliance gagnant-gagnant
+Brian Liu (fondateur d'une société d'aide à la négociation) conseille de voir la relation avec son manager comme une alliance : un accord mutuellement avantageux dont les termes se négocient. Se concentrer d'abord sur la valeur créée pour l'entreprise. L'exemple d'origine : une brillante ingénieure de Stanford, première génération universitaire, se demandait si elle devait négocier une offre inférieure à son salaire.
+#1610 | Steve Huynh | opinion | ciMZ7tylBXs 2:45 | Demander plus est une transaction privée
+Seuls les recruteurs et managers, armés pour négocier, sont au courant : ni les collègues ni la direction ne savent que vous demandez plus. La crainte que tout le monde vous juge avide est donc infondée.
+#1611 | Brian Liu | methode | ciMZ7tylBXs 3:19 | Au stade de l'offre, rédiger avec le manager un document d'attentes et de résultats
+Le candidat écrit avec son futur manager les attentes et résultats du poste. Une fois alignés, le manager peut demander comment défendre vos besoins ; puisque vous vous engagez sur des objectifs, un bon manager considère qu'il doit vous soutenir. Cela crée l'espace pour demander un salaire de manière gagnant-gagnant.
+#1612 | Brian Liu | conseil | ciMZ7tylBXs 3:54 | Sortir de la mentalité de rareté : le manager paie volontiers la valeur créée
+Croire que 20 000 dollars de plus sont une perte pour l'entreprise freine. Si le manager est confiant que vous créerez au moins 20 000 dollars de valeur en plus, il les donne volontiers : ce n'est pas sa poche et il veut que plus de travail soit fait.
+#1613 | Brian Liu | exemple | ciMZ7tylBXs 4:26 | Renégocier son niveau avec le manager plutôt que le recruteur
+Un client de plus de 10 ans d'expérience avait une offre L62 chez Microsoft. Plutôt que de discuter avec le recruteur, qui ne comprend pas le niveau, il a aligné les attentes avec le manager, défendu un impact L63 et proposé des entretiens supplémentaires. En un mois et demi, le niveau a été relevé, donc salaire de base, actions et bonus, et environ 1 à 2 ans de carrière gagnés.
+#1614 | Steve Huynh | conseil | ciMZ7tylBXs 5:00 | Viser le bon niveau, pas le maximum
+Il ne s'agit pas d'obtenir le niveau et la rémunération les plus élevés possibles, mais le juste niveau pour réussir dans le rôle. Des attentes trop hautes mènent à l'échec dans l'entreprise (Brian approuve à 5:33).
+#1615 | Brian Liu | methode | ciMZ7tylBXs 5:33 | Renforcer sa BATNA et comprendre celle de l'autre
+La BATNA est la meilleure solution de rechange à un accord négocié. Les bons négociateurs renforcent la leur et évaluent celle de l'autre. L'erreur courante : croire l'entreprise et penser qu'on ne peut pas dire non, alors que les recruteurs sont des experts qui présentent l'offre comme unique et l'entreprise comme une fusée.
+#1616 | Brian Liu | conseil | ciMZ7tylBXs 7:13 | Passer de la rareté à l'abondance pendant une recherche
+La recherche est stressante et on se convainc qu'il faut accepter. Se rappeler objectivement : j'ai un plan financier, tant de mois de réserve, des options, des compétences. Les ingénieurs ont plus de sécurité et d'opportunités que la peur ne le dit ; ne jamais prendre une décision qui menace vraiment les besoins de base.
+#1617 | Brian Liu | conseil | ciMZ7tylBXs 7:46 | Le plus grand levier est de pouvoir refuser l'offre
+On est surpris de ce qu'une entreprise fait quand on dit non. Les candidats oublient le coût d'opportunité d'accepter une offre qui les sous-évalue et l'option de miser sur eux-mêmes. Steve compare à un marché de vacances où le vendeur vous rappelle quand vous partez.
+#1618 | Brian Liu | anecdote | ciMZ7tylBXs 8:54 | Refuser une offre à 130 000 dollars a mené à une offre Tesla à plus de 300 000
+Un refus ne vous met pas sur liste noire : le manager qui vous a apprécié peut vous vouloir davantage. Un client, après environ 4 mois de recherche et 6 à 7 ans d'expérience, a reçu une offre de startup à Boston à 130 000 dollars, très basse. Il l'a déclinée et a obtenu deux mois plus tard une offre Tesla à plus de 300 000 dollars (9:58), puis une promotion.
+#1683 | Christophe Bisciglia | opinion | efC1_kSIGhA 21:37 | L'écart d'actions entre fondateur et premier employé est injuste
+Il trouve que le premier employé contribue souvent beaucoup plus que ce que reflète sa part face au fondateur. Il a ensuite créé une société avec ce premier employé de Cloudera, devenu un ami proche et son témoin de mariage.
+#1880 | Steve Huynh | conseil | gd_q_evF6QI 11:33 | En partant, ne pas échanger un problème contre un autre
+L'employeur obtient un salarié capable et expérimenté ; on doit obtenir un salaire correct et une charge soutenable. Ces postes existent, il faut les chercher et se servir de l'entretien pour vérifier.
+#1999 | Steve Huynh | conseil | hU6BVxtGd5g 0:00 | Mieux vaut entrer au bon niveau que se battre ensuite pour la promotion.
+Accepter une offre à un niveau inférieur, même mieux payée, met dans une position inconfortable. Il vaut mieux arriver au niveau juste que devoir obtenir une promotion pour atteindre sa place.
+#2002 | Steve Huynh | conseil | hU6BVxtGd5g 2:46 | Viser son vrai niveau : un titre immérité mène à la souffrance.
+Si l'on ne peut pas répondre aux attentes du niveau supérieur, ce sera un enfer. Être honnête avec soi après ses recherches.
+#2226 | Steve Huynh | conseil | lbhnKnzb3I4 6:33 | Rationnellement, demander plus n'a pas de conséquence
+Au pire on revient à l'offre initiale. Ce qui retient, c'est l'inconfort : estime de soi, parler d'argent, s'affirmer. Le choix reste personnel, mais il trouve tragique que beaucoup acceptent la première offre.
+#2252 | Gergely Orosz | anecdote | o7Asyo9s2_M 6:00 | Changer d'entreprise à un titre inférieur peut doubler la rémunération.
+Gergely est passé d'ingénieur chez Microsoft à principal chez Skyscanner (où il se sentait sur-niveau, parmi six ou sept), puis à senior chez Uber, avec une rémunération qui n'a cessé de monter et a doublé à ce dernier changement. Le titre ne suit pas forcément la paie d'une entreprise à l'autre.
+#2413 | Kun Chen | anecdote | q3ca41YIZjc 49:57 | Négocier le format du rôle : rester IC plutôt que directeur
+Microsoft ne savait pas si le poste devait être manager, directeur ou IC. Il les a convaincus qu'un IC suffisait et a dit qu'il ne serait pas manager, car il y prendrait moins de plaisir.
+#2422 | Kun Chen | conseil | q3ca41YIZjc 58:48 | Utiliser son levier pour obtenir un niveau de plus en changeant d'entreprise
+En senior, une négociation peut valoir un niveau entier. Si on a besoin de vous, négocier : souvent vous faisiez déjà le niveau supérieur sans la promotion. Les recruteurs tendent à proposer une mutation latérale car ils ont intérêt à payer peu (59:21 et 59:54).
+#2423 | Kun Chen | methode | q3ca41YIZjc 1:00:28 | Identifier ce dont l'entreprise qui vous courtise a besoin
+Comprendre pourquoi elle vous veut et ce qu'elle cherche ; si vos compétences répondent à ce besoin, vous avez un levier à utiliser.
+#2541 | Ethan Evans (nom déduit) | chiffre | sUn3PtArxYI 0:00 (extrait de Gf0pR4_bv-o) | Demander une augmentation est statistiquement rentable
+Selon les chiffres cités, 30 % seulement des gens demandent une augmentation, et 70 % de ceux-là obtiennent quelque chose, pas toujours ce qu'ils voulaient. Il ne faut pas ouvrir par « je veux une augmentation » : pour l'entreprise, c'est payer plus pour le même travail.
+#2542 | Ethan Evans (nom déduit) | methode | sUn3PtArxYI 0:33 (extrait de Gf0pR4_bv-o) | Justifier sa demande et enrôler son manager
+Donner des raisons : d'abord sa haute performance (voilà ce que j'ai fait), puis un cadrage humain, le plus courant étant la famille, si c'est vrai. Formuler de façon collaborative : j'aimerais gagner plus pour mieux prendre soin de ma famille, comment rendre ce dossier évident ensemble ?
+#2635 | Steve Huynh | conseil | uX719LQBLXw 6:39 | Rester ou partir, critère 2 : le salaire, sans courir après le marginal
+Comparez sur levels.fyi avec des postes identiques, en ignorant les extrêmes hauts. Très en dessous : demandez plus ou partez. Maximiser est possible mais on risque de perdre une bonne place : un senior à 350 000 $ bien installé ne devrait pas tout bouleverser pour 360 000.
+#2676 | Colin Lernout | anecdote | v87stFQMFNY 1:05 | Même l'expert n'avait pas négocié sa première offre
+Arrivé du Canada dans la Silicon Valley en 2016 avec un visa NAFTA alors que l'accord était menacé, Colin a pris la première offre reçue. Il ne s'est mis à étudier la négociation qu'ensuite.
+#2678 | Colin Lernout | conseil | v87stFQMFNY 3:18 | Ne copiez pas la tactique de négociation qui a marché pour un ami
+Colin a réclamé 100 000 dollars d'actions de plus par un courriel à froid au directeur financier et juge aujourd'hui que c'était une mauvaise idée. Ça a passé parce qu'il avait prouvé sa valeur et que sa hiérarchie l'a soutenu. Une méthode qui a réussi une fois peut fâcher et créer un gros problème ailleurs.
+#2679 | Colin Lernout | conseil | v87stFQMFNY 3:52 | Demandez, mais de façon sûre
+Beaucoup de gens ne demandent jamais ce qu'ils estiment valoir, et sans demande la réponse est toujours non. Les gains se cumulent : des années plus tard, Colin a négocié 600 000 dollars de plus par an sur une offre à 2 millions. Il entraînait ses rapports directs à négocier avec lui avant chaque cycle de promotion.
+#2680 | Colin Lernout | methode | v87stFQMFNY 4:58 | Après l'offre, faites une due diligence avec le manager recruteur
+En embauchant des cadres, Colin a vu qu'ils ne négociaient pas d'emblée : ils demandaient à parler au manager, au skip manager, à un membre du conseil, et faisaient des vérifications en coulisses sur leurs futurs managers. Cela vérifie que le poste est le bon et crée un lien affectif. Le manager se met alors à défendre le candidat (titre, salaire, actions), parfois sans qu'on le demande.
+#2681 | Colin Lernout | conseil | v87stFQMFNY 5:32 | Misez sur les personnes derrière l'offre, pas seulement sur le recruteur
+Une équipe entière décide de l'offre. S'intéresser à ces gens permet de savoir jusqu'où pousser (s'ils ne sont pas enthousiastes, on le sent) et donne un filet de sécurité : si vous demandez beaucoup, le manager peut dire qu'il doit y avoir un malentendu au lieu de vous laisser tomber.
+#2682 | Colin Lernout | methode | v87stFQMFNY 9:20 | Appuyez votre demande sur des données de marché
+Colin a utilisé Levels.fyi dans son courriel au directeur financier sans le nommer : il a dit que ce poste serait payé tel montant à l'extérieur et qu'il devait donc recevoir telle part en actions.
+#2684 | Colin Lernout | chiffre | v87stFQMFNY 11:02 | Les offres annulées de 2022-2023 n'étaient pas dues à la négociation
+Les témoignages sur Blind d'offres retirées après négociation ont bondi lors des grands licenciements, mais la moitié du temps les postes avaient été supprimés : même des candidats ayant déjà signé perdaient leur offre.
+#2685 | Colin Lernout | conseil | v87stFQMFNY 11:35 | Il n'existe pas de chiffre magique à demander
+Le montant possible dépend de votre situation : adéquation au poste, réalisations passées, envie de l'entreprise d'acheter votre expertise et projets proches des leurs.
+#2688 | Colin Lernout | anecdote | v87stFQMFNY 13:44 | Le moment de l'embauche peut valoir des centaines de milliers de dollars
+Pendant environ six mois, Meta s'est montrée très dure et n'offrait aucun niveau directeur (L8). Colin a conseillé à des L7 d'attendre : six à neuf mois plus tard, certains ont reçu des offres L8 avec 50 à 100 % de plus. Les fins de trimestre difficiles et les consignes du comité de rémunération comptent, tout comme la criticité du poste.
+#2689 | Colin Lernout | critere | v87stFQMFNY 14:50 | Réussir les entretiens ne suffit pas pour obtenir une grosse offre
+Briller en entretien crée la justification interne qui aide à faire approuver l'offre par le comité. Mais on ne se battra pour vous que si vous êtes sympathique, qu'on pense pouvoir vous convaincre, que vous apportez quelque chose (une marque, une expérience déjà faite) et que vous inspirez confiance. La performance n'est qu'une petite partie.
+#2690 | Colin Lernout | conseil | v87stFQMFNY 17:37 | L'asymétrie d'information joue contre vous à tous les niveaux
+Les recruteurs négocient tous les jours, vous une fois tous les deux à quatre ans : vous ne serez pas expert. Même en montant au niveau VP, Colin n'avait presque aucune donnée et a dû interroger des recruteurs de cadres et des dirigeants de son réseau.
+#2691 | Colin Lernout | methode | v87stFQMFNY 17:37 | Avant un appel d'offre, préparez un plan et des répliques
+Allez à l'appel avec des points à dire, des réponses aux objections et une façon de raccrocher. Colin a failli perdre une offre à 2 millions en s'emportant : on lui annonçait un montant inférieur à 1 million à cause d'un malentendu. Il a ensuite écrit au manager, sous la forme « l'argent n'est pas tout, mais voici ce que j'abandonne », et a obtenu une nette hausse.
+#2692 | Colin Lernout | methode | v87stFQMFNY 18:43 | À l'appel d'offre, agissez comme votre propre assistant
+Soyez très amical, remerciez le recruteur, collectez l'information et faites préciser les chiffres, sans calculer ni réagir sur le moment. Si on vous demande ce que vous en pensez, répondez que vous devez en parler à votre patron, c'est-à-dire votre famille ou votre conjoint. Aucune décision de vie ne se prend pendant l'appel.
+#2693 | Colin Lernout | exemple | v87stFQMFNY 19:49 | Message au manager après un appel raté
+Après s'être emporté, Colin a écrit au manager : l'argent n'est pas tout, voici ce que j'abandonne, avec tel compromis je peux venir. Le manager a vu sa motivation et l'offre a nettement augmenté.
+#2695 | Colin Lernout | conseil | v87stFQMFNY 20:55 | Négocier fait rarement retirer une offre
+Colin dit n'avoir jamais vu une offre retirée parce qu'un candidat demandait à l'examiner avec sa famille. Même avec dix autres candidats, l'entreprise veut généralement le premier. Le plus probable est qu'on vous oppose une échéance serrée ou une « offre finale ».
+#2696 | Colin Lernout | conseil | v87stFQMFNY 21:28 | Une « offre finale » est rarement finale
+Colin estime que neuf fois sur dix l'offre dite finale bouge encore. Le recruteur ne ment pas forcément : il a une enveloppe approuvée mais n'a pas toutes les informations (actions non acquises que vous abandonnez, bonus partiel, autre offre, poste plus critique). Il ne décide que dans une petite fourchette ; le manager et le skip manager débloquent le haut.
+#2697 | Colin Lernout | exemple | v87stFQMFNY 22:01 | Formulation pour justifier une hausse sans ultimatum
+Exposez ce que vous perdez (actions non acquises, bonus ou complément annuel partiel, autre entreprise qui paie plus), dites que vous voulez venir ici et que vous signerez maintenant si l'écart se comble.
+#2698 | Colin Lernout | methode | v87stFQMFNY 22:34 | Envoyez un document d'alignement sur le poste
+Après l'offre, demandez un appel d'alignement et rédigez un document : priorités, périmètre, ressources, ce qui fera réussir ou échouer. Cela évite de signer à l'aveugle (des clients reviennent trois mois plus tard en disant que c'était la pire décision de leur vie). Terminez en demandant au manager de vous appuyer pendant que vous réglez la rémunération avec les RH.
+#2699 | Colin Lernout | methode | v87stFQMFNY 23:38 | Demandez la différence entre les niveaux pour obtenir un niveau supérieur
+Si vous vous sentez sous-classé, dites d'abord l'impact que vous voulez avoir, puis demandez la différence entre E6 et E7. Une fois les critères donnés, faites remarquer que le poste correspond au niveau supérieur et que vous signeriez à ce niveau. Cela réussit dans une minorité de cas, parfois avec un entretien de plus, parfois sans.
+#2701 | Colin Lernout | opinion | v87stFQMFNY 25:18 | « Offre finale » signifie « sauf exception difficile à obtenir »
+Steve propose de lire la phrase comme un script adressé à beaucoup de candidats ; Colin précise : finale à moins d'une exception que le recruteur juge peu probable, ou qu'un dirigeant déclare le poste critique.
+#2702 | Colin Lernout | chiffre | v87stFQMFNY 25:50 | Seuls 30 à 40 % environ négocient, souvent trop peu
+Sur des centaines d'embauches en comité, Colin estime qu'environ 30 à 40 % négociaient. Des candidats avec une offre concurrente demandaient une petite hausse loin de l'égaler alors que l'entreprise aurait suivi.
+#2703 | Colin Lernout | conseil | v87stFQMFNY 26:23 | Chaque entreprise a une philosophie de rémunération
+Certaines visent le 25e percentile, d'autres le 80e, d'autres montent au 80e seulement pour les meilleurs. Colin a vu des postes rester vacants 8 à 12 mois dans une entreprise au 25e percentile avant qu'elle change de politique. Il recommande l'article de Gergely Orosz (The Pragmatic Engineer) sur la distribution trimodale des salaires tech.
+#2712 | Colin Lernout | conseil | v87stFQMFNY 37:19 | Pas besoin d'offre concurrente pour négocier
+Environ quatre clients sur cinq n'en ont pas. Même Google, qui demande des preuves, ne les a reçues qu'une fois sur des dizaines de négociations ; il suffit de repousser la demande. Il faut en revanche des options : ne pas en avoir est la pire position, sauf si vous êtes le seul candidat possible.
+#2713 | Colin Lernout | conseil | v87stFQMFNY 38:25 | Générez des conversations même avec une seule offre attendue
+La pire position est de négocier sans aucune option. Il n'est pas nécessaire d'avoir des offres écrites : engagez des échanges avec d'autres entreprises, ce qui peut aller très vite, pour connaître vos possibilités.
+#2715 | Colin Lernout | exemple | v87stFQMFNY 39:28 | Formulation : échanger l'arrêt des autres démarches contre un montant
+Dites que vous êtes en processus, même au début, avec d'autres entreprises, ce que vous attendez d'elles ou abandonneriez, et que vous signerez et arrêterez tout si l'on vous offre tel montant. La valeur échangée est votre renoncement aux autres options. Certaines entreprises testent le bluff, mais cela obtient souvent de bonnes hausses.
+#2717 | Colin Lernout | conseil | v87stFQMFNY 42:13 | Donnez un chiffre précis, jamais une fourchette
+Une fourchette montre que vous ne savez pas, et neuf fois sur dix on ne regarde que le bas. Annoncez le montant voulu avec assurance. Ne citez pas cinq entreprises : choisissez les plus pertinentes ou les plus réelles.
+#2719 | Colin Lernout | methode | v87stFQMFNY 44:22 | Pour une contre-offre, annoncez le départ sans parler d'argent d'abord
+Décidez d'abord d'accepter l'autre offre sans encore signer, puis dites à votre manager que vous partez pour telle entreprise et ce qu'elle offre. S'il ne réagit pas, ajoutez que vous aimez l'équipe mais que l'écart de rémunération est grand. Sa réaction révèle combien il vous valorise ; une très bonne contre-offre arrive dans moins d'un quart des cas.
+#2720 | Colin Lernout | exemple | v87stFQMFNY 44:22 | Formulation directe pour provoquer une contre-offre
+Si vous êtes sûr de vous : « j'aimerais rester, nous parlons de promotion depuis trois cycles, mais je pars pour telle entreprise ». C'est ainsi que s'est déroulée la conversation du client E7.
+#2722 | Colin Lernout | exemple | v87stFQMFNY 47:38 | Quand un recruteur exige la preuve d'une offre, faites porter le dossier au comité
+Répondez que vous comprenez, exposez la situation et ce que vous abandonneriez, avec ou sans lettre, puis demandez qu'on transmette au comité ou à l'équipe, idéalement avec un courriel récapitulatif après l'appel. Les recruteurs résistent souvent par peur de paraître faibles devant le comité. Celui-ci trouve parfois des solutions (prime à la signature, seconde prime, actions avec approbation supplémentaire).
+#2723 | Steve Huynh | anecdote | v87stFQMFNY 50:22 | La fausse urgence d'un recruteur
+Une connaissance de Steve a signé dans la hâte, une hausse de 40 %, parce que le recruteur disait le poste critique et le démarrage urgent. Le premier jour, le manager a ri : rien ne pressait.
+#2724 | Colin Lernout | methode | v87stFQMFNY 51:57 | Face à une offre à échéance, demandez un délai puis passez par le manager
+Montrez que vous comprenez et dites qu'une décision de vie demande du temps avec la famille, puis demandez quelques jours. Si le recruteur refuse, raccrochez poliment et contactez le manager, même si le recruteur dit qu'il n'est pas impliqué. Un manager qui refuse vous signale qu'il vous mettra sous pression.
+#2726 | Colin Lernout | methode | v87stFQMFNY 54:43 | Répétez l'appel en mode difficile
+Avec ses clients, Colin simule l'appel avec script et réponses aux objections en jouant le recruteur le plus dur possible ; le vrai appel est souvent plus facile. Sans préparation, sortez vite de l'appel et reprenez vos esprits.
+#2727 | Colin Lernout | conseil | v87stFQMFNY 55:51 | Si on ne répond pas avant l'échéance, envisagez de signer
+Les échéances sont parfois réelles. Quand une entreprise ne répond plus à une demande de délai alors qu'un contrat a un compte à rebours, signez plutôt que de tout perdre, et accélérez votre décision.
+#2728 | Colin Lernout | anecdote | v87stFQMFNY 56:23 | Sans confirmation écrite, l'échéance n'est pas repoussée
+Un candidat (vraisemblablement chez LinkedIn) a demandé un délai par courriel, n'a reçu aucune réponse et n'a pas signé avant l'expiration ; l'offre a été perdue pour deux heures de retard, malgré le conseil de Colin de signer. Certaines échéances sont réelles.
+#2729 | Colin Lernout | opinion | v87stFQMFNY 57:59 | Signer puis renoncer est devenu courant
+Depuis les licenciements de 2020 à 2023 et les offres annulées avant la prise de poste (Amazon plusieurs fois), environ neuf candidats sur dix n'ont plus de scrupule à signer puis renoncer. Colin juge cela acceptable si l'entreprise force la décision pour imposer une offre basse, mais trouve raisonnable une échéance liée à un autre candidat réel. Il ne pousse personne : c'est un choix éthique personnel.
+#2731 | Colin Lernout | conseil | v87stFQMFNY 1:01:16 | Le télétravail se négocie surtout si vous êtes difficile à remplacer
+Obtenir moins de jours au bureau malgré une règle stricte demande un champion interne, d'autres très bonnes offres ou un profil unique ; un candidat IA a obtenu un jour par semaine après avoir entendu que c'était impossible. On peut aussi convenir officieusement avec le manager d'une présence qui diminue avec le temps, en acceptant le risque que la promesse ne tienne pas.
+#2732 | Colin Lernout | exemple | v87stFQMFNY 1:02:20 | Accord officieux pour passer progressivement à distance
+Le manager dit que la règle de présence (trois jours, ou des déplacements) sera appliquée un temps puis réduite à une fois par mois ou par trimestre. Il faut accepter le coût initial et, si la promesse n'est pas tenue, avoir d'autres options pour partir.
+#2733 | Colin Lernout | conseil | v87stFQMFNY 1:03:27 | Négociez le délai d'exercice des stock-options à l'entrée
+Dans environ trois quarts des startups, vous avez 90 jours après le départ pour payer vos options acquises, parfois des centaines de milliers de dollars, sans garantie de liquidité. Un CPO, après six ans, a dû avancer près d'un million. Négociez-le avant de signer, même sans être directeur.
+#2734 | Colin Lernout | methode | v87stFQMFNY 1:04:32 | Demandez le plan d'actionnariat et posez des questions
+Après accord sur les grands montants, demandez à lire le plan d'actions et demandez le délai d'exercice en cas de départ « imprévu » (sans dire que vous démissionnez). Vous pouvez aussi demander des indemnités de départ si le pari est gros, et au niveau directeur une clause de changement de contrôle qui accélère l'acquisition. Les seules questions ont parfois suffi à obtenir trois ans d'exercice et la clause.
+#2735 | Colin Lernout | conseil | v87stFQMFNY 1:04:32 | Au niveau directeur, demandez la clause de changement de contrôle
+Si l'entreprise est rachetée et que vous n'êtes pas gardé, elle accélère l'acquisition de toutes vos actions ; sans elle, vous pouvez perdre énormément. Un senior director d'une série C l'a obtenue avec trois ans d'exercice en posant seulement ses questions.
+#2736 | Colin Lernout | exemple | v87stFQMFNY 1:05:37 | Second courriel pour demander les clauses
+Après les réponses, écrivez : voici les conditions standard que j'attends vu ce que font les entreprises, je veux pouvoir miser sur l'avenir de la société, pouvez-vous me les accorder ?
+#2737 | Colin Lernout | anecdote | v87stFQMFNY 1:06:12 | Même des dirigeants ignorent ce qu'ils peuvent demander
+Colin estime que seuls 10 % environ des employés de startup connaissent la moitié de ces clauses. Dans une startup d'IA valorisée 10 milliards, il a passé deux semaines à les expliquer, et l'entreprise les a étendues à toute l'équipe de direction. Il est plus facile de négocier le contrat de mariage que le divorce.
+#2738 | Colin Lernout | conseil | v87stFQMFNY 1:07:17 | Négociez toujours, même pour un petit gain
+10 000 ou 20 000 dollars comptent, et la compétence se cumule : plus on monte, plus la marge grandit en pourcentage (peut-être 10 % en début de carrière, 30 à 40 % autour de 500 000 à 600 000 dollars). Elle sert aussi à défendre ses projets et ses coéquipiers.

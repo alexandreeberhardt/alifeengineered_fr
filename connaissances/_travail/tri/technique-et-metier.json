@@ -1,0 +1,256 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Choisir le bon problème et partir du client",
+   "fiches": [
+    373,
+    375,
+    2046,
+    {
+     "ids": [
+      1870,
+      2545
+     ],
+     "titre": "Un bon product manager apporte le problème et le contexte, pas la solution",
+     "detail": "Un bon product manager connaît le problème, reste souple sur la solution, donne assez de contexte et explique le pourquoi, au lieu d'apporter aux développeurs des solutions précisant comment écrire le logiciel. Les exigences peuvent s'exprimer sous la forme « le système fait X pour que le client puisse Y ». Le product manager définit avec l'équipe technique ce qu'on construit, et ce contexte aide beaucoup sur un logiciel complexe. Le logiciel a des contraintes subtiles : sans comprendre le problème, les développeurs passent pour peu coopératifs et ne peuvent rien proposer. Côté développeur, clarifier ce que veut le PM et ne pas prendre sa solution pour argent comptant."
+    },
+    2223,
+    2149,
+    1410,
+    2396,
+    2398,
+    1384,
+    282,
+    284,
+    1496,
+    2397,
+    1757
+   ]
+  },
+  {
+   "titre": "Dimensionner et architecturer : simplicité, extensibilité, organisation",
+   "fiches": [
+    2049,
+    2514,
+    2502,
+    2657,
+    2500,
+    2501,
+    1785,
+    1662,
+    2048,
+    419,
+    398,
+    2651,
+    2652,
+    1726
+   ]
+  },
+  {
+   "titre": "Mener un projet : ambiguïté, périmètre, délais, marge",
+   "fiches": [
+    999,
+    {
+     "ids": [
+      1072,
+      1872,
+      2546
+     ],
+     "titre": "Projet en retard : les trois leviers sont le périmètre, les moyens et la date",
+     "detail": "Face à une échéance en danger il n'y a que trois leviers : couper le périmètre, ajouter des personnes et des ressources, ou déplacer la date. C'est de la gestion de projet de base attendue d'un senior. Les ressources ajoutées ont un temps de montée en compétence ; si elles n'arrivent pas à temps et que la date est fixe, il ne reste que le périmètre : demander ce qui est vraiment indispensable et ce qui peut suivre juste après en « fast follow ». Un bon chef de projet est proactif, annonce franchement quels leviers il actionne et jusqu'où, et se sert du calendrier pour déterminer la date de lancement. Un mauvais n'en bouge aucun et utilise une date agressive pour faire travailler les gens, ce qui épuise et fait fuir."
+    },
+    160,
+    {
+     "ids": [
+      1159,
+      1160
+     ],
+     "titre": "Prévoir de la marge (slack) et planifier à rebours d'une date fixe",
+     "detail": "Sans marge, chaque échec devient une crise : on coupe des fonctions ou la QA, ou on prend les soirs et week-ends. Pour une date fixe (les JO), planification à rebours : partir de la date, lister ce qu'il faut faire sur 6 à 12 mois et réserver 2 mois de durcissement à la fin. Cette réserve absorbe les nouvelles idées produit et les retards d'autres équipes ; il faut aussi savoir dire non. Ce n'est pas gonfler les estimations : trop de marge est du gaspillage."
+    },
+    1163,
+    2453,
+    2389,
+    2390,
+    545,
+    1861,
+    1856,
+    1164,
+    1000,
+    1076
+   ]
+  },
+  {
+   "titre": "Conception, revues et responsabilités d'ingénieur",
+   "fiches": [
+    1606,
+    421,
+    1129,
+    370,
+    2052,
+    1131,
+    1143,
+    851,
+    1737
+   ]
+  },
+  {
+   "titre": "Fondamentaux, qualité du code et performance",
+   "fiches": [
+    {
+     "ids": [
+      505,
+      1295
+     ],
+     "titre": "Comprendre au moins un niveau sous celui où l'on travaille",
+     "detail": "L'intuition sur le comportement d'un système vient d'une compréhension située au moins un niveau sous celui où l'on travaille. En Python, cela veut dire connaître le comportement de l'interpréteur, les structures de données natives, la consommation mémoire d'un dict face à une liste. Cette intuition sert surtout là où l'effet d'un choix (réécrire en Go ou Rust) est impossible à mesurer strictement."
+    },
+    1820,
+    1825,
+    1827,
+    1826,
+    1824,
+    1943,
+    1942,
+    2414,
+    2417,
+    2611,
+    1846,
+    905,
+    2395,
+    1839,
+    1924,
+    2608
+   ]
+  },
+  {
+   "titre": "Déboguer et diagnostiquer",
+   "fiches": [
+    145,
+    909,
+    910,
+    365,
+    137
+   ]
+  },
+  {
+   "titre": "Qualité produit et zéro bug",
+   "fiches": [
+    1786,
+    1787,
+    1788,
+    1790,
+    1789
+   ]
+  },
+  {
+   "titre": "Dette technique, migrations, réécritures et déploiement continu",
+   "fiches": [
+    1934,
+    1931,
+    1941,
+    815,
+    1937,
+    1933,
+    818,
+    1936
+   ]
+  },
+  {
+   "titre": "Fiabilité, exploitation et incidents",
+   "fiches": [
+    771,
+    {
+     "ids": [
+      198,
+      200,
+      1974
+     ],
+     "titre": "Les systèmes distribués restent difficiles : les pannes de GitHub viennent d'une charge multipliée",
+     "detail": "La disponibilité et les systèmes distribués ne sont pas résolus comme le code : quantités de données à transférer, réseau, machines qui doivent se comporter de la même façon. C'est pourquoi les rares ingénieurs en systèmes distribués sont très bien payés. Les volumes de dépôts, commits et pushes ont explosé : chez Amazon, un commit par jour plaçait Arjay dans le top 5 % de son organisation, il en fait aujourd'hui 30 à 40 par jour. GitHub n'a pas été conçu pour ça, et il ne croit pas que ses développeurs livrent du slop. Face à un changement d'un ordre de grandeur, les équipes travaillent à multiplier par 10 leur capacité avec des ressources de calcul parfois limitées. L'invité pense que GitHub survivra, mais que des concurrents émergeront."
+    },
+    2442,
+    770,
+    1946,
+    1944,
+    1945,
+    1949,
+    1948,
+    1373,
+    2580,
+    2586,
+    1739,
+    2584,
+    {
+     "ids": [
+      1465,
+      1466,
+      2050
+     ],
+     "titre": "Test de charge sacrifié avant le Black Friday 2011 : 8 heures de panne, puis un outil utilisé partout",
+     "detail": "Jeune testeur chez Amazon, Carlos a priorisé sa liste et le test de charge d'un composant est tombé juste sous la ligne, le risque étant jugé faible car les composants passaient à l'échelle. Ils ont ajouté des milliers d'hôtes, ce qui a déplacé le problème sur une base Oracle sous-dimensionnée qui stockait des métadonnées : elle est tombée, puis toute la flotte avec elle, environ 8 heures de panne. Leçon : ajouter des machines peut déplacer le goulot d'étranglement, il faut vérifier les dépendances en aval avant de scaler horizontalement. Son directeur a demandé comment empêcher que cela se reproduise ; il a bâti TPS Generator, un outil générique de test de charge utilisé par presque tous les pipelines d'Amazon et AWS. Il est aujourd'hui senior principal."
+    },
+    1741,
+    1743,
+    1744,
+    1940,
+    1962,
+    300
+   ]
+  },
+  {
+   "titre": "Coder avec l'IA : comprendre, vérifier, rester responsable",
+   "fiches": [
+    361,
+    891,
+    {
+     "ids": [
+      508,
+      1298
+     ],
+     "titre": "Garder un modèle mental du projet avec ses « boutons » de contrôle",
+     "detail": "Le mauvais cas : l'IA a généré 100 000 lignes et vous ignorez les sous-systèmes, le schéma de base ou l'existence de microservices et de services. Le bon cas : vous savez dire de quels composants (par exemple trois) vient la latence, comment agir dessus, où placer un changement et dans quel module factoriser pour différencier deux styles. Se demander quels boutons et curseurs on a dans son modèle mental ; comme responsable, quels leviers on a pour améliorer, contrôler et adapter le système. Cela rejoint le test du tableau blanc de Mitchell Hashimoto, cité par Steve."
+    },
+    509,
+    507,
+    1797,
+    687,
+    688,
+    2438,
+    2582,
+    2607,
+    1655,
+    908,
+    904,
+    2554,
+    2287,
+    1370,
+    1374,
+    542
+   ]
+  },
+  {
+   "titre": "Travailler avec les agents et les LLM : architecture, outils, organisation",
+   "fiches": [
+    892,
+    551,
+    554,
+    552,
+    804,
+    808,
+    907,
+    467,
+    2783
+   ]
+  },
+  {
+   "titre": "L'open source face aux contributions générées par IA",
+   "fiches": [
+    2487,
+    2488,
+    2490,
+    2489
+   ]
+  }
+ ]
+}

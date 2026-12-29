@@ -1,0 +1,204 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Donner la réponse d'abord et doser le contexte",
+   "fiches": [
+    {
+     "ids": [
+      2115,
+      2116,
+      1578,
+      1316
+     ],
+     "titre": "Conclusion en premier (BLUF, bottom line up front), contexte à la demande",
+     "detail": "Une carrière bloquée vient souvent de la façon de communiquer, pas de la technique : on construit vers sa conclusion au lieu de commencer par elle, et on donne tout ce qu'on sait quand deux phrases suffisaient (Steve, près de 20 ans chez Amazon puis principal engineer, dit avoir coaché des milliers d'ingénieurs là-dessus). S'il ne faut retenir qu'une technique : dire son point d'abord. Imaginer une pyramide avec le point en haut et le reste en soutien ; se demander quel est son point avant d'expliquer. Commencer par la réponse et non par l'historique du projet, surtout avec des gens haut placés, pour qu'ils sachent pourquoi c'est important. Vérifier qu'on a compris la question, sinon demander une précision. À Amazon, on dit que la réponse est oui, non, un chiffre ou « je ne sais pas, je vais trouver ». Donner la réponse la plus courte et exacte, puis s'arrêter : la relance indique quel contexte intéresse, et on ne descend dans le détail qu'ensuite (« contexte juste à temps »). Signal qu'on est parti du bas : après 3 minutes, on dit « en gros, ce que je veux dire, c'est… ». S'entraîner sans enjeu : mettre la demande ou la conclusion en première phrase du prochain e-mail ; se filmer une minute et se regarder jusqu'à ce que la gêne passe. Avoir les idées claires, donc connaître son sujet, avant d'ouvrir la bouche."
+    },
+    2118,
+    2120,
+    2121,
+    135,
+    1579,
+    2117,
+    1576,
+    2123
+   ]
+  },
+  {
+   "titre": "Adapter au public et vulgariser",
+   "fiches": [
+    2467,
+    1385,
+    1092,
+    1069,
+    130,
+    920,
+    2665,
+    2177,
+    1162,
+    2466,
+    2119,
+    2122,
+    2357,
+    2356
+   ]
+  },
+  {
+   "titre": "Écouter et poser de bonnes questions",
+   "fiches": [
+    1575,
+    {
+     "ids": [
+      1573,
+      1142
+     ],
+     "titre": "Poser des questions qui contiennent son expertise plutôt que faire la leçon",
+     "detail": "Partir de la conclusion qu'on veut annoncer, chercher le fait unique qui y a mené, puis poser la question sur ce fait. Au lieu de « on ne tiendra jamais la date », demander « Quand commence la revue de sécurité ? » (elle prend au moins 6 semaines) et laisser la salle conclure. De même, sur la montée en charge de la gestion des droits, poser la question au lieu d'annoncer « ça va casser » montre une compréhension profonde sans chercher à impressionner : une question porte en elle une prémisse. La leçon magistrale fait paraître junior, et dans une grande entreprise d'autres en savent souvent autant."
+    },
+    1574,
+    1183,
+    2759,
+    2760,
+    1572,
+    239
+   ]
+  },
+  {
+   "titre": "Préparer une réunion",
+   "fiches": [
+    1138,
+    {
+     "ids": [
+      1581,
+      1140
+     ],
+     "titre": "Lister à l'avance les questions qui vont tomber et préparer les réponses",
+     "detail": "Avant une grosse réunion, prendre 30 minutes pour énumérer les questions probables : quelles questions serait-il étrange que personne ne pose, qu'est-ce qui compte pour ce groupe, quelles objections viendront. Il n'y en a qu'un nombre limité : écrire pour chacune une bonne réponse en une phrase, soignée, avec quelques métriques, qu'on donne immédiatement. Si personne ne pose l'une d'elles, la poser soi-même, ce qui montre qu'on explore et anticipe. Peu de gens le font : on paraît donc la personne la plus senior de la salle, et on est libre d'écouter."
+    },
+    3,
+    1580
+   ]
+  },
+  {
+   "titre": "Prendre la parole en réunion",
+   "fiches": [
+    1137,
+    1571,
+    1190,
+    1115,
+    1577,
+    1186,
+    2620,
+    {
+     "ids": [
+      2452,
+      2454
+     ],
+     "titre": "Ne pas répondre par un « je ne sais pas » nu quand on attend que vous meniez",
+     "detail": "Le travail intéressant est ambigu : renvoyer le problème au manager, lui-même attendu par ses parties prenantes, vous coûte les prochains sujets. En situation sans enjeu, dire librement qu'on ne sait pas pour apprendre. Quand on compte sur vous, ajouter la suite : où vous bloquez, ce que vous avez essayé, les pistes entre lesquelles vous hésitez. Pris de court en réunion, utiliser la formule « Je ne connais pas la réponse à cette question précise, mais voici ce que je sais », suivie d'une fin solide qui remet le groupe sur les rails. Si vous avez du temps, arriver chez le manager avec « voici où je bloque et ce que je fais ensuite » pour qu'il n'ait qu'à dire oui ou non."
+    },
+    2537,
+    1139
+   ]
+  },
+  {
+   "titre": "Confiance à l'oral et entraînement",
+   "fiches": [
+    4,
+    2,
+    6,
+    5,
+    921,
+    1191,
+    604,
+    1,
+    2347
+   ]
+  },
+  {
+   "titre": "Signaler problèmes, avancement et mauvaises nouvelles",
+   "fiches": [
+    1095,
+    1590,
+    1097,
+    1990,
+    159,
+    2459,
+    1886,
+    1887,
+    1591,
+    1549
+   ]
+  },
+  {
+   "titre": "Convaincre et vendre une idée",
+   "fiches": [
+    490,
+    1472,
+    617,
+    1536,
+    491,
+    1985
+   ]
+  },
+  {
+   "titre": "Désaccords, limites et charge de travail",
+   "fiches": [
+    1356,
+    2456,
+    2457,
+    1522,
+    1526,
+    {
+     "ids": [
+      645,
+      646
+     ],
+     "titre": "Rendre visible le coût réel et sa charge avant de supposer la malveillance",
+     "detail": "Un manager, hors des détails, imagine toujours la tâche plus simple (« tu peux pas juste ajouter une colonne ? ») et croit demander 10 minutes pour 10 heures, même avec l'IA ; les product managers aussi. Se méfier du mot « juste » : ignorance n'est pas malveillance. Expliquer la difficulté, lister par exemple ses huit responsabilités et ce qui a explosé, demander de prioriser, ou préciser « c'est la sixième demande cette semaine ». Le manager ignore souvent vos contraintes, et une bonne partie du travail produit ne sert à rien (rapports que plus personne ne lit, projets zombies). Ceux qui répondent « tant pis » malgré l'information sont à fuir."
+    },
+    653,
+    641
+   ]
+  },
+  {
+   "titre": "Écrire : documents, plans et propositions",
+   "fiches": [
+    1996,
+    {
+     "ids": [
+      1570,
+      748
+     ],
+     "titre": "Transformer la chaîne de questions-réponses en document pour embarquer les autres",
+     "detail": "Chaque réponse amène des questions plus précises. La chaîne qui mène à la voie à suivre garde la trace du cheminement et fournit la matière d'un document ou d'une présentation qui met les autres à niveau sur ce qu'on a découvert ; elle permet aussi d'amener les autres jusqu'à vos découvertes par la méthode socratique."
+    },
+    1145,
+    1871,
+    286,
+    2465,
+    716,
+    2614,
+    2242
+   ]
+  },
+  {
+   "titre": "Relations avec les collègues et ton",
+   "fiches": [
+    {
+     "ids": [
+      842,
+      2087
+     ],
+     "titre": "Les compétences sociales s'apprennent comme la programmation, en commençant petit",
+     "detail": "Saluer et sourire aux collègues ou à quelqu'un qu'on connaît paraît négligeable à un esprit logique, mais la familiarité ouvre beaucoup de portes et permet de se rapprocher d'eux. Une fois ces gestes pratiqués, on apprend beaucoup d'autres choses."
+    },
+    1181,
+    2407,
+    2297,
+    1891,
+    1457,
+    2569
+   ]
+  }
+ ]
+}

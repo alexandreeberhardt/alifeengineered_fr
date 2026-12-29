@@ -1,0 +1,572 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Pourquoi le comportemental décide du niveau et de l'offre",
+   "fiches": [
+    14,
+    {
+     "ids": [
+      1265,
+      1397
+     ],
+     "titre": "La technique n'est que la mise de départ, le comportemental décide",
+     "detail": "Il faut réussir le code et le system design, mais cela ne suffit pas : se concentrer sur le seul technique peut mener à un niveau inférieur (down level) ou à aucune offre, même avec des réponses parfaites. Les histoires doivent montrer haute performance, séniorité et expérience pertinente, sans signal d'alerte comme paraître difficile à vivre. Exemple : avec trois entretiens techniques (un raté, un très bon, un moyen), un bon comportemental peut sauver l'offre ; négliger cette partie peut coûter l'offre ou un déclassement de niveau."
+    },
+    {
+     "ids": [
+      1266,
+      1398
+     ],
+     "titre": "Un bon comportemental peut sauver une technique tiède : le cas de Steve",
+     "detail": "Avec trois entretiens techniques (un raté, un très bon, un moyen), la discussion se porte sur le comportemental. Pour ses entretiens de SDE, Steve a été seulement correct en technique, sans briller, mais ses réponses aux questions douces montraient qu'il apprenait vite, travaillait avec soin et rigueur, était bon collègue, ambitieux et avait faim ; il a obtenu trois offres. Limite : cela ne suffit pas sans un technique convenable, mais préparer de bonnes réponses demande peu d'effort."
+    },
+    2003,
+    731,
+    1052,
+    42,
+    2000,
+    2012,
+    2639,
+    2308,
+    1533,
+    733,
+    1156,
+    766,
+    {
+     "ids": [
+      1841,
+      1842
+     ],
+     "titre": "Amazon mise sur le comportemental : « parlez-moi d'une échéance difficile »",
+     "detail": "Pour juger si le candidat réussira dans le poste, Amazon pose des questions comme « racontez une échéance difficile » ou « parlez-moi d'une fois où vous avez eu une échéance difficile » : on vérifie que le candidat a une histoire et comment il agirait, parce que les échéances sont constantes dans le logiciel et que l'équipe en aura. L'entreprise s'appuie fortement sur les performances passées comme indicateur des performances futures, et d'autres entreprises commencent à l'imiter."
+    },
+    1379,
+    2153,
+    113
+   ]
+  },
+  {
+   "titre": "Ce que l'intervieweur évalue vraiment et l'état d'esprit à adopter",
+   "fiches": [
+    {
+     "ids": [
+      930,
+      2214
+     ],
+     "titre": "La vraie question : ai-je envie de travailler avec cette personne ?",
+     "detail": "La question réelle de l'entretien est : ai-je envie de travailler avec cette personne dans mon équipe ? Les questions « parlez-moi d'une fois où » supposent que le comportement passé prédit le futur ; à « un collègue difficile », la vraie question est « êtes-vous le collègue difficile ? ». Exemple : un génie qui résout des LeetCode difficiles mais est condescendant, critique ses anciens collègues et sent mauvais réussirait un examen technique, pas l'entretien."
+    },
+    735,
+    931,
+    132,
+    118,
+    119,
+    40,
+    383,
+    {
+     "ids": [
+      736,
+      2218
+     ],
+     "titre": "Un entretien ressemble à un premier rendez-vous, pas à un examen",
+     "detail": "Il faut réussir la technique, mais aussi vérifier la compatibilité dans les deux sens : les deux côtés se jaugent, on optimise l'adéquation. Penser conversation plutôt que test réduit l'anxiété, surtout dans les tours à échanges. La meilleure chose à offrir est une vue sur sa façon de penser face à un problème difficile."
+    },
+    932,
+    933,
+    {
+     "ids": [
+      934,
+      1530
+     ],
+     "titre": "Montrer son enthousiasme : on veut travailler avec des passionnés",
+     "detail": "Les histoires emballent l'expérience ; les dire avec enthousiasme et sourire au moins de temps en temps (dans un pays où c'est bien perçu). L'enthousiasme professionnel est contagieux et on veut travailler avec des gens impressionnants et enthousiastes. Muhan disait aimer la sécurité comme un puzzle et la pratiquer sur son temps libre : cet enthousiasme doit se sentir. Ce n'est pas feindre, c'est faire remonter ce qui existe déjà. À l'inverse, des réponses d'un mot et un air nerveux font penser à quelqu'un qui plombe l'ambiance, même techniquement bon."
+    },
+    381,
+    391,
+    2686,
+    2671,
+    382
+   ]
+  },
+  {
+   "titre": "Décoder les questions et constituer son répertoire d'histoires",
+   "fiches": [
+    114,
+    {
+     "ids": [
+      115,
+      738
+     ],
+     "titre": "Se demander pourquoi chaque question est posée",
+     "detail": "Prendre une liste de questions d'entretien et, pour chacune, se demander pourquoi l'intervieweur la pose (rétroconcevoir son intention). Le sens caché compte plus que la formulation de surface, qui n'est qu'un moyen d'atteindre ce qui est réellement évalué. Comprendre ce qu'il cherche permet de répondre autrement que par le réflexe « bonne réponse »."
+    },
+    2164,
+    {
+     "ids": [
+      47,
+      487
+     ],
+     "titre": "Préparer 6 à 8 histoires qui prouvent le niveau visé",
+     "detail": "Puiser dans son expérience six à huit très bonnes histoires, engageantes pour l'intervieweur, qui démontrent qu'on a l'expérience attendue et qu'on opère au niveau du poste. Si on ne montre pas qu'on a opéré au niveau senior, c'est comme rater tous les exercices de code : refus. Ne pas trop compliquer : une bonne histoire a une forme."
+    },
+    266,
+    46,
+    2005,
+    2004,
+    2335,
+    1080,
+    1044,
+    2154,
+    2233,
+    147,
+    1075,
+    2198,
+    2221,
+    1045,
+    1079
+   ]
+  },
+  {
+   "titre": "Prouver son niveau : portée, impact, difficulté et choix de l'histoire",
+   "fiches": [
+    {
+     "ids": [
+      2166,
+      2199
+     ],
+     "titre": "Noter chaque histoire sur quatre dimensions : portée, impact, contribution, difficulté",
+     "detail": "Portée : personnelle, équipe, inter-équipes ou organisation. Impact : les attentes montent à chaque niveau. Contribution : exactement ce que vous avez fait. Difficulté : code, technologie ou autres. On note le niveau de chaque dimension ; la moyenne ou médiane donne le niveau que l'intervieweur attribue à l'histoire. Si au moins une ou deux atteignent le niveau visé, l'histoire est acceptable ; à trois ou quatre, elle est excellente."
+    },
+    2187,
+    {
+     "ids": [
+      69,
+      1053,
+      2663
+     ],
+     "titre": "Le désaccord choisi et les personnes impliquées révèlent votre niveau",
+     "detail": "Le niveau des personnes en désaccord et les enjeux comptent. Un désaccord avec un principal montre qu'on sait tenir tête à un principal (cela impressionne) ; un désaccord avec un vice-président, comme celui que Steve cite avec un VP hors de sa ligne, évoque le niveau principal ; un ingénieur intermédiaire qui n'aime pas un détail de votre design situe l'histoire au niveau intermédiaire. Un conflit sur les tabulations contre les espaces ne prouve rien. Choisissez le conflit au niveau le plus haut de votre expérience, avec une personne et sur un sujet qui montrent le niveau visé (avec un senior engineer, ou opposer le terrain à un principal « en fauteuil » qui ne voit pas les détails)."
+    },
+    2007,
+    2011,
+    2222,
+    1066,
+    {
+     "ids": [
+      2649,
+      2769
+     ],
+     "titre": "L'intervieweur compare la taille de vos problèmes à la sienne",
+     "detail": "Il fait de la reconnaissance de motifs : vos problèmes sont-ils de niveau junior, intermédiaire ou senior, et correspondent-ils à ceux de l'équipe ou du poste à pourvoir ? La taille de la solution suit celle du problème, qu'il faut donc décrire clairement. Même sans la solution, décrire ses problèmes situe son niveau ; il veut entendre qu'on a traité des problèmes aussi grands ou plus grands."
+    },
+    1505,
+    2181,
+    2196,
+    2654,
+    2165,
+    {
+     "ids": [
+      2185,
+      2186
+     ],
+     "titre": "Le projet dont on est le plus fier révèle son plafond",
+     "detail": "Est-ce vraiment votre meilleur travail ? Si c'est le projet dont un candidat au niveau senior est le plus fier, l'intervieweur peut y voir son plafond ; Steve pose la question pour faire chercher une autre histoire ou un meilleur cadrage. Un projet de 2 mois ne représente qu'environ 1/36 d'une carrière de 6 ans : on attend plus d'ampleur ou de durée pour « le projet dont vous êtes le plus fier ». Il faut une histoire très forte en portée, contribution, difficulté ou impact."
+    },
+    1051,
+    2180,
+    189,
+    43,
+    1509,
+    1912
+   ]
+  },
+  {
+   "titre": "Structurer l'histoire : répondre d'abord, puis dérouler en couches",
+   "fiches": [
+    {
+     "ids": [
+      120,
+      2158
+     ],
+     "titre": "Raconter en pyramide à trois couches : titre, cœur de deux minutes, profondeur en réserve",
+     "detail": "High signal storytelling. En haut, un titre qui donne toute l'histoire en environ 15 secondes, avec le résultat en une ou deux phrases (exemple : questionnaire extensible livré vite, plus d'erreurs, clients satisfaits). Au milieu, le « behavioral core » de deux minutes sur ce que vous avez réellement fait, avec un peu de contexte, le découpage du problème et les obstacles. À la base, une profondeur préparée (technologies, cas d'erreur, business) qu'on ne sort que si l'intervieweur la demande. Le principe est de partir des notes idéales de l'intervieweur et de raconter l'histoire pour qu'elle aille droit dans ces notes. C'est le cadre du chapitre 3 du livre de Steve sur l'entretien comportemental technique."
+    },
+    2059,
+    2060,
+    {
+     "ids": [
+      1050,
+      2163
+     ],
+     "titre": "Donner à l'intervieweur la phrase qu'il notera",
+     "detail": "Rédiger à l'envers les notes de l'intervieweur : imaginer qu'on est celui qui prend des notes et résumer son histoire comme il l'écrirait, lui donner la phrase que vous voulez qu'il écrive, puis s'arrêter et le laisser orienter la suite. Exemple : « Le candidat travaillait sur un questionnaire long et rigide, sans gestion d'erreurs, et des réponses étaient perdues ; il a construit une solution flexible qui a éliminé les réponses vides et garanti la disponibilité. »"
+    },
+    1048,
+    1049,
+    122,
+    123,
+    134,
+    {
+     "ids": [
+      140,
+      142,
+      1259
+     ],
+     "titre": "Donner toute l'histoire, résultat compris, dans les 30 premières secondes",
+     "detail": "Résumer d'abord l'histoire complète (début, milieu, fin) dans les 30 premières secondes, puis remplir les blancs. Donner d'emblée le problème, la difficulté (exemple : environ dix couches à traverser) et le résultat (l'Irlande lancée à temps, un article de recherche publié auquel on a contribué) : l'intervieweur peut juger que, si c'est vrai, vous êtes clairement senior, et le reste ne fait que le démontrer. Cela permet aussi de vous rediriger : si vous avez reconnu le mauvais type de question et servez la mauvaise histoire, il ne peut vous arrêter que s'il sait dès le départ où vous allez ; sinon il découvre à la fin qu'il manque de données."
+    },
+    143,
+    {
+     "ids": [
+      124,
+      1058
+     ],
+     "titre": "Donner le contexte juste à temps, après la réponse",
+     "detail": "Répondre le plus vite possible (à une question sur un conflit, entrer directement par le désaccord), puis dire qu'il faut un peu de contexte pour comprendre et n'ajouter que le contexte nécessaire, au moment où il sert. Après les actions, faire un point de contrôle du type « est-ce que la compréhension des requêtes de recherche vous parle ? ». Cela évite un long préambule tout en gardant l'intervieweur avec vous."
+    },
+    2155,
+    2156,
+    2310,
+    2157,
+    2006,
+    388,
+    2160,
+    2159,
+    {
+     "ids": [
+      2162,
+      2194
+     ],
+     "titre": "Laisser dépasser un détail pour provoquer la relance",
+     "detail": "Dans la version de 2 minutes, on mentionne une piste intéressante sans la développer, pour que l'intervieweur demande à l'approfondir (exemple : évoquer brièvement les problèmes d'environnement de staging et d'accès). La pyramide inversée, où l'on donne toute la largeur et la profondeur d'emblée, fait divaguer et charge l'intervieweur, qui doit filtrer en temps réel. La même histoire (les tests end-to-end) sert aussi pour la prise d'initiative (bias for action), car personne ne l'avait demandée."
+    },
+    {
+     "ids": [
+      495,
+      2161
+     ],
+     "titre": "Un intervieweur qui passe vite à autre chose a souvent eu ce qu'il voulait",
+     "detail": "Si l'on vous dit « très bien » et qu'on passe à autre chose sans aller au bout de l'histoire, n'en concluez pas que la réponse était mauvaise. Steve, qui a formé beaucoup d'intervieweurs, leur conseillait de ne pas relancer une fois le signal ou la donnée obtenu : inutile de pousser l'histoire jusqu'au bout."
+    }
+   ]
+  },
+  {
+   "titre": "Contexte, enjeux et détails : rendre l'histoire claire et prenante",
+   "fiches": [
+    138,
+    125,
+    129,
+    2309,
+    2322,
+    2311,
+    2644,
+    {
+     "ids": [
+      750,
+      2645
+     ],
+     "titre": "Poser un problème résolu sans donner la solution dans l'introduction",
+     "detail": "Dès l'introduction, dire qu'on a résolu un problème difficile sans expliquer comment : un intervieweur développeur essaie spontanément de le résoudre et, s'il ne voit pas la solution immédiatement, juge le candidat habile. Donner tout de suite la solution (par exemple un moteur de règles avec des conditions) enlève la magie, car les solutions sont souvent banales. « Nous » est acceptable pour une grosse initiative, à condition d'identifier le sous-problème traité personnellement."
+    },
+    2646,
+    2648,
+    139,
+    141,
+    2312,
+    2313,
+    1073,
+    2193,
+    1507,
+    2174,
+    2175,
+    144,
+    2179,
+    1078,
+    2647,
+    2314,
+    131,
+    2655,
+    2008,
+    2009,
+    127
+   ]
+  },
+  {
+   "titre": "Contribution personnelle, impact mesurable et honnêteté",
+   "fiches": [
+    {
+     "ids": [
+      149,
+      2167,
+      2642
+     ],
+     "titre": "Dire « je » et non « nous », et rendre sa part identifiable",
+     "detail": "L'intervieweur veut savoir précisément ce que vous avez fait ; l'employeur n'embauche pas l'équipe. Trop de « nous avons fait » brouille ce que le candidat a réalisé lui-même et oblige à demander sa contribution. Il faut être net sur sa contribution et ses résultats, et signaler explicitement les parties faites à plusieurs (Steve a félicité Drew sur ce point). « Nous » reste acceptable pour une très grosse initiative, à condition d'identifier le sous-problème qu'on a porté."
+    },
+    2183,
+    2184,
+    2316,
+    2168,
+    2169,
+    2171,
+    386,
+    {
+     "ids": [
+      385,
+      2170
+     ],
+     "titre": "Gonfler son rôle se voit : le candidat d'Azure",
+     "detail": "Relance typique après la mention d'un gros projet : « quelle a été ta contribution précise ? ». Un candidat venu de Microsoft disait avoir travaillé sur le lancement d'Azure, voire être seul responsable de Microsoft Azure, alors qu'il ne visait pas un poste élevé et n'avait travaillé que sur une partie ; la revendication était ridicule. L'intervieweur ne peut pas vérifier les détails, d'où la tentation de gonfler son rôle. Il ne faut pas s'attribuer toute la gloire, mais pas non plus se perdre dans le détail de sa part (les deux versions de l'anecdote diffèrent légèrement sur ce que le candidat revendiquait : avoir porté tout le lancement ou être seul responsable d'Azure)."
+    },
+    2215,
+    {
+     "ids": [
+      2173,
+      2197
+     ],
+     "titre": "Prouver l'impact : chiffres d'abord, qualitatif ensuite, parole en dernier recours",
+     "detail": "Un impact est un changement mesurable. D'abord des chiffres (incidents évités) ; à défaut, un effet qualitatif (le PM n'a plus à tester, des coachs furieux à l'autre bout), qui compte et qu'il faut utiliser si c'est ce qu'on a ; en dernier recours, l'affirmation que c'est mieux. Un arbitrage entre livrer vite et toutes les fonctionnalités voulues par le produit n'est pas un impact."
+    },
+    2172,
+    2191,
+    2192,
+    2189,
+    2658,
+    1074,
+    {
+     "ids": [
+      387,
+      2015
+     ],
+     "titre": "Ne jamais décrire un succès parfait",
+     "detail": "La fin doit être positive dans l'ensemble mais imparfaite : cela montre du recul, ajoute du réalisme et de la crédibilité ; une fin trop propre fait douter de l'authenticité. Pour « quel est ton plus grand accomplissement », garde un impact grand mais pas démesuré et ajoute une imperfection ; gonfler tous les chiffres et tout peindre en rose nuit. Analogie : chez Amazon, des équipes se vantaient d'atteindre 100 % de leurs objectifs annuels, et Steve se souvient de Jeff Bezos faisant remarquer que cela signifiait des objectifs trop peu ambitieux, l'idéal étant 70 à 80 %."
+    },
+    2332,
+    2013,
+    2014,
+    1154
+   ]
+  },
+  {
+   "titre": "Raconter un conflit, un désaccord ou un dilemme",
+   "fiches": [
+    116,
+    1047,
+    2659,
+    2747,
+    2329,
+    {
+     "ids": [
+      182,
+      183,
+      1054,
+      2661
+     ],
+     "titre": "La question du conflit vérifie qu'on avance malgré un désaccord entre positions défendables",
+     "detail": "Une entreprise qui réunit des gens intelligents ou capables aura des conflits ; exemple : la réunion hebdomadaire de principals et senior principals de Steve chez Amazon, où personne n'était d'accord sur rien. On veut savoir si vous faites avancer les choses malgré tout, au lieu de mourir sur chaque colline, et écarter le têtu qui ne change jamais d'avis et transforme tout en bataille : parfois il faut insister, parfois céder. Une histoire où vous avez manifestement raison et l'autre manifestement tort est généralement faible : choisissez un désaccord où les deux positions se défendaient, présentez une simple divergence d'opinion et expliquez en quoi l'autre aurait aussi pu avoir raison."
+    },
+    {
+     "ids": [
+      1519,
+      2662
+     ],
+     "titre": "Présenter le point de vue adverse comme rationnel",
+     "detail": "Présenter l'interlocuteur comme ayant des motifs compréhensibles : « je voulais faire ainsi pour X, Y, Z » et « eux pour A, B, C ». S'il demandait quelque chose qui vous mettait mal à l'aise, dire comment vous avez refusé et avancé malgré le désaccord. Supposer la bonne intention : quelqu'un qui cherche le mieux pour son entreprise n'est pas un méchant. Éviter « il était sordide et j'ai dit non » ou « ils voulaient faire la chose stupide, j'ai imposé la bonne et tout s'est bien passé »."
+    },
+    {
+     "ids": [
+      1520,
+      2058
+     ],
+     "titre": "Une histoire héros contre méchant vous désigne comme un risque",
+     "detail": "L'intervieweur n'a que votre version, l'autre partie n'est pas là pour donner la sienne : si vous êtes le héros et l'autre le méchant, il se demande si ce n'est pas vous le problème et s'il sera le prochain « méchant ». L'entretien n'est pas un tribunal ; il dispose de peu de temps et évalue vos comportements. Énoncez les faits sans jugement : on vous a mis dans telle situation, vous n'étiez pas d'accord, et voici comment vous avez avancé malgré cela."
+    },
+    1055,
+    1057,
+    1062,
+    1063,
+    1064,
+    2331,
+    2333,
+    2216,
+    732,
+    2669,
+    2673,
+    1523,
+    1524,
+    1056,
+    1059,
+    2668,
+    2178,
+    2176,
+    2195,
+    1521,
+    1525,
+    2229,
+    2660,
+    1517,
+    1518,
+    1060,
+    1061
+   ]
+  },
+  {
+   "titre": "Échecs, erreurs et faiblesses",
+   "fiches": [
+    201,
+    304,
+    1489,
+    2051,
+    2544,
+    2543,
+    150,
+    {
+     "ids": [
+      152,
+      1512
+     ],
+     "titre": "Structurer la réponse sur sa faiblesse : un vrai problème, comment on le sait, ce qu'on fait",
+     "detail": "Répondre à deux choses : comment avez-vous su que c'était un problème, et que faites-vous maintenant pour le corriger. Dire comment il a été identifié (évaluation de performance, retour du manager ou d'autres personnes, constat qu'on devait se reconnecter le soir pour finir), puis les actions précises pour réduire l'écart. Si l'on sèche, partir de sa dernière évaluation, où le manager a relevé un axe de progrès. Veiller à ne pas se peindre inutilement sous un mauvais jour. La question porte au fond sur la capacité de réflexion et d'amélioration."
+    },
+    155,
+    154,
+    161,
+    162,
+    1516,
+    151,
+    {
+     "ids": [
+      1513,
+      1515
+     ],
+     "titre": "Ne pas avouer qu'on fait du perso au travail : parler d'interruptions, pas de Reddit",
+     "detail": "Certains aveux disqualifient : évoquer Reddit, YouTube, le défilement ou LinkedIn fait penser que le candidat ne sépare pas vie personnelle et travail, un aveu plus proche de « j'ai un problème d'addiction » que d'un axe de progrès. Mauvais : « je suis sur Reddit et YouTube au travail ». Meilleur : « une notification me force à changer de contexte immédiatement ; je traite cela de trois façons : bloqueurs, complément, méditation ». On reste honnête, sans mentir, en choisissant une formulation diplomate."
+    },
+    1514,
+    156,
+    157,
+    768,
+    769
+   ]
+  },
+  {
+   "titre": "Raconter une livraison, un redressement ou une initiative",
+   "fiches": [
+    {
+     "ids": [
+      117,
+      2140
+     ],
+     "titre": "« Racontez une livraison sous délai serré » : livrez-vous, et à quelle échelle ?",
+     "detail": "La question vise des preuves que vous avez obtenu des résultats, la façon dont vous vous comportez et la taille du périmètre sur lequel vous avez tenu le délai. L'entreprise a de gros projets à échéance et se demande si elle peut vous y placer pour livrer à temps, avec une conduite bénéfique pour elle. Signaler les risques ou demander des ressources sont des détails qui viennent après."
+    },
+    1065,
+    {
+     "ids": [
+      559,
+      1067
+     ],
+     "titre": "Raconter l'échéance comme un film à situation impossible",
+     "detail": "Une histoire trop survolée ne prouve rien. Poser d'emblée à quel point le délai est agressif et la situation impossible, et le décalage entre ce délai et ce qu'il fallait livrer : plus elle semble intenable, plus en sortir impressionne. Donner un comparatif de taille, par exemple livrer en 4 semaines quelque chose dont l'équivalent avait pris 4 mois l'année précédente. Le candidat d'un des extraits, « Amed » (sans doute Ahmed), avait 4 à 6 semaines."
+    },
+    {
+     "ids": [
+      560,
+      1068
+     ],
+     "titre": "Communiquer la taille par une comparaison relative et des chiffres parlants",
+     "detail": "« Grand », « énorme » ou des story points ne disent rien. Dites plutôt qu'un projet similaire avait pris 4 mois et qu'on vous en donnait 1, ou donnez le nombre de dépendances : 20 équipes en amont et en aval en 30 jours, c'est manifestement très tendu. Quantifier l'écart (aller environ 400 % plus vite) change la perception : si le candidat a réussi à naviguer une telle contrainte, cela ressemble à un ingénieur de niveau staff."
+    },
+    1070,
+    1077,
+    1071,
+    2656,
+    2010,
+    2320,
+    2317,
+    2318,
+    2319,
+    2315,
+    1510,
+    2188,
+    2190,
+    1506,
+    1508,
+    1504
+   ]
+  },
+  {
+   "titre": "Se présenter, motivation, départ et questions de fin",
+   "fiches": [
+    1046,
+    384,
+    1499,
+    2640,
+    2643,
+    2641,
+    1500,
+    1501,
+    {
+     "ids": [
+      1502,
+      1503
+     ],
+     "titre": "Se définir par ce qui vous motive plutôt que par une compétence générique",
+     "detail": "« Je connais bien AWS » ne définit pas une personne. Remplacez ce point par ce qui vous anime et ce pour quoi vous êtes naturellement bon, par exemple : la sécurité comme un puzzle, l'envie de durcir les systèmes, le faire sur son temps libre. À compétences égales, on embauche le passionné : entre un candidat qui dit bien connaître AWS et un autre qui vit le pentest, on prend le second. La passion doit être vraie ; elle montre aussi l'adéquation à la culture. La compétence AWS peut aller sur le CV ou dans une question de fin d'entretien."
+    },
+    1497,
+    1498,
+    390,
+    {
+     "ids": [
+      389,
+      739
+     ],
+     "titre": "La bourse gagnée en répondant Thomas Edison",
+     "detail": "Lycéen, Steve postule à une grosse bourse offerte par le fabricant de camions et semi-remorques PACCAR, où travaillait sa mère, avec la dissertation « Who is your biggest inspiration? ». Il n'avait aucune inspiration particulière. Son ami Brian répond sincèrement Jésus-Christ ; Steve se demande qui lira et ce que ce comité d'une industrie valorise (des gens travailleurs au grand impact) et choisit Edison, sans rien écrire de faux. Il a eu la bourse, pas son ami. Un jury, comme un intervieweur, veut quelqu'un avec qui travailler."
+    },
+    914,
+    1986,
+    2232,
+    734,
+    1339
+   ]
+  },
+  {
+   "titre": "Énergie, authenticité et entraînement",
+   "fiches": [
+    1527,
+    {
+     "ids": [
+      1528,
+      1532,
+      2236
+     ],
+     "titre": "Monter son énergie pour compenser la nervosité et la caméra",
+     "detail": "La nervosité, les questions difficiles, le jugement et la caméra (comme en vidéo ou en podcast) retirent environ trois points d'énergie sur dix : une énergie ressentie à 7 est perçue à 4. Il faut donc en faire un peu trop pour arriver à son niveau normal, ce qui ne fait que corriger l'effet de l'environnement : quelqu'un qui sourit peu et perd encore trois points paraît déprimé. On ne ment jamais, on ne joue pas un autre personnage et on n'agit pas à l'opposé de son caractère."
+    },
+    {
+     "ids": [
+      1529,
+      2237
+     ],
+     "titre": "Adapter son registre à l'entretien n'est pas être faux",
+     "detail": "On parle différemment à sa mère, son manager, un collègue ou son conjoint sans cesser d'être soi (pas de gros mots devant sa mère). Surjouer légèrement compense la nervosité et la perte due à la caméra, pour être perçu tel qu'on est réellement. En entretien, il s'agit d'être la version la plus authentique de soi compte tenu du contexte professionnel."
+    },
+    1531,
+    1157,
+    2336,
+    2674,
+    {
+     "ids": [
+      724,
+      1421
+     ],
+     "titre": "En entretien, dire où l'IA a servi dans un projet",
+     "detail": "L'IA ne prendra pas le travail mais en fera partie : l'intégrer tôt. Quand vous décrivez un projet, mentionnez une tâche résolue avec l'IA : cela montre à la fois les compétences techniques et le fait de travailler intelligemment. Sundas Khalid ajoute qu'il vaut mieux choisir un ou deux outils et s'y concentrer plutôt que d'essayer tout ce qui sort."
+    },
+    938
+   ]
+  }
+ ]
+}

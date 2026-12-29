@@ -1,0 +1,250 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Pourquoi le travail ne parle pas de lui-même",
+   "fiches": [
+    {
+     "ids": [
+      1622,
+      2294,
+      2462
+     ],
+     "titre": "Le manager ne voit qu'environ 10 % de votre travail",
+     "detail": "Vous voyez 100 % de votre effort, votre manager peut-être 10 %, par fragments et instantanés : sur une équipe de développement il se passe trop de choses pour que le manager ou l'évaluateur sache ce qui arrive réellement. Travailler dur, rester tard et tenir les délais peut donner un simple « répond aux attentes ». Cet écart explique que des gens talentueux aient des évaluations moyennes et ratent des promotions ; Steve l'a vu en siégeant à de nombreuses réunions de classement. Un travail sans visibilité est invisible et n'est pas récompensé. Sur-communiquer n'est en fait que communiquer correctement, sans devenir celui qui relance sans cesse."
+    },
+    {
+     "ids": [
+      1436,
+      2299
+     ],
+     "titre": "Se taire n'est pas de l'humilité : le choix est entre invisible et visible",
+     "detail": "Le choix n'est pas entre rester soi et se vanter, mais entre invisible et visible. Beaucoup taisent leur travail par peur de passer pour un lèche-bottes ou un vantard et croient que la qualité parle d'elle-même : leur bon travail reste invisible, et c'est de l'autosabotage. Le manager est débordé par ses propres incendies : ce que vous ne faites pas remonter, il suppose que ça n'existe pas."
+    },
+    {
+     "ids": [
+      558,
+      1135
+     ],
+     "titre": "Les commits et métriques ne prouvent pas l'impact : le vrai risque est d'être invisible",
+     "detail": "Penser que le bon travail parle de lui-même est un piège : des ingénieurs avec de nombreux commits et du travail réussi se sont étonnés de ne pas être mieux évalués. Le nombre de check-ins ne dit pas sur quoi on a travaillé, et le standup ne rend pas visible. Il ne faut pas rester silencieux : il faut expliquer le travail lui-même."
+    },
+    1125,
+    1619,
+    612
+   ]
+  },
+  {
+   "titre": "Faire d'abord un travail qui mérite d'être vu",
+   "fiches": [
+    1081,
+    {
+     "ids": [
+      754,
+      2277,
+      2278
+     ],
+     "titre": "Pour être remarqué du management, d'abord exceller sur le travail assigné",
+     "detail": "Conseil d'un ancien manager de Gergely Orosz aux juniors et mid-level : écraser le travail assigné, s'intégrer et monter en compétence vite, demander des retours au manager et à l'entourage, se situer honnêtement dans l'équipe (features livrées, revues de code, retours donnés ; on est d'abord bas), puis repérer les meilleurs ingénieurs et les imiter. La priorité est de livrer et faire avancer les choses de façon fiable : sans cela, rien d'autre ne compte. Ensuite seulement viennent les ambitions de progression, et la clé est de vouloir aider l'équipe et l'entreprise, pas seulement soi-même. Comprendre ce qui est « à impact » dépend du lieu : RFC et revues chez Uber, impact business au standup dans une startup."
+    },
+    364,
+    534,
+    1089,
+    1090,
+    1082,
+    2089,
+    1866
+   ]
+  },
+  {
+   "titre": "Choisir des problèmes qui comptent pour les bonnes personnes",
+   "fiches": [
+    2296,
+    1091,
+    1093,
+    1993,
+    1991,
+    {
+     "ids": [
+      369,
+      1087,
+      1088
+     ],
+     "titre": "Courir vers ce que les autres fuient : s'approprier le système dont personne ne veut",
+     "detail": "Se différencier là où la concurrence est faible : prendre en charge un système orphelin, souvent les données (l'astreinte n'est qu'un exemple). Les tâches ennuyeuses et anciennes sont souvent les tâches critiques, et cela rend indispensable. On n'a pas besoin de faire un travail extraordinaire si on zigzague quand tout le monde va droit ; des entreprises, dont Amazon, cherchent à réembaucher les seuls qui savaient comment marchaient certains systèmes. Exemple : Amazon classe les gens les uns par rapport aux autres (les derniers en PIP puis licenciés), il faut être au moins dans le quart supérieur. Steve a demandé à son manager à sortir de la rotation d'astreinte pour prendre en charge un rapprochement mensuel de transactions jugé urgent par la finance et que tout le monde évitait. Il a corrigé tous les problèmes, a pris son temps pour revenir en astreinte et en a fait un travail très visible, devenu un jeu."
+    },
+    {
+     "ids": [
+      1387,
+      1805,
+      2295
+     ],
+     "titre": "Des semaines de refactoring ignorées, deux heures de script célébrées",
+     "detail": "Des semaines (nuits et week-ends) à refondre un code ou un système hérité chez Amazon (aucun test, logique dupliquée), objectivement amélioré, n'ont valu qu'un poli « nice work » / « looks good » en revue. Un script Python de 2 heures automatisant une tâche manuelle de l'équipe program management (un rapport hebdomadaire, environ 3 heures économisées, des heures chaque semaine) a fait de Steve un héros : remerciements en réunion et demandes d'autres équipes. La refonte était plus difficile et plus utile à long terme, mais invisible. La différence : l'une résolvait son problème à lui, l'autre le leur."
+    }
+   ]
+  },
+  {
+   "titre": "Mesurer l'impact",
+   "fiches": [
+    1083,
+    {
+     "ids": [
+      1084,
+      1360
+     ],
+     "titre": "Définir la mesure d'impact avant de commencer : ce qui ne se mesure pas ne donne pas de crédit",
+     "detail": "Avant de lancer un travail, se demander comment on mesurera son impact et quel graphique montera grâce à lui. La productivité ou l'expérience développeur sont très difficiles à mesurer : on peut y avoir un impact réel et ne rien en retirer. C'est injuste, mais c'est ainsi. Si ce n'est pas mesurable ou seulement indirectement, réfléchir à l'utilité du projet tel que cadré. Ne pas chercher les preuves après coup."
+    },
+    2775,
+    {
+     "ids": [
+      1085,
+      1359
+     ],
+     "titre": "Un test A/B sur un message manquant : 2 millions de dollars par an et une promotion",
+     "detail": "Un ami junior de Steve a vu qu'il manquait sur Amazon (site allemand dans une version, page de résultats dans l'autre) le message « plus que quelques-uns / plus que trois en stock ». Au lieu de simplement l'ajouter, il a d'abord monté un test A/B (moins d'une heure chez Amazon) pour chiffrer le gain : environ 2 millions de dollars de ventes brutes par an. Il a reçu le prix Just Do It, serré la main de Jeff Bezos et a été promu aussitôt, sans écrire de code selon une des versions (l'autre parle d'ajouter le message)."
+    },
+    2653,
+    1469
+   ]
+  },
+  {
+   "titre": "Communiquer son avancement et ses résultats",
+   "fiches": [
+    {
+     "ids": [
+      1096,
+      1132
+     ],
+     "titre": "Sur-communiquer son travail à impact, sur autant de canaux que possible",
+     "detail": "Envoyer des points d'avancement et annoncer ses victoires : e-mails aux listes de diffusion (techniques ou non), canaux Slack, conversations avec les collègues. Chacun peut filtrer ce qui ne l'intéresse pas ; si on vous demande d'espacer, ou si vous craignez d'en faire trop, envoyez-en moins. Le vrai risque est d'être invisible, pas trop bruyant. On décroche surtout parce que le message est mal écrit : liste de tâches pleine de jargon."
+    },
+    {
+     "ids": [
+      2301,
+      2469
+     ],
+     "titre": "Ne jamais obliger son manager à demander où vous en êtes",
+     "detail": "Donner son statut de soi-même avant qu'on le demande : s'il doit demander, vous avez perdu. Cela ne veut pas dire remplir les one-on-ones de points d'avancement. Steve propose d'en faire un jeu pour s'entraîner."
+    },
+    1621,
+    1098,
+    1126,
+    1648,
+    291,
+    298,
+    1997,
+    1127,
+    {
+     "ids": [
+      1437,
+      2300,
+      2468
+     ],
+     "titre": "Un courriel de statut quotidien à des milliers de personnes a contribué à sa promotion principal",
+     "detail": "Sur un projet de près de 100 équipes, à échéance fixe et des milliards en jeu, qui a contribué à sa promotion au rang de principal, Steve envoyait en plus des rapports formels du TPM son propre point quotidien à des milliers de personnes, du junior au VP : avancement, besoins d'aide, blocages, suite. Pendant près de 4 mois, chacun a vu qui pilotait ; ceux que cela gênait ou qui le jugeaient inutile le filtraient ou se désabonnaient, et au lancement à temps personne n'avait besoin qu'on rappelle son rôle."
+    }
+   ]
+  },
+  {
+   "titre": "Se mettre en valeur sans gêne",
+   "fiches": [
+    {
+     "ids": [
+      1439,
+      1440,
+      2302,
+      2470
+     ],
+     "titre": "Si l'autopromotion gêne, mettre d'abord les autres en avant, puis s'inclure factuellement",
+     "detail": "Saluer la contribution d'un collègue dans un canal public ou en réunion, ou écrire à son manager « je voulais que tu saches que Raj (ou Kumar, Roger) a vraiment assuré sur ce projet ». Trente secondes, personne n'en est agacé, et l'on découvre que la visibilité n'a rien de sale. Puis s'inclure : « L'équipe a livré à temps. Les tests de Raj ont été décisifs et je suis fier du travail d'intégration que j'ai apporté. » Ce n'est pas se vanter, c'est un compte rendu exact. Ensuite, prendre la dernière entrée de son brag book et la partager dans un canal d'équipe ou un point d'avancement."
+    },
+    {
+     "ids": [
+      557,
+      1133
+     ],
+     "titre": "Présenter les réussites au nom de l'équipe et citer les contributeurs",
+     "detail": "Pour quelqu'un de discret que l'autopromotion gêne : il faut apprendre à se mettre en valeur, et le faire au nom du groupe, puisqu'on n'a pas tout fait seul. Être celui qui communique « notre équipe a fait ceci » et nommer les contributeurs. La limite dépend de la culture (certains dirigeants sanctionnent l'excès), mais mieux vaut la tester que renoncer."
+    },
+    {
+     "ids": [
+      1388,
+      1806,
+      1807
+     ],
+     "titre": "La boucle de valeur : résoudre pour une personne, généraliser, annoncer",
+     "detail": "1) Trouver une personne avec un problème agaçant (rapport manuel du manager, test instable) et le résoudre complètement. 2) En faire un outil, modèle ou processus réutilisable : site interne, configurable, documenté, dans un dépôt partagé. 3) L'annoncer (canal d'équipe, réunion, page wiki) sous la forme : problème commun, outil, mode d'emploi. C'est à cette étape que la plupart échouent : ils résolvent mais ne disent rien. Annoncer attire d'autres demandes et construit une réputation, des opportunités et la promotion. Le script de Steve est passé en production, d'autres équipes l'ont forké et à chaque usage on se rappelait son auteur."
+    },
+    1979,
+    1480
+   ]
+  },
+  {
+   "titre": "Tenir un brag document",
+   "fiches": [
+    {
+     "ids": [
+      1286,
+      1625,
+      1864,
+      2752,
+      2753,
+      1626
+     ],
+     "titre": "Tenir un « brag document » de ses réalisations, hors des comptes de l'employeur",
+     "detail": "La mémoire, la sienne et celle du manager, ne tient pas sur des mois et le travail est dispersé (Slack, réunions, docs, PR) : un travail à fort impact non consigné est comme s'il n'avait jamais eu lieu, et au bilan annuel, au CV ou au dossier de promotion on ne se souvient plus de rien, même d'années très chargées. Tenir un document continu des succès, de l'impact et des livraisons, pas une liste de tâches : environ une page par an, un fichier par année. À chaque chose marquante ou à fort impact, ajouter une entrée (30 secondes) : un paragraphe avec quand, quoi, avec qui, ou un modèle avec résumé, contexte, impact documenté, captures d'écran et fichiers pour les détails ; juste assez pour se souvenir de la situation. Y mettre par exemple : être allé au-delà quand l'équipe en avait besoin, un nouveau processus qui économise de l'argent, des gardes reprises à un collègue. Le garder accessible de partout et durable (Notion, Evernote, Google Docs, Notes, cloud personnel), pas seulement sur l'ordinateur ou les comptes de l'employeur : en cas de licenciement on perd l'accès immédiatement (Steve a vu des ingénieurs partir en laissant 10 ans de documentation), et il faut survivre à une panne ou à un changement d'emploi. Il sert aussi à refaire son CV et à préparer les histoires d'entretien comportemental : penser sa carrière en rétrospectif (ce qu'on a accompli) et prospectif (ce qu'on veut faire)."
+    },
+    {
+     "ids": [
+      1630,
+      2755
+     ],
+     "titre": "Réutiliser le brag document pour bilans, promotion, CV et entretiens",
+     "detail": "Tenu sur toute une carrière, c'est la source de vérité de son récit et un florilège réutilisable : évaluations annuelles, dossiers de promotion, CV, bios, préparation d'histoires d'entretien. Par exemple faire rédiger le top 5 pour l'auto-évaluation (impact et leadership), ou des puces de CV commençant par l'action avec un impact mesurable."
+    },
+    2757,
+    2464,
+    1623,
+    2030,
+    2754,
+    {
+     "ids": [
+      1624,
+      2463
+     ],
+     "titre": "Un gros lancement oublié lui a coûté une meilleure évaluation",
+     "detail": "Chez Amazon (vers 2015), l'équipe de Steve a livré un lancement à fort impact ; à la revue, ni lui dans son auto-évaluation ni son manager ne l'ont mentionné, et la note a été « meets expectations » alors qu'il pouvait viser « exceeds » et une bien meilleure augmentation. La manager a reconnu qu'il aurait dû compter, mais la note était figée : le biais de récence écrase ce qui date de 10 mois. Les versions divergent sur la date du lancement (fin janvier dans l'une, mi-mars dans l'autre) et sur le manager (« nouveau manager » dans la première, « sa manager » dans la seconde)."
+    }
+   ]
+  },
+  {
+   "titre": "Être visible au-delà de son manager",
+   "fiches": [
+    1649,
+    1537,
+    1535,
+    792,
+    2378,
+    {
+     "ids": [
+      186,
+      1819
+     ],
+     "titre": "Stagiaire ou nouvel arrivant : ne pas gaspiller l'attention reçue d'office",
+     "detail": "À un stagiaire qui demande comment impressionner ou obtenir une offre de retour : vous avez déjà l'attention de quelqu'un, ne la gaspillez pas (par exemple en passant l'été à faire la fête ; Amazon embauchait des centaines de stagiaires à Seattle). Peu importe l'équipe, le produit, la stack ou le style : soyez vraiment impressionnant dans ce qui vous distingue, que ce soit aller au fond des sujets ou très bien présenter son travail. Il suffit de montrer qu'on s'en soucie plus que la moyenne, pas d'être le meilleur au monde."
+    },
+    1818,
+    2664
+   ]
+  },
+  {
+   "titre": "Visibilité hors de l'entreprise et reconnaissance",
+   "fiches": [
+    973,
+    881,
+    1725
+   ]
+  }
+ ]
+}

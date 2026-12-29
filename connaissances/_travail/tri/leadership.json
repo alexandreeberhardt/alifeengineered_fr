@@ -1,0 +1,212 @@
+{
+ "sous_themes": [
+  {
+   "titre": "Ce qu'est le leadership technique",
+   "fiches": [
+    41,
+    187,
+    1493,
+    2267,
+    916,
+    188,
+    1136,
+    1188
+   ]
+  },
+  {
+   "titre": "Ownership et initiative : prendre ce que personne ne prend",
+   "fiches": [
+    2307,
+    2449,
+    2451,
+    1994,
+    1468,
+    1470,
+    2450,
+    2799,
+    1651,
+    1982,
+    1673
+   ]
+  },
+  {
+   "titre": "Influencer, convaincre et gérer le désaccord",
+   "fiches": [
+    616,
+    1484,
+    1144,
+    1146,
+    1141,
+    2455,
+    2670,
+    2667,
+    2182,
+    2148,
+    436,
+    2330
+   ]
+  },
+  {
+   "titre": "Clarifier l'ambiguïté, fixer des priorités et livrer",
+   "fiches": [
+    749,
+    61,
+    62,
+    1569,
+    1161,
+    1333,
+    1334,
+    1335,
+    1873,
+    539,
+    2334,
+    2587,
+    2596
+   ]
+  },
+  {
+   "titre": "Déléguer pour multiplier les autres",
+   "fiches": [
+    {
+     "ids": [
+      99,
+      565
+     ],
+     "titre": "Répartir des tâches n'est pas un levier",
+     "detail": "Sur un gros projet, distribuer à l'équipe des tâches simples et pénibles, comme des changements de configuration, ne fait qu'étaler le travail sans en réduire la quantité : 100 unités de travail découpées en morceaux donnent 100 unités en sortie. C'est la délégation « répartiteur de charge », qui ne fait pas promouvoir. On ne multiplie qu'en faisant monter en compétence les gens qu'on dirige."
+    },
+    {
+     "ids": [
+      103,
+      566
+     ],
+     "titre": "Confier à chacun un travail juste au-delà de ses capacités",
+     "detail": "Il faut d'abord connaître ce que chacun sait faire aujourd'hui (code, conception, relations avec les partenaires), puis confier ce qu'il ne sait pas encore faire, des tâches légèrement hors de sa zone de confort, avec du soutien. Si on ne donne que ce qu'ils savent déjà faire, on reste un répartiteur de charge."
+    },
+    288,
+    289,
+    290,
+    104,
+    {
+     "ids": [
+      105,
+      567
+     ],
+     "titre": "Après avoir délégué, faire confiance, s'éloigner et ne pas micro-gérer",
+     "detail": "C'est le plus important et le plus dur pour quelqu'un de très capable : accepter que l'autre puisse échouer. Donner la propriété du problème, coacher, offrir son soutien et un cadre sûr, puis partir. Rester pour s'assurer que tout est bien fait double l'effort et empêche de grandir ; des points quotidiens inquiets mangent votre capacité et freinent leur croissance. Ne donnez pas plus de périmètre à qui vous ne faites pas confiance ; dans ce cas, soutenez sans surcharger."
+    },
+    568,
+    194,
+    2045,
+    100,
+    101,
+    564,
+    959,
+    1783
+   ]
+  },
+  {
+   "titre": "Mentorer et faire grandir",
+   "fiches": [
+    2626,
+    1349,
+    1350,
+    1351,
+    1354,
+    1228,
+    311,
+    1894,
+    1892,
+    126,
+    1355,
+    2625,
+    1776,
+    1032,
+    1815
+   ]
+  },
+  {
+   "titre": "Faire parler l'équipe, la protéger et partager le crédit",
+   "fiches": [
+    431,
+    {
+     "ids": [
+      430,
+      929
+     ],
+     "titre": "Prendre la position inverse pour tester les hypothèses de l'équipe",
+     "detail": "La personne attentive et assez assurée, souvent le manager, doit défendre l'avis opposé au groupe, ou avancer une idée crédible mais discutable, voire probablement vouée à l'échec (pas absurde), pour forcer le débat, obliger à entendre l'argument et voir si les gens osent contester ou plient. Un bar raiser que Dave connaissait votait systématiquement à l'inverse quand tous les votes étaient identiques."
+    },
+    {
+     "ids": [
+      1185,
+      2621
+     ],
+     "titre": "Le plus senior de la salle protège celui qu'on coupe",
+     "detail": "Quand quelqu'un en écrase un autre ou monopolise, le plus senior intervient : « juste une minute, je voudrais entendre ce qu'elle allait dire ». Cela redonne de l'espace à ceux qui n'arrivaient pas à parler face à une personne envahissante et rapporte beaucoup."
+    },
+    2321,
+    1134,
+    121,
+    1165,
+    2285
+   ]
+  },
+  {
+   "titre": "Confiance, erreurs et transparence",
+   "fiches": [
+    660,
+    1546,
+    1548,
+    642,
+    656
+   ]
+  },
+  {
+   "titre": "Devenir et être manager",
+   "fiches": [
+    488,
+    924,
+    420,
+    423,
+    510,
+    513,
+    1562,
+    2399,
+    2400,
+    {
+     "ids": [
+      1291,
+      2261
+     ],
+     "titre": "La plupart des managers d'ingénierie n'ont reçu presque aucune formation",
+     "detail": "Gergely croyait à tort que les managers avaient une formation secrète ; il ne faut pas le supposer. Au mieux ils ont une formation ponctuelle : devenu apprenti manager chez Uber, il a eu deux jours, mieux que la plupart. La personne est la même du jour au lendemain, mais devient soudain une figure d'autorité, responsable de la performance de son équipe."
+    },
+    1292,
+    2472,
+    {
+     "ids": [
+      2263,
+      2471
+     ],
+     "titre": "Un manager non technique peut réussir, mais c'est bien plus difficile",
+     "detail": "L'état d'esprit compte le plus. Gergely a entendu parler d'excellents managers jamais développeurs, très curieux, très bons avec les gens et doués pour motiver, et cite Steve Jobs, qui poussait les autres. Mais chez Booking.com, ouvert un temps aux managers non techniques recrutés comme engineering managers, la plupart de ceux-ci auraient eu du mal quelques années plus tard (d'après ce qu'il a entendu), beaucoup partant en arrêt pour burnout aux Pays-Bas faute de pouvoir entrer dans le détail."
+    },
+    2265,
+    1632,
+    1189,
+    625,
+    1638,
+    1694,
+    {
+     "ids": [
+      1690,
+      1691
+     ],
+     "titre": "Licencier 80 % de l'entreprise, lui compris, pour prolonger la piste",
+     "detail": "Pour faire durer 8 à 9 millions près de deux ans et se concentrer sur le produit, la société est passée de 50 à 8 personnes, le VP produit est devenu PDG et Christophe s'est retiré des opérations. Il a convoqué une réunion avec seulement les personnes concernées ; beaucoup croyaient à l'annonce d'un rachat. Annoncer environ 40 licenciements en un jour à des gens dont il connaissait les familles et les hypothèques a été très dur. La société a fini par fermer environ un an et demi plus tard."
+    }
+   ]
+  }
+ ]
+}

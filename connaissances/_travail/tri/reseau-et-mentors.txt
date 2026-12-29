@@ -1,0 +1,122 @@
+#56 | Steve Huynh | methode | 0kMWWm3BnBQ 11:07 | Obtenir une recommandation, même sans connaître personne
+Cherchez vos relations dans l'entreprise et demandez une recommandation. Sinon, contactez des ingénieurs de l'équipe qui recrute, intéressez-vous sincèrement à leurs défis et demandez conseil sur le processus. Au pire ils ignorent, au mieux ils vous recommandent (souvent avec une prime pour eux) et suivent votre candidature.
+#225 | Stefan Mai | methode | 58mpmDJkFI8 13:15 | Se faire remarquer passe par des relations qui attestent vos compétences
+Les candidats dont d'autres ingénieurs peuvent confirmer les compétences ne galèrent pas. Si vous avez peu d'expérience et rien qui vous distingue, bâtissez ces liens avant d'en avoir besoin : travailler avec d'autres ingénieurs, les trouver sur LinkedIn, commenter leurs publications, pour qu'ils vous soutiennent et vous guident au moment de candidater.
+#349 | Maddy Zhang | anecdote | 7FKNmNYAP-4 35:46 | Publier en ligne lui a apporté sa meilleure amie et une communauté
+Elle a commencé à publier par ennui pendant la pandémie, et un compte dédié aux femmes ingénieures a relayé son post. Elle a rencontré ainsi une autre employée de Google, d'un autre pays et d'une autre équipe : cafés virtuels hebdomadaires pendant deux ans, puis plus de 12 pays visités ensemble.
+#498 | Christophe Bisciglia (nom déduit) | conseil | DBU_GxjDnMA 0:00 (extrait de efC1_kSIGhA) | Début de carrière : ne pas se lancer seul
+Avant d'entreprendre, passer un an ou deux dans une organisation qu'on admire : c'est là qu'on rencontre un futur cofondateur ou un premier ingénieur. On y gagne aussi bien plus de crédibilité qu'un entrepreneur sans expérience de réussite. L'invité attribue l'essentiel de son succès au fait d'avoir débuté entouré de personnes remarquables.
+#561 | Ethan Evans (nom déduit) | opinion | DnAhFNv21oE 0:00 (extrait de aTshQwxKk4Q) | « Qui vous connaissez » compte plus que « ce que vous savez »
+La personne a mis longtemps à l'admettre, et cela heurte les profils techniques. Les bonnes relations ouvrent des portes, au profit de celui qu'on aime et en qui on a confiance plutôt que du plus intelligent qu'on ne connaît pas.
+#569 | Steve Huynh | conseil | E0SfGdeVzQE 0:00 | Prendre conseil auprès de gens qui ont déjà échoué
+Ils doivent aussi avoir réussi, mais ceux qui sont jeunes et n'ont connu que le succès sont moins fiables. Les meilleurs conseils viennent de gens qui ont des cicatrices et de bonnes histoires sur la façon de les avoir reçues.
+#579 | Steve Huynh | conseil | E0SfGdeVzQE 6:43 | Entretenir ses amitiés et faire des efforts pour en créer
+Se faire des amis devient plus dur avec l'âge. Garder les liens avec au moins une conversation par an, un message d'anniversaire ou un mème.
+#587 | Steve Huynh | conseil | E0SfGdeVzQE 11:43 | Trouver sa tribu en ligne
+Les communautés en ligne permettent de rencontrer des gens sur la même quête et de progresser ensemble, en particulier pour les professionnels de la tech ambitieux (il a son propre Discord).
+#621 | Ethan Evans | methode | Gf0pR4_bv-o 18:26 | Prendre des références sur un manager avant de le rejoindre
+Vous n'êtes presque jamais le premier à travailler avec cette personne : trouvez quelqu'un qui a travaillé pour ce patron ou dans cette entreprise. Exemple : un candidat en deuxième étape a trouvé deux anciens subordonnés, d'époques différentes et sans lien entre eux, qui ont tous deux dit hésiter ; c'était un signal clair de recul. C'est jouer la politique à son avantage, de façon éthique.
+#775 | Steve Huynh | conseil | JG9lGCybKWM 4:31 | Ne pas prendre conseil de gens qui n'ont pas vécu et résolu le problème comme ils le disent.
+Il conseillait aux autres de chercher des postes qui font grandir sans le faire lui-même. Il applique donc ce critère à son propre cas : on ne devrait écouter que ceux qui ont vécu le problème et l'ont résolu de la manière qu'ils décrivent.
+#789 | Aneesh Chopra | anecdote | L4-sJcTr0YU 5:30 | Oser critiquer un vice-président a créé un mentorat
+À 23-24 ans, Aneesh est allé voir Rick Dalzell, SVP d'Amazon, après une réunion générale pour lui dire ce qui était cassé et comment le réparer. Ils se sont vus chaque mois : Aneesh l'informait des technologies émergentes, Rick l'aidait à naviguer chez Amazon.
+#791 | Aneesh Chopra | opinion | L4-sJcTr0YU 6:35 | Un junior apporte aux dirigeants ce qu'ils ne voient pas
+Les jeunes diplômés sont les plus proches des technologies et des usages émergents, que des cadres de 40 ou 50 ans ne connaissent pas. L'échange entre dirigeants et juniors est une question de survie pour l'entreprise : un junior a donc quelque chose à offrir.
+#866 | NeetCode | conseil | LLUldqkvS6g 44:36 | Pour sortir du lot, construire un projet d'infrastructure plutôt qu'un énième clone front-end
+Par exemple un clone d'AWS Lambda : on rencontre des problèmes intéressants, le CV ressort et un post sur Twitter peut se faire remarquer. Peu de gens le font parce que c'est difficile, ce qui est justement l'opportunité.
+#867 | NeetCode | conseil | LLUldqkvS6g 46:46 | Suivre Twitter pour voir arriver les nouvelles tech en premier, en filtrant le bruit
+Passé le spam, les événements majeurs y apparaissent parfois avant le Wall Street Journal. Steve ajoute qu'il faut accepter d'être le filtre et se méfier des hallucinations de Grok.
+#868 | Incertain | methode | LNOkdRDyYGo 0:00 (extrait de p5-ldzaAa5E) | Entretenir une présence en ligne minimale : un post par semaine
+On ne peut pas reparaître sur LinkedIn seulement quand on cherche un emploi et relancer des contacts vieux de six ans. Au minimum, poster une fois par semaine, cinq minutes le week-end : résumer une lecture, partager un article, expliquer un projet. Les gens savent ce qu'on fait et des opportunités arrivent en message privé.
+#871 | Steve Huynh | exemple | MEbpm-Xo1Eg 0:00 | Modèle de message pour renouer avec un contact
+« Hey, je pensais à toi l'autre jour, tu te souviens quand [bon moment partagé], tu deviens quoi ? » Envoyé à des gens qu'on connaît déjà, il obtient selon lui à coup sûr une réponse positive et une vraie conversation.
+#1036 | Steve Huynh | conseil | Q9yTbdsL1aI 22:17 | Se présenter par qui l'on est et devient, pas par son ancien titre
+Lors d'une transition (promotion, changement de carrière), l'expérience passée fait partie de l'histoire sans être toute l'histoire. On n'a besoin de la permission de personne pour évoluer.
+#1038 | Steve Huynh | conseil | QItzhtTQO9g 0:33 | Prendre conseil auprès de gens situés une ou deux marches de carrière au-dessus de soi
+Pour juger un conseil, il faut regarder le contexte : qui le donne et comment. Idéalement, la personne est une à deux progressions de carrière plus loin que l'endroit où tu veux arriver. Steve s'applique le test : principal engineer chez Amazon, ses conseils valent pour quelqu'un de la tech qui vise senior, staff ou principal, pas pour devenir acteur.
+#1039 | Steve Huynh | methode | QItzhtTQO9g 1:04 | Filtrer les conseilleurs sur leur réussite, leur comportement et leur historique
+Évite ceux qui n'ont jamais atteint le succès que tu cherches. La personne doit avoir l'air heureuse, ne pas être toxique avec son entourage, t'impressionner sur un point, et avoir déjà réussi en donnant ce type de conseil. Dans son cas, il dit avoir aidé des dizaines de personnes à être promues ou à passer au métier de développeur.
+#1182 | David Markley | methode | RhGbvprFzGw 1:24:34 | Réseau pour introverti : plus lent mais plus profond
+S'appuyer sur des amis extravertis qui élargissent le cercle, apprendre quelque chose des intérêts des autres, commencer en tête-à-tête, pratiquer. Accepter que cela prenne plus de temps.
+#1246 | Michael Novati | anecdote | S9ioPP-n-iI 54:14 | Les ingénieurs les plus courtisés passent par des relations de long terme avec des recruteurs, pas par LinkedIn
+Novati affirme que les tout meilleurs ingénieurs de Facebook n'affichaient pas de LinkedIn, sous peine de paraître en recherche. Des recruteurs très seniors entretiennent sur 10 ans des amitiés nées par exemple d'une semaine de recrutement à Stanford. Il précise que supprimer son LinkedIn ne fait pas arriver les offres.
+#1248 | Steve Huynh | conseil | S9ioPP-n-iI 57:32 | En début de carrière, se construire une présence en ligne attire les recruteurs
+Steve est partisan de créer une marque en ligne, surtout tôt, pour que les recruteurs comprennent qui vous êtes. Il y voit beaucoup d'avantages et conteste que tous les meilleurs s'en désintéressent.
+#1278 | Anjali Viramgama (nom déduit) | methode | Tk3SveTCbHE 0:00 (extrait de p5-ldzaAa5E) | Trois messages par jour pour décrocher des stages
+Chaque jour : 1) à une personne admirée, dire pourquoi et proposer un café, sans attendre de réponse ; 2) à un ingénieur senior ou manager, expliquer pourquoi on mérite un stage ; 3) à un pair, proposer un échange de mises en relation avec les recruteurs (Meta contre Google). Ce troisième type a eu le plus d'impact, car ce sont ces gens qui répondaient.
+#1340 | Steve Huynh | conseil | W8gD8FlR11A 0:00 | Chercher un mentor une à deux marches au-dessus
+La répartition des niveaux est une pyramide très plate : trois marches au-dessus ou plus, les gens sont rares, occupés et très sollicités. Viser le niveau suivant et non sauter des étapes : un junior travaille à devenir intermédiaire, pas senior. Un mentor peut même être au même niveau que vous ; écrire à un distinguished engineer est prématuré et un peu irrespectueux.
+#1341 | Steve Huynh | methode | W8gD8FlR11A 1:06 | Distinguer sponsor, coach et mentor
+Le sponsor use de son autorité pour créer des occasions (vous faire entrer dans une formation). Le coach évalue votre situation et propose un plan. Le mentor répond à des points précis que vous apportez, à partir de son expérience. « Je ne suis pas promu, fais quelque chose » appelle un sponsor ; « je ne sais pas pourquoi » un coach ; « je dois devenir un meilleur chef d'équipe » un mentor.
+#1342 | Steve Huynh | methode | W8gD8FlR11A 2:47 | Apporter à un mentor un objectif, un comportement ou une compétence
+Objectifs : manager ou IC, grande entreprise ou startup, backend, frontend ou généraliste. Comportements : collègue ou manager difficile, quand parler en réunion, échéance sans soutien. Compétences : code, system design, écriture, gestion du temps. Une demande bornée et lucide demande moins qu'un coaching complet.
+#1343 | Steve Huynh | conseil | W8gD8FlR11A 4:26 | Être prêt à recevoir des vérités dures avant de chercher un mentor
+Il faut un travail honnête sur ses lacunes et accepter d'être vulnérable face à des émotions comme le regret, l'insuffisance ou la honte. Le mentor sera peut-être maladroit dans sa franchise ; recevoir une critique sans se braquer est une compétence. Ne pas demander un avis qu'on ignorera ou niera.
+#1344 | Steve Huynh | methode | W8gD8FlR11A 6:01 | Un bon pitch : un besoin précis et pourquoi cette personne
+Dire exactement sur quoi on veut de l'aide et reconnaître que la personne peut vous faire grandir sur ce point : cela montre la réflexion faite et la flatte. Rester informel (un café, un one-on-one) sans imposer le mot « mentor » ; beaucoup de relations de mentorat ne sont jamais nommées.
+#1345 | Steve Huynh | conseil | W8gD8FlR11A 6:33 | Commencer petit : un café de temps en temps, pas une heure par semaine
+Si l'on connaît peu la personne, demander une heure hebdomadaire est énorme. Offrir un café de temps à autre, surtout si elle allait en prendre un, rend le oui facile.
+#1346 | Steve Huynh | methode | W8gD8FlR11A 6:33 | Remercier concrètement son mentor
+Prendre un de ses tours d'astreinte s'il est dans une équipe voisine, le féliciter sur l'outil interne de reconnaissance ou écrire un mot élogieux à son manager. Le mentorat doit profiter à tous : on aide moins quelqu'un qui ne fait que prendre.
+#1348 | Steve Huynh | methode | Wgb3xWca_UQ 1:36 | Distinguer coaching et mentorat
+Le coach évalue où vous en êtes et propose un plan d'action sur mesure (par exemple : apprendre à concevoir des systèmes à grande échelle). Avec un mentor, c'est le mentoré qui arrive avec un sujet précis, et le mentor raconte comment il a fait dans une situation proche. Un mentorat prolongé peut tourner au coaching, mais c'est le mentoré qui fournit le point de départ.
+#1352 | Steve Huynh | question | Wgb3xWca_UQ 4:54 | Pour les objectifs, interroger à la manière socratique
+La réponse vient de la personne, on ne décide pas pour elle. Questions : qu'est-ce qui va bien et moins bien dans ta vie et ton travail ? Y a-t-il autour de toi des gens qui ont ce que tu veux ? Des gens à qui tu ne veux surtout pas ressembler ? Pourquoi ? Elles aident à interpréter sa situation et à clarifier la cible.
+#1403 | Sundas Khalid | methode | XvtuW0UN4aA 8:18 | Célébrer ses petites victoires en public a rompu son isolement
+Seule femme de son équipe de data engineers chez Amazon, sans personne qui lui ressemble à l'étage, elle vivait un fort syndrome de l'imposteur. Vers 2015-2016, elle a commencé à publier sur Instagram des photos de son travail, de ses conférences et de ses projets terminés. Elle a ainsi rencontré des femmes aux parcours proches, ce qui l'a rendue moins isolée.
+#1433 | Steve Huynh | conseil | YxWEaTTZTqY 0:00 | Aller à des événements réseau en présentiel, accompagné
+Tous les participants cherchent à élargir leur réseau. Si on est mal à l'aise, venir avec quelqu'un : chacun présente à l'autre les personnes rencontrées, ce qui double le nombre de rencontres.
+#1534 | Steve Huynh | exemple | _x8cv-rSKPg 0:00 | Dire « parlez-moi de vous » plutôt que « vous faites quoi ? »
+La formule classique « so what do you do » est moins bonne que « tell me about yourself », qui laisse la personne dire ce qui l'occupe. S'intéresser à sa réponse donne une conversation bien plus profonde.
+#1568 | Ethan Evans | opinion | aTshQwxKk4Q 47:27 | Le réseau est sous-estimé par les techniciens
+« Ce n'est pas ce qu'on sait mais qui on connaît » est très vrai et contrarie les profils techniques. Les bonnes personnes ouvrent des portes à qui elles apprécient et font confiance plutôt qu'au plus brillant qu'elles ne connaissent pas (48:02). Steve ajoute que renforcer son réseau avec autant d'effort que le reste aurait un bien plus grand effet de levier.
+#1671 | Christophe Bisciglia | chiffre | efC1_kSIGhA 5:04 | Coopter massivement : une trentaine de personnes embauchées
+Enthousiaste, il a recommandé des amis et connaissances de fac et pense qu'une trentaine ont été embauchés, avec une prime d'environ 1 000 $ chacun. Cela l'a aussi fait entrer dans le processus d'entretien.
+#1685 | Christophe Bisciglia | anecdote | efC1_kSIGhA 23:17 | Son ancien patron a financé la société suivante
+Eric n'avait pas investi dans Cloudera, pour éviter de paraître financer les départs de Google, ce qui l'avait blessé, mais avait promis d'investir dans la suivante. Il l'a fait, avec un demi-million pour recruter des ingénieurs.
+#1701 | Christophe Bisciglia | conseil | efC1_kSIGhA 47:29 | S'entourer de gens plus intelligents que soi
+Tous ses bonds viennent de situations où il était le moins fort de la pièce, absorbait beaucoup et regardait ailleurs. Il faut choisir de s'entourer d'excellence puis oser penser différemment.
+#1714 | Steve Huynh | methode | fOnUAAUXC1E 5:29 | Tout le monde a un réseau : dire ce qu'on cherche et entretenir les liens
+Expliquez à famille et amis le poste visé (un oncle sans lien avec la tech peut connaître beaucoup de monde), contactez camarades d'université ou de bootcamp pour conseils, pistes et recommandations, et donnez aussi : aidez quelqu'un à coder, présentez deux personnes. Le réseau, ce n'est pas mendier un emploi.
+#1813 | Casey Muratori | anecdote | gZ2V5VtwrCw 8:17 | Traîner tard au bureau lui a valu les contacts qui ont lancé sa carrière
+Restant souvent le soir pendant son stage, il a suivi l'odeur des repas servis aux équipes en période de livraison et a ainsi connu Chris Hecker et d'autres programmeurs. Il les a suivis dans leur jeune société au lieu d'aller à l'université (la société n'a rien donné). Leurs relations et leur caution lui ont ensuite ouvert de vrais emplois, dont RAD Game Tools.
+#1905 | Steve Huynh | methode | hKpY693YUo8 4:56 | Passer par les contacts de second degré, conseil d'abord, recommandation ensuite
+Chercher sur LinkedIn des employés de l'entreprise, regarder les relations communes et demander une introduction à la personne commune. Ne pas réclamer tout de suite la recommandation : demander sur quoi travaille l'équipe, ce qu'elle cherche, comment se préparer, la stack ; à la fin, demander s'il veut bien vous recommander. La plupart acceptent, d'autant qu'il y a souvent une prime.
+#1909 | Steve Huynh | conseil | hKpY693YUo8 8:14 | Publier sur ce qu'on apprend : profondeur, preuve de compréhension et visibilité
+Expliquer oblige à combler ses lacunes, et les recruteurs repèrent les créateurs de contenu de qualité ; un responsable d'embauche remarque l'auteur de l'article de référence sur une fonctionnalité qu'il veut adopter. On a alors un corpus de travail, pas seulement un CV.
+#1976 | Steve Huynh | methode | hQPrILnHlpQ 0:34 | Trois règles pour obtenir un conseil qui change tout
+D'abord, demander à des gens qui ont réussi : n'importe qui peut dire quoi éviter, eux montrent vers quoi aller. Ensuite, choisir des gens qui savent expliquer leur parcours, comme les meilleurs profs n'étaient pas forcément les meilleurs chercheurs. Enfin, poser une question précise sur une difficulté réelle, à quelqu'un particulièrement qualifié pour y répondre, plutôt que « as-tu des conseils ? ».
+#1977 | Jeff | conseil | hQPrILnHlpQ 1:41 | Les meilleurs mentors ont juste une marche d'avance
+Jeff, responsable marketing produit, allait aux permanences d'une directrice senior chez Google : les conseils étaient rarement applicables, car elle ne se souvenait plus de ce qu'est son poste. Les account managers seniors, proches de ses difficultés, donnaient des conseils pratiques et pouvaient le tirer vers l'échelon suivant.
+#1978 | Jeff | methode | hQPrILnHlpQ 2:48 | Demander aux dirigeants de te présenter des mentors proches de ton niveau
+Du temps avec la direction reste utile, surtout si tu apportes des observations du terrain, qu'elle apprécie. Pour faire forte impression, demande-lui de te mettre en relation avec des mentors plus juniors, assez avancés pour aider et assez proches pour se souvenir de la montée.
+#2093 | Steve Huynh | conseil | jvxvPGz0RA4 7:44 | Investir dans un coach de carrière pour les compétences intemporelles
+C'est peut-être le meilleur investissement, surtout pour bien communiquer et prendre des décisions difficiles, des compétences qui ne disparaîtront pas avec l'IA. Il propose lui-même un programme de coaching avec des coachs un à trois niveaux au-dessus.
+#2352 | Anjali Viramgama | conseil | p5-ldzaAa5E 14:58 | Avoir une présence en ligne avant d'en avoir besoin
+Même sans vouloir devenir influenceur : on ne peut pas réapparaître sur LinkedIn seulement pour chercher un poste et écrire à des gens perdus de vue depuis six ans en espérant une réponse.
+#2353 | Anjali Viramgama | methode | p5-ldzaAa5E 15:30 | Publier au moins une fois par semaine sur son travail
+LinkedIn est le plus simple (texte, programmation). Sujets : ce sur quoi on travaille, un article intéressant résumé, un projet (sans rien de confidentiel, au besoin seulement les compétences apprises). Cinq minutes par semaine, et des opportunités arrivent en messages privés.
+#2354 | Steve Huynh | methode | p5-ldzaAa5E 16:37 | Se faire connaître sur un sujet en partageant une sélection des meilleurs contenus
+Les recruteurs contactent selon ce qu'on publie, et avec l'IA il faut une marque différenciée. Faire par exemple un post « les 5 meilleures choses lues ou vues ce mois-ci » sur le sujet pour lequel on veut être connu : la curation est difficile à l'ère de l'IA, qui reste dans la moyenne.
+#2373 | Anjali Viramgama | opinion | p5-ldzaAa5E 39:20 | Les emplois viennent surtout des connaissances et amis d'amis : le réseau est un jeu long
+Elle cite une étude selon laquelle ce ne sont pas les proches mais les relations éloignées, vues une ou deux fois par an, qui aident à trouver le prochain poste. On ne sait pas d'avance qui aidera.
+#2374 | Anjali Viramgama | methode | p5-ldzaAa5E 39:20 | Trois messages chaque matin : un modèle inaccessible, une cible professionnelle, un pair
+15 minutes par jour. 1) Quelqu'un qu'on admire, sans attendre de réponse (le CEO de HackerRank a répondu), en disant ce qu'on admire et pourquoi un café. 2) Un senior ou manager d'une entreprise visée, en expliquant pourquoi on mérite un stage. 3) Un pair, avec une offre réciproque, par exemple présenter son recruteur de Meta contre celui de Google. Les pairs répondent le plus et se dispersent ensuite partout.
+#2375 | Steve Huynh | conseil | p5-ldzaAa5E 42:05 | Le réseau de second et troisième degré grandit bien plus vite que les contacts directs
+On se fixe sur les contacts de premier degré, mais chaque lien entretenu tôt ouvre des réseaux très larges, jusqu'à connaître quelqu'un qui connaît quelqu'un presque partout. Important à faire comprendre aux jeunes qui disent ne connaître personne : commencer à déposer maintenant.
+#2421 | Kun Chen | opinion | q3ca41YIZjc 58:16 | En senior, les anciens collègues vous font venir ailleurs
+Des ex-managers et collègues partis ailleurs, avec qui existe une confiance, vous sollicitent bien plus souvent.
+#2474 | Steve Huynh | conseil | rA_1Bqok6jQ 0:00 | Envoyer un mème pour l'anniversaire de ses contacts
+L'anniversaire est un moment naturel pour entretenir une relation. Au lieu d'un message ennuyeux, envoyer un mème : l'humour crée un lien plus fort.
+#2528 | Steve Huynh | conseil | rbL7jDTK37g 0:39 (extrait de fOnUAAUXC1E) | Demander pistes et recommandations à ses proches et anciens
+Sans réseau tech, on peut s'appuyer sur des proches hors tech qui connaissent du monde et sur les anciens de la fac ou du bootcamp. Leur demander conseils, pistes et recommandation : ceux qui peuvent aider le feront, car les rôles pourront s'inverser.
+#2714 | Colin Lernout | methode | v87stFQMFNY 38:57 | Créez des options en demandant conseil à des pairs
+Un candidat qui cherchait depuis sept mois et n'avait qu'une offre attendue a listé trois ou quatre personnes dans des équipes concurrentes et leur a écrit : « je vais prendre ce poste, tu connais ce domaine, j'aimerais ton avis ». Le lendemain, trois réponses, dont une mise en relation avec le responsable qui recrutait pour le même poste. Si la personne ne comprend pas l'allusion, faites une demande directe en relance.
+#2716 | Colin Lernout | conseil | v87stFQMFNY 40:35 | Demandez un avis, pas un emploi
+Steve cite l'adage « demandez de l'argent, vous aurez des conseils ; demandez des conseils, on vous donnera de l'argent ». Colin commence par demander l'avis ; si la personne ne saisit pas et que le lien est bon, il relance avec une demande directe (« je préférerais faire la même chose chez Google »).
+#2725 | Colin Lernout | methode | v87stFQMFNY 52:30 | Ouvrez un canal direct avec le manager pendant le processus
+Obtenez LinkedIn, courriel ou SMS et écrivez après chaque étape, par exemple pour une question de suivi. Ce lien aide contre le syndrome de la deuxième place : le manager a l'impression de déjà travailler avec vous et craint de perdre un collègue, ce qui le pousse à se battre pour vous.
+#2740 | Steve Huynh | conseil | vNXY9DhdLIY 0:00 (extrait de fOnUAAUXC1E) | Entretenir les liens qu'on a déjà, y compris hors tech
+Le réseautage n'est pas supplier tout le monde pour un emploi mais garder des liens solides avec les gens qu'on connaît. Un oncle qui ignore tout de l'informatique connaît du monde à son église et peut faire passer le mot. Les anciens de la fac ou du bootcamp peuvent donner conseils, pistes et recommandations ; demander n'a rien d'étrange.
+#2768 | NeetCode (nom déduit) | opinion | wmMcz7oZJy0 0:00 (extrait de LLUldqkvS6g) | Twitter diffuse souvent l'actu tech avant la presse
+Après des années à ne pas comprendre Twitter, la personne y voit un espace brut où, une fois le spam filtré, on suit les débats tech. Les grosses nouvelles du secteur y sortent parfois avant le Wall Street Journal ou le New York Times.
