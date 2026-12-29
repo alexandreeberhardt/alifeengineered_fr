@@ -2,6 +2,8 @@
 
 Notes tirées de la chaîne YouTube [A Life Engineered](https://www.youtube.com/@ALifeEngineered) de Steve Huynh, ancien Principal Engineer chez Amazon. Dépôt personnel et non officiel, sans lien avec lui.
 
+Version anglaise : [alifeengineered](https://github.com/alexandreeberhardt/alifeengineered).
+
 Il contient les transcriptions de 299 vidéos et 2810 takeaways en français qui en sont tirés, triés en 19 sujets (promotion, entretiens, négociation, IA, etc.). La base est faite pour qu'un assistant y pioche de quoi conseiller sur une carrière ou faire passer un entretien simulé. L'assistant n'est pas dans ce dépôt.
 
 ## Contenu
